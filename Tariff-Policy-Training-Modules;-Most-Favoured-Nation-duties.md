@@ -1,10 +1,12 @@
 # Most Favoured Nation duties
 
 **What is the Most Favoured Nation principle?**
+
 * Under the WTO agreements, countries cannot normally discriminate between their trading partners. Grant someone a special favour (such as a lower customs duty rate for one of their products) and you have to do the same for all other WTO members.
 * MFN duties are those that are applied globally without favour or privilege.
 
 **Why ‘most-favoured’?**
+
 * This sounds like a contradiction. It suggests special treatment, but in the WTO it actually means non-discrimination — treating virtually everyone equally. Each member treats all the other members equally as “most-favoured” trading partners.
 * If a country improves the benefits that it gives to one trading partner, it has to give the same “best” treatment to all the other WTO members so that they all remain “most-favoured”.
 * There are exceptions ...
@@ -22,7 +24,8 @@
 * In a lot of cases, the MFN rate is 0%, but that 0% still needs to be actively set against the commodity.
 * The MFN is what will be charged unless the trader actively takes steps to take advantage of a more preferential rate, such as a tariff preference associated with a Free Trade Agreement or a quota.
 * It’s vital when we come to migrate data for the UK’s own MFN after the end of the Implementation Period that coverage of the commodity code base is complete (103s and 105s).
- ![](https://user-images.githubusercontent.com/61055197/92483770-20e47480-f1e1-11ea-934c-86ba28004253.png)
+
+![](https://user-images.githubusercontent.com/61055197/92483770-20e47480-f1e1-11ea-934c-86ba28004253.png)
 
 ### Concept – Unilateral liberalisation
 In the run-up to the three abortive No Deal cliff-edges, the UK was prepared to launch our independent trade policy with a vastly different tariff compared to the MFN as part of the EU’s Common External Tariff (CET).
