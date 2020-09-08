@@ -123,6 +123,13 @@ End-use goods include:
 * In addition, the descriptions will have pointers to their end-use nature, e.g. containing words such as “for use in" or “for the manufacture of” etc.
 * As always, there are exceptions: there are some commodities which have both a 103 and a 105 duty against them, as follows – there are just 5:
 
+| Code | Description |
+|-|-|
+| 8802110010 | Helicopters of an unladen weight <= 2.000 kg - For civil use |
+| 8802120010 | Helicopters of an unladen weight > 2.000 kg - For civil <br> use |
+| 8802200010 | Aeroplanes and other powered aircraft of an unladen weight <= 2.000 kg (excl. helicopters and dirigibles) - For civil use |
+| 8802300010 | Aeroplanes and other powered aircraft of an unladen weight > 2.000 kg but <= 15.000 kg (excl. helicopters and dirigibles) - For civil use |
+| 8802400010 | Aeroplanes and other powered aircraft of an of an unladen weight > 15.000 kg (excl. helicopters and dirigibles) - For civil use |
 
 
 ### The importance of authorised use in data migration
