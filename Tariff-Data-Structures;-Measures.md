@@ -265,3 +265,4 @@ The reduction indicator
 
 * This has been abandoned since 2013, so the field export_refund_nomenclature_sid should be set to null in all cases.
 
+## Entering duties
