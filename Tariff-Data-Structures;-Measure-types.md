@@ -1,19 +1,16 @@
 # Measure types
 
-```diagram
-classDiagram
-    Measure --> MeasureType
-    MeasureType --> MeasureTypeDescription
+```dot
+digraph "Measure Types" {
+    rankdir=LR
+    graph [id=database]
+    node [shape=record]
     
-    Measure: measure_sid
-    Measure: measure_type_id
-    Measure: ...
+    Measure [label="Measure|<1>measure_sid|<2>measure_type_id|<3>..."]
+    MeasureType [label="Measure Type|<1>measure_type_id|<2>validity_start_date|<3>validity_end_date"]
+    MeasureTypeDescription [label="Measure Type Description|<1>measure_type_id|<2>language_id|<3>description"]
 
-    MeasureType: measure_type_id
-    MeasureType: validity_start_date
-    MeasureType: validity_end_date
-
-    MeasureTypeDescription: measure_type_id
-    MeasureTypeDescription: language_id
-    MeasureTypeDescription: description
+    Measure:2 -> MeasureType:1
+    MeasureTypeDescription:1 -> MeasureType:1
+}
 ```
