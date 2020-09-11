@@ -22,7 +22,22 @@ For instance, in Trade Remedies, the term ‘measure’ may be synonymous with �
 
 A measure is not an overarching policy or specific enactment of that policy: in Tariff terms, that is a regulation.
 
-![](https://user-images.githubusercontent.com/61055197/92614019-7ab56f00-f2b3-11ea-88c7-8162a85f9854.png)
+```dot
+graph "Measures and Regulations" {
+  rankdir=LR
+  node [shape=box]
+
+  measure1 [label=Measure]
+  measure2 [label=Measure]
+  measure3 [label=Measure]
+  measure4 [label=Measure]
+  
+  "Regulation" -- measure1
+  "Regulation" -- measure2
+  "Regulation" -- measure3
+  "Regulation" -- measure4
+}
+```
 
 ### The UK tariff is currently a combination of EU and national measures
 Until the end of the Transition Period, we remain a part of the EU’s customs union. As a result of this, we do not get to determine our own trade policy: we cannot enforce our own trade agreements (though we can begin to negotiate them); we cannot impose punitive anti-dumping duties, nor can we decide our own MFN duties.
