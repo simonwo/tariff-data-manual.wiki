@@ -214,7 +214,6 @@ There is an additional many to many table within the tariff database that determ
 ![image](https://user-images.githubusercontent.com/61055197/93092047-d8243400-f696-11ea-808c-e40c6ce953cd.png)
 
 ## Screen designs
-### Additional code types
 [LEAVING THIS SECTION OUT AS NOT YET DECIDED WHERE THIS SECTION SHOULD BE PLACED IN THE MANUAL - REFER TO PAGES 28 - 45 ON POWERPOINT SLIDES]
 
 ## Key user needs – additional codes
