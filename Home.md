@@ -1,1 +1,1 @@
-Welcome to the tariff-data-manual wiki!
+Welcome to the Tariff Manual!
