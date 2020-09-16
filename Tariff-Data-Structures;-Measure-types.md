@@ -216,7 +216,7 @@ This table illustrates, per measure series, the measure types that have not been
 
 There is an additional many to many table within the tariff database that determines which additional code types can be used against which measure types. Currently there are 74 permutations of additional codes against measure types: there is little surprising about the alignment – e.g. you can only assign additional codes of type 8, A, B or C to measure types that are associated with Trade Remedies.
 
-![image](https://user-images.githubusercontent.com/61055197/93371810-dd29e480-f84a-11ea-9ad4-672df937d192.png)
+![image](https://user-images.githubusercontent.com/61055197/93374350-7eff0080-f84e-11ea-93cc-10957a58d5bf.png)
 
 **Measure types detail**
 
