@@ -46,8 +46,9 @@ Any changes to measures, additions of new measures will need to be agreed by HMR
 * The measures that we need to manage can be broadly broken in to the following groups, with the table to the right showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
 * These will evolve after the IP (Jan 2021).
 
-|     The EU    |     Third country (MFN) duties <br>    Tariff preferences in Trade Agreements  <br>   Quotas in Trade Agreements  <br>   WTO quotas  <br>   Autonomous tariff quotas  <br>   Trade Remedies & safeguards   <br>  Duty suspensions <br>    Agricultural safeguards  <br>   Supplementary units     Credibility checks  <br>   Surveillance measures  <br>   Common prohibitions and restrictions    |
+|     Responsibility    |     Instrument    |
 |-|-|
+|     The EU    |     Third country (MFN) duties <br>    Tariff preferences in Trade Agreements  <br>   Quotas in Trade Agreements  <br>   WTO quotas  <br>   Autonomous tariff quotas  <br>   Trade Remedies & safeguards   <br>  Duty suspensions <br>    Agricultural safeguards  <br>   Supplementary units     Credibility checks  <br>   Surveillance measures  <br>   Common prohibitions and restrictions    |
 |     The   member states (HMRC for the UK)    |     National   prohibitions and restrictions  <br>   VAT  <br>   Excise    |
 
 **Measure types & responsibilities post-IP**
@@ -81,10 +82,12 @@ Any changes to measures, additions of new measures will need to be agreed by HMR
 |     0    |     Only   1 measure at export and 1 at import from the series    |
 |     1    |     All   measure types in the series to be considered    |
 
-What this does not mean
+_What this does not mean_
+
 * If measure type combination is set to 0, this does not mean that Tariff managers can only set up a single measure type from each measure types series in the same context.
 
-What this does mean
+_What this does mean_
+
 * This does mean that a trader can only take advantage of one measure types from any given series (if combination set to 0).
 
 For example:
