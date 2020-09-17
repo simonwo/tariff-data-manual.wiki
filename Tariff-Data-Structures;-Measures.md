@@ -49,6 +49,7 @@ But we can manage certain aspects of the duties & regulatory controls that are a
 The EU build all of their measures in their Taric application and then export them overnight for common application across all of the 28 member states (including us). This will continue until (at the earliest) Jan 1st 2021.
 
 Meanwhile, the UK (and all of the other members states) as permitted to manage some aspects that influence trade policy, namely:
+
 * VAT
 * Excise
 * National prohibitions and restrictions
@@ -70,10 +71,7 @@ There are training packs dedicated to each of these areas, so this is just a ver
 * The measure types can be broadly broken in to the following groups, with the table to the right showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
 * These will evolve after the TP (Jan 2021).
 
-| Responsibility | Instrument |
-|-|-|
-| The EU | Third country (MFN) duties <br> Tariff preferences in Trade Agreements<br> Quotas in Trade Agreements <br>WTO quotas<br> Autonomous tariff quotas <br>Trade Remedies & safeguards<br> Duty suspensions <br> Agricultural safeguards <br>Supplementary units <br> Credibility checks <br> Surveillance measures <br> Common prohibitions and restrictions |
-| The member states (HMRC for the UK) | National prohibitions and restrictions <br>VAT <br>Excise |
+![image](https://user-images.githubusercontent.com/61055197/93492809-26d60600-f903-11ea-9e0e-983b4d4db74a.png)
 
 **Measure types & responsibilities post-TP**
 
@@ -84,10 +82,7 @@ The major difference in responsibility will see the MTPO team in DIT’s Trade P
 There are a number of other changes too, as per the notes column
 These groups of measure types are detailed in subsequent pages.
 
-| Responsibility | Instrument | Notes |
-|-|-|-|
-| DIT MTPO | Third country (MFN) duties<br> Tariff preferences in Trade Agreements<br> Quotas in Trade Agreements<br> WTO quotas <br>Autonomous tariff quotas<br> Trade Remedies & safeguards <br>Duty suspensions <br>Agricultural safeguards <br>Supplementary units <br>Credibility checks <br>Surveillance measures All prohibitions and restrictions | Yes<br> Yes<br> Yes<br> Yes<br> Yes<br> Yes<br> Yes, but these will become ‘reliefs’<br> These will be not feature post-IP <br>Yes <br>Managed by CDS risking module <br>No longer required There are only UK P&R |
-| HMRC | National prohibitions and restrictions<br> VAT<br> Excise | Therefore dividing activity makes no sense<br> Yes<br> Yes |
+![image](https://user-images.githubusercontent.com/61055197/93492680-fc844880-f902-11ea-886c-ec0a2e3be277.png)
 
 **National P&R**
 
@@ -118,6 +113,7 @@ Measures of this type are being removed from the UK Tariff in Feb 2020.
 The data model allows a single measure to be attached to a single geographical area.
 
 In this context a geographical area can mean:
+
 * a single country (or region1)
 * a group of countries
 
@@ -127,7 +123,7 @@ In the geography is a group, then individual countries within that group may als
 
 For example, while Haiti is a part of CARIFORUM (both officially and in the Tariff), it is excluded from all preferential measures of the Caribbean EPA (Economic Partnership Agreement), as it has yet to ratify the treaty.
 
-[Insert graph here]
+![image](https://user-images.githubusercontent.com/61055197/93493651-0fe3e380-f904-11ea-9138-fc330c55aec2.png)
 
 **Measures and commodity codes**
 
@@ -183,14 +179,16 @@ See the additional codes training manual for more information on why additional 
 
 A measure is associated to two sets of regulations, depending on its status. These are referred to as follows:
 
-**Measure-generating regulations**
+Measure-generating regulations:
+
 * The measure-generating regulation is mandatory for all measures.
 * This is the regulation that gives measures their legal base. The reference to the measure-generating regulation is split into two fields
   - measure_generating_regulation_role
   - measure_generating_regulation_id
 
 
-**Justification regulations**
+Justification regulations:
+
 * The term “justification” regulation is short-hand for “justification for closing” – it is used to identify the legal base that causes the regulation to be terminated in the EU. The UK does not have a similar kind of legislative function – we will not be using the justification regulation as a way of formally auditing the closure of regulations. But there are business rules that make this piece of data critical.
 * A justification regulation is not created when a measure is started unless an end-date is also supplied – however, if an end date is supplied, then the justification regulation is mandatory. If the end-date is not entered, then the justification regulation must not be supplied.
 * The justification regulation must be either:
@@ -205,7 +203,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 * A footnote is connected to the measure by a linking table (many-to-many) called footnote_association_measures.
 * Footnotes are linked to measures for the entirety of the measure’s duration – the association does not have its own start and end dates – which differs from footnotes’ association with commodity codes, which are dated.
 
-[insert graph]
+![image](https://user-images.githubusercontent.com/61055197/93493734-2722d100-f904-11ea-8be2-6abee348e61b.png)
 
 **Measures and duties**
 
@@ -229,7 +227,7 @@ _Conditionally-assigned duties_
 
 **Measure components and measure condition components**
 
-[insert graph here]
+![image](https://user-images.githubusercontent.com/61055197/93494129-96002a00-f904-11ea-9907-935378ced1a8.png)
 
 **Measures, conditions and certificates**
 
@@ -239,14 +237,14 @@ _Conditionally-assigned duties_
 * There is no limit to the number of conditions that can be assigned to a single measure, though the current max (Feb 2020) is 26 conditions.
 * Please see the detailed “measure conditions” guide for a full overview of conditions in all their different flavours.
 
-[insert graph]
+![image](https://user-images.githubusercontent.com/61055197/93494567-14f56280-f905-11ea-83a5-d24ddd9940c1.png)
 
 **Relationship between measures and quotas**
 
 * While First Come, First Served (FCFS) quotas are entirely separate objects on the database, it is not possible to allow traders to declare against quotas unless there is a quota measure exposing its presence to the trader – all trade instruments that are to be executed in CHIEF or CDS need measures to make them work.
 * Similarly, licensed quotas are operated via measures, though they do not have the additional quota data structures associated with them that are used by FCFS quotas.
 
-[insert graph]
+![image](https://user-images.githubusercontent.com/61055197/93494596-1c1c7080-f905-11ea-9aa7-b11dd6767b1d.png)
 
 * The quota structures are linked to the measures via the use of the ordernumber field. This field takes a 6-digit quota order number and is the same data that is managed in the quota_order_number_id field of the quota_order_number table and similar.
 * For licensed quotas, the data is also entered into this field as a 6-digit code, but always starts ”094”.
