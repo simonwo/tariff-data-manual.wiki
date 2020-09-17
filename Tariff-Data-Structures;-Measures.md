@@ -169,6 +169,7 @@ See the additional codes training manual for more information on why additional 
 * The schema requires a measure start date in the format yyyy-mm-dd
 
 **Validity start dates and end dates are treated differently in the Tariff.**
+
 * Validity start date means 00:00 at the start of the day
 * Validity end date means 00:00 at the end of the day.
 * Therefore a measure that starts on Jan 1st and also ends on Jan 1st lasts for a full 24 hours and not zero hours.
@@ -183,6 +184,7 @@ Measure-generating regulations:
 
 * The measure-generating regulation is mandatory for all measures.
 * This is the regulation that gives measures their legal base. The reference to the measure-generating regulation is split into two fields
+
   - measure_generating_regulation_role
   - measure_generating_regulation_id
 
