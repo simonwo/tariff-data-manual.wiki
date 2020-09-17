@@ -90,7 +90,7 @@ In this period since 2015, 36k+ D (Anti-dumping) type certificates have been use
 Managing certificate types in TAP
 [may be moved to a different section so I have not included this section]
 
-User needs - certificates
+### User needs - certificates
 
 |     As a …    |     I want …    |     So that …    |     Notes / MoSCoW    |
 |-|-|-|-|
