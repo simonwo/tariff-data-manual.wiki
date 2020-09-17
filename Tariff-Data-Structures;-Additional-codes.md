@@ -1,6 +1,7 @@
 # Additional codes
 ### Introduction to additional codes 
 **What is an additional code?**
+
 * As detailed in the training manual on goods nomenclature (commodity codes), in most cases, the 10 digits of the EU commodity code hierarchy are fully sufficient to identify the product that is being traded.
 * However, there are certain scenarios where the 10-digits are not enough and an additional 4 digits are required (and sometimes 8) to communicate sufficient information to describe the trade.
 * This is where additional codes come in.
@@ -11,18 +12,22 @@
 * Importantly though, there is no such thing as a 14-digit commodity code: commodity codes can be augmented by additional codes, but the two entities are managed completely separately: a single additional code can and usually is appended to multiple commodity codes through the medium of measures; similarly a single commodity code can have an association with multiple additional codes, again through measures applied to a given combination of commodity and additional code.
 
 **What are additional codes used for?**
+
 * Additional codes are now used to manage:
+
   * **Meursing codes** – for sugar, flour and milk duties associated with complex agricultural products
   * **Anti-dumping & anti-subsidy duties** – to identify the specific company to which a punitive measure is attached
   * **Pharma products** – to identify that the end use of an imported good is for pharmaceutical purposes, and therefore attracts a reduced duty
   * **Differentiating product states / uses / origins** (e.g. waste chemicals, underwear [!])
   * **Route of ingress** – to identify the route goods (wheat & other cereals) take into EU and to apply different tariff or regulatory treatment
   * **Works of art** – to identify items stolen from Syria and Iraq as a result of wartime activity
+
 * Each of the above uses are discussed in detail on the following slides.
 * Additional codes are made up of 4 digits, which are split into two parts:
 ![image](https://user-images.githubusercontent.com/61055197/93085607-b6727f00-f68d-11ea-8e91-6da831303f6e.png)
 
 **Structure of additional codes and additional code types**
+
 * Much like certificates and footnotes, additional codes are made up of a type and then a specific ID, which, when concatenated, form the unique ID of the additional code.	.
 * For example, the additional code C233 is constructed of a type (C) and a specific footnote ID (233) – the entire additional code is known as C233.
 * The numeric IDs, running from 001 to 999 can be reused across multiple additional code type IDs.
@@ -33,6 +38,7 @@
 ![image](https://user-images.githubusercontent.com/61055197/93088912-72ce4400-f692-11ea-962f-066d5ab58746.png)
 
 **Overview of existing additional code types**
+
 
 |     ID    |     Description    |     AC count    |
 |-|-|-|
@@ -46,6 +52,7 @@
 |     C    |     Anti-dumping/countervailing    |     483    |
 |     V    |     VAT    |     3    |
 |     X    |     EXCISE    |     66    |
+
 ***Meursing additional codes are special cases and stored in a different database table from the other additional codes
 
 * The table above lists all of the additional code types which are currently in use, supporting active additional codes.
@@ -72,6 +79,7 @@
 |     X    |     EXCISE    |
 
 **Pivot table on usage of additional codes vs measure types**
+
 ![image](https://user-images.githubusercontent.com/61055197/93089409-26cfcf00-f693-11ea-880b-cecb21ae9e06.png)
 
 ### Type 2 - Preference codes
@@ -122,6 +130,7 @@ a way of differentiating origin / specifics, even if via several intermediary st
 * At the very least, this requires DIT policy and DDaT to retain some knowledge of the Meursing challenge, even if the majority of the UK will not be subject to the controls
 
 **Application of a Meursing code in detail – Waffles and wafers**
+
 * Let’s take “waffles and wafers - with a water content exceeding 10% by weight”, commodity code 1905320500.
 ![image](https://user-images.githubusercontent.com/61055197/93090892-4f58c880-f695-11ea-932f-23fcf0c80bb9.png)
 * The third country duty reads as follows:9.00% + EA MAX 20.7% + ADFM
@@ -135,6 +144,7 @@ a way of differentiating origin / specifics, even if via several intermediary st
 ![image](https://user-images.githubusercontent.com/61055197/93091003-74e5d200-f695-11ea-9b1c-2483f0b74b13.png)
 
 **Unpicking complex agricultural duties**
+
 * The waffle duty 9.00% + EA MAX 20.7% + ADFM is made up of 4 measure components – please review the training manual on measure components for a detailed view of these.
 
 |     Duty expression ID    |     Duty amount    |     Commentary    |
