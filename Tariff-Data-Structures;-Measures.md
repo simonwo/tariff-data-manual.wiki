@@ -16,6 +16,7 @@ Below is a page from the UKTT for Asses (the animal) – each alternating grey &
 
 
 **What a measure is not!**
+
 The tariff is a sea of intermingled terminologies – terms are used in different senses by different policy areas.
 
 For instance, in Trade Remedies, the term ‘measure’ may be synonymous with ‘case’, e.g. an investigation launched by the TRA against multiple companies/countries. In this case, the ‘case’ will of followed through to its conclusion, result in a number of measures, a Tariff would refer to them – in the case of Trade Remedies, this could result in many thousands of Tariff measures.
