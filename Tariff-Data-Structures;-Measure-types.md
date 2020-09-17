@@ -16,6 +16,7 @@ digraph "Measure Types" {
 ```
 ### Introduction to measure types
 **Structure of measure types**
+
 * Each measure belongs to exactly one measure type. The measure types describe to the border systems how to execute some kind of action on the trade in question (e.g. charge a duty / require a document).
 * While the data associated with a measure type is a pretty good explainer of what the measure is intended to do, there is a significant amount of work to be done by HMRC to make the measure behave as intended.
 
@@ -25,13 +26,14 @@ digraph "Measure Types" {
 
 
 ![image](https://user-images.githubusercontent.com/61055197/93358003-df834300-f838-11ea-85ad-6556dfde87ce.png)
+
 Any changes to measures, additions of new measures will need to be agreed by HMRC in advance – their function cannot fully be described in Taric: see anomaly of measure type 696 (used in steel safeguards) below.
 
 **Regulation groups, measure types and Box 36 of the SAD form**
+
 * In the regulation training manual, we mentioned the need for regulations to be assigned to the right regulation groups, because of the correlation required between the regulation group and what the trader enters in Box 36 on the SAD form.
 * Well the measure type falls into the same bracket – the measure types have to be actively correlated to regulation group IDs by HMRC in CDS.
 * Therefore, HMRC need to be involved in measure type creation.
-
 
 ![image](https://user-images.githubusercontent.com/61055197/93358894-ef4f5700-f839-11ea-9d85-75627fd21dd3.png)
 
@@ -44,11 +46,12 @@ Any changes to measures, additions of new measures will need to be agreed by HMR
 * The measures that we need to manage can be broadly broken in to the following groups, with the table to the right showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
 * These will evolve after the IP (Jan 2021).
 
-|     The EU    |     Third country (MFN) duties     Tariff preferences in Trade Agreements     Quotas in Trade Agreements     WTO quotas     Autonomous tariff quotas     Trade Remedies & safeguards     Duty suspensions     Agricultural safeguards     Supplementary units     Credibility checks     Surveillance measures     Common prohibitions and restrictions    |
+|     The EU    |     Third country (MFN) duties <br>    Tariff preferences in Trade Agreements  <br>   Quotas in Trade Agreements  <br>   WTO quotas  <br>   Autonomous tariff quotas  <br>   Trade Remedies & safeguards   <br>  Duty suspensions <br>    Agricultural safeguards  <br>   Supplementary units     Credibility checks  <br>   Surveillance measures  <br>   Common prohibitions and restrictions    |
 |-|-|
-|     The   member states (HMRC for the UK)    |     National   prohibitions and restrictions     VAT     Excise    |
+|     The   member states (HMRC for the UK)    |     National   prohibitions and restrictions  <br>   VAT  <br>   Excise    |
 
 **Measure types & responsibilities post-IP**
+
 * After the IP, there will be a great degree of similarity in the applicable trade measures.
 * The major difference in responsibility will see the MTPO team in DIT’s Trade Policy Group replacing the role of the EU in co-ordinating and maintaining the measures that were previously seen as pan-European.
 * There are a number of other changes too, as per the notes column
@@ -85,13 +88,14 @@ What this does mean
 * This does mean that a trader can only take advantage of one measure types from any given series (if combination set to 0).
 
 For example:
+
 * These commodities (8802110010, 8802120010, 8802200010, 8802300010, 8802400010) all have both 103 (Third country duty) and 105 (Non-preferential duty under end-use) applied to the same context1.
 * It is quite possible for a trade agreement to feature both a tariff preference and a preferential quota on the same context (commodity code), but the trader can only call on one of these, not both.
 * The measure type series identifies how different measures are applied alongside or overlaid.
 * For example, you cannot apply multiple measures from the same series (the trader must choose), but multiple measures from different series can be overlaid.
 * Hence, anti-dumping duties (series D) are overlaid on top of MFN duties (series C) - the to coexist, are additive and do not require selection by the trader.
 
-**Existing measure type series **
+**Existing measure type series**
 
 ![image](https://user-images.githubusercontent.com/61055197/93360440-91bc0a00-f83b-11ea-8b5b-63b74d190a34.png)
 
@@ -104,6 +108,7 @@ For example:
 ![image](https://user-images.githubusercontent.com/61055197/93360562-b617e680-f83b-11ea-9bbc-c82c043b8db9.png)
 
 Thirdly, after application of the prohibitions and restrictions, measure type series C is checked (applicable duty)
+
 * Series C contains the MFN duties, tariff preferences, all the quotas and all the suspensions – the trader picks one (actively)
 * Series D contains the anti-dumping and anti-subsidy duties – of these, if there are multiple that apply to a given context (for example both an anti-subsidy and anti-dumping duty on the same code for the same company), then they both apply: the trader does not get to choose the lower.
 * Series E and F contain Meursing duties, then we get to …
@@ -133,6 +138,7 @@ Thirdly, after application of the prohibitions and restrictions, measure type se
 This table illustrates, per measure series, the measure types that have not been actively end-dated. Bold indicates measures for which there is at last one measure in Jan 2020 (plus the provisional anti-dumping and countervailing duties, which happen to have no measures currently, but remain active). 
 
 **Context - what does this mean?**
+
 * First thing to say – this is a useful term invented by the project team: it is not a Taric term, but is a handy short hand for what it actually means
 * Here is a Taric sentence that helps to explain context: this is taken from Taric Business Processing rule ME1:
 
