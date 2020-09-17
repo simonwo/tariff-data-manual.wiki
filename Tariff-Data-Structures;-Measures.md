@@ -328,9 +328,9 @@ _Conditionally-assigned duties_
 * The validity column to the right is just a check (adding 1, 2, 4 and 8 to make 15) that the expression is valid according to the criteria noted bottom left.
 * The PHP is rough and ready but should be easily interpretable for translation into Python and componentisation.
 
-## Screens – measures
+### Screens – measures
 
-### Search for measures
+**Search for measures**
 
 ![image](https://user-images.githubusercontent.com/61055197/92721601-43e86300-f35e-11ea-972e-74a54987c413.png)
 
@@ -341,11 +341,12 @@ _Conditionally-assigned duties_
 * In the case of commodity code and regulation, the operator dropdown should include both “is one of” and “starts with” to allow exact matches, stemmed matches and searches against multiple precise items (by request of the policy team).
 * Use type ahead on measure type, geography and quota order number fields.
 
-### Measures search results
+**Measures search results**
 
 ![image](https://user-images.githubusercontent.com/61055197/92721862-a5a8cd00-f35e-11ea-9711-5d2802ac3173.png)
 
 Search results screen is common across most data objects – with measures (and quotas), the most important point to note is that there is no left-hand side filter capability - there is no room, as there is so much data that need to be returned. Search results table must include:
+
 * View of number of results returned (above and below table)
 * Link to export the entire dataset (not just the current page) to CSV
 * Button to work with selected measures (both above and below the table)
@@ -362,13 +363,16 @@ Search results screen is common across most data objects – with measures (and 
 * Show status as icon
 * Under table show paging – this screen grab has been doctored to show only 10 results: suggestion is 100 results per page for measures.
 
-### Display of complex conditions
+**Display of complex conditions**
+
 ![image](https://user-images.githubusercontent.com/61055197/92722197-21a31500-f35f-11ea-995f-b4d6bf4cd03c.png)
 
 The data in the conditions column is potentially very complicated and needs to be represented on the search results form – especially with Trade Remedies, the duties may be held in the conditions and this is perhaps the critical piece of information being sought.
 
 The colour coding is helpful in separating out the components of a condition, all of which are important to the processing of the data in CDS, Gems and Caesar
+
 For each line in the conditions column, this is what is meant:
+
 * blue – the condition code and sequence number
 * purple – the reference price (import price greater than …)
 * red – the required certificate
@@ -383,23 +387,26 @@ Not all elements are likely to occur together – in fact the nature of conditio
 * Condition 2 of type F, which states that if the net free at frontier price (import price) > 0.248 EUR WAT, then apply the difference between import price and duty up to 0.350%
 * Condition 3 of type F, which states that if the net free at frontier price (import price) > 0.0 EUR WAT, then apply the duty 31.300%
 
-### Extreme conditions
+**Extreme conditions**
+
 ![image](https://user-images.githubusercontent.com/61055197/92722598-bc035880-f35f-11ea-9072-e088585b422a.png)
 
-### View of tooltips for columns that need explaining
+**View of tooltips for columns that need explaining**
+
 * Two examples of tooltips where the column data benefits from more explanation – the most important one here is the conditions tooltip, where there is potentially a lot of complex data (as per previous slide).
 * Yes, this uses colour to indicate meaning, therefore running into some challenge for colour-blind users, however it is not the only indicator of meaning.
 
 ![image](https://user-images.githubusercontent.com/61055197/92722702-e2c18f00-f35f-11ea-818f-a33219791454.png)
 
-### Footnotes column – can also get very busy
+**Footnotes column – can also get very busy**
+
 ![image](https://user-images.githubusercontent.com/61055197/92722796-07b60200-f360-11ea-893d-81cdfcffa2be.png)
 
 The image to the left shows the 99 footnotes that currently apply to the import of various dual use goods into the EU.
 
 The import control team should eventually review the complexity of this and reduce, however it is unlikely to happen for day one.
 
-## Key user needs
+### Key user needs
 |     As a …    |     I want to...     |     So that …    |     Notes    |
 |-|-|-|-|
 |     Tariff   Manager    |     view   a list of existing measures    |     I   can select and decide the next appropriate actions to be performed.    |     Must   Have    |
@@ -409,7 +416,9 @@ The import control team should eventually review the complexity of this and redu
 |     Tariff   Manager    |     terminate   an existing measure, either individually or in bulk    |     the   measure will not be imposed on the relevant external systems.    |     Must   Have    |
 |     Tariff   Manager    |     have   a workflow process    |     All   measure changes can be validated and approved before being sent to CDS.     |     Must   Have    |
 |     Tariff   Manager    |     have   a search filter     |     I   can find the measures I need quickly.    |     Must   Have    |
-## Key business rules 
+
+### Key business rules 
+
 |     #    |     Rule    |     Notes    |
 |-|-|-|
 |     ME1    |     The combination of measure type + geographical area +   goods nomenclature item id + additional code type + additional code + order   number + reduction indicator + start date must be unique.    |     Required – extremely high priority     This is actually an understatement of the business rule.   There must be no crossover in dates (start or end date) of measures that shar   the same context (as described by the fields to the left). It is more than   just the start date. This and ME32 can be handled together: develop ME32 and   ME1 falls into place.    |
@@ -426,7 +435,7 @@ The import control team should eventually review the complexity of this and redu
 |     ME25    |     If the measure’s end date is specified (implicitly or   explicitly) then the start date of the measure must be less than or equal to   the end date.    |     Required – low priority     Should be checked as soon as the dates are entered into   the application. End date will in almost all circumstances by empty (Null)   for measures.    |
 |     ME32    |     There may be no overlap in time with other measure   occurrences with a goods code in the same nomenclature hierarchy which   references the same measure type, geo area, order number, additional code and   reduction indicator. This rule is not applicable for Meursing additional   codes.    |     Required – extremely high priority     This is the mother of all business rules and the one   that is likely to trip DDaT and Tariff Managers up more than any other. This   is an extension of the previously described ME1 to all commodity codes in the   upward hierarchy and all commodity codes in the downward hierarchy.     Therefore it is critical that the development team   works out a way of identifying a commodity’s hierarchy from the available   data. There is no concept of parent / child relationship in the database,   rather a list of sequential numbers and indents which infer the hierarchy.     This business rule is detailed on the next pages and in   the section on import control measures. There are 40+ import control   measures, all of which do broadly one of two things: prohibit goods entirely   from being traded, or require that certain provisions are taken (e.g.   documentation). There are so many measure types precisely to avoid ME32.     See next page for details…    |
 
-### ME32 and Jams, fruit jellies, marmalades
+**ME32 and Jams, fruit jellies, marmalades**
 
 ![image](https://user-images.githubusercontent.com/61055197/92740913-0b548380-f376-11ea-8bb2-de09cf9d80fa.png)
 
