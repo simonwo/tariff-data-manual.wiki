@@ -98,6 +98,7 @@ The payable duty amounts are highlighted in blue – if the trigger condition is
 |    <br>V                                              |    <br>Import   price must be equal to or greater than the entry price (see components)                                                                          |
 
 The different varieties of condition code are really just variations on two themes:
+
 * is documentation right?
 * is the price > x?
 
@@ -201,7 +202,7 @@ The following pairs of action codes always go together:
 
 ### Detailed overview of condition codes
 
-Condition code A – Scenario 1
+**Condition code A**
 
 ![image](https://user-images.githubusercontent.com/61055197/93797165-c6f99b00-fc33-11ea-95e9-0c8e087d419b.png)
 
@@ -211,50 +212,49 @@ Condition code A – Scenario 1
  * Scenario 2 – determine if the trade can go ahead
  * Scenario 3 - determining applicability of exemption/reduction of the anti-dumping duty
 
-Scenario 1 – apply conditional duties depending on supply of document
-This is by far the most common application of conditional duties for trade remedy-related measures
-The applicable duty can be conditional on the supply of a document: if the document is supplied then the duty is reduced
-This scenario is executed by:
-setting multiple (usually two) measure conditions with condition code A
-then assigning action code 01, which states ”Apply the amount of the action”
-and to each condition then assigning an applicable duty
-The documents used in the EU, presumably to be followed in the UK are as follows:
-D005 - Commercial invoice within the framework of undertakings
-D008 - Invoice with a signed declaration
-D017 - Commercial invoice within the framework of undertakings and Export Undertaking Certificate
-D018 - Invoice for transactions which are not exempted from countervailing/anti-dumping duties
+_Scenario 1 – apply conditional duties depending on supply of document_
 
-**Condition code A – Scenario 2**
+* This is by far the most common application of conditional duties for trade remedy-related measures
+* The applicable duty can be conditional on the supply of a document: if the document is supplied then the duty is reduced
+* This scenario is executed by:
+ * setting multiple (usually two) measure conditions with condition code A
+ * then assigning action code 01, which states ”Apply the amount of the action”
+ * and to each condition then assigning an applicable duty
+* The documents used in the EU, presumably to be followed in the UK are as follows:
+ * D005 - Commercial invoice within the framework of undertakings
+ * D008 - Invoice with a signed declaration
+ * D017 - Commercial invoice within the framework of undertakings and Export Undertaking Certificate
+ * D018 - Invoice for transactions which are not exempted from countervailing/anti-dumping duties
 
-Scenario 2 – determine if the trade can go ahead at all
-Features a pair of action codes which are always supplied together and are opposites of each other
-08 - Declared subheading not allowed
-The trade will be rejected in CDS
-This is always associated with no document being specified, therefore not presented with the trade
-28 - Declared subheading allowed
-This is always associated with a document being specified, therefore presented with the trade and hence, the trade being permitted
-There is only one certificate that has been used in conjunction with this condition code / action code permutation
-D020 - Commercial invoice and mill certificate as defined in Regulation 2015/1953
-This scenario is not currently in use, but it has been used in the past
+_Scenario 2 – determine if the trade can go ahead at all_
 
-Condition code A – Scenario 3
+* Features a pair of action codes which are always supplied together and are opposites of each other
+ * 08 - Declared subheading not allowed
+  * The trade will be rejected in CDS
+  * This is always associated with no document being specified, therefore not presented with the trade
+ * 28 - Declared subheading allowed
+  * This is always associated with a document being specified, therefore presented with the trade and hence, the trade being permitted
+* There is only one certificate that has been used in conjunction with this condition code / action code permutation
+ * D020 - Commercial invoice and mill certificate as defined in Regulation 2015/1953
+* This scenario is not currently in use, but it has been used in the past
 
-Scenario 3 – determining applicability of exemption/reduction of the anti-dumping duty
-As with scenario 2, this features a pair of conditions with complementing action codes that are always found together
-Though not completely defunct, this is used only three times in current measures by the EU
-The two action codes are:
-34 - Apply exemption/reduction of the anti-dumping duty
-14 - The exemption/reduction of the anti-dumping duty is not applicable
-This basically means that the antidumping duty will be waived entirely or reduced according to the legislation. There are no conditional duties set however, therefore it is not 100% clear where the duty calculation will get its raw data from
-The conditions should be applied in the sequence 34 then 14, i.e. positive followed by negative
-There is only one current certificate in use that is used with this condition code / action code combination
-D008 - Invoice with a signed declaration
+_Scenario 3 – determining applicability of exemption/reduction of the anti-dumping duty_
+
+* As with scenario 2, this features a pair of conditions with complementing action codes that are always found together
+* Though not completely defunct, this is used only three times in current measures by the EU
+* The two action codes are:
+ * 34 - Apply exemption/reduction of the anti-dumping duty
+ * 14 - The exemption/reduction of the anti-dumping duty is not applicable
+* This basically means that the antidumping duty will be waived entirely or reduced according to the legislation. There are no conditional duties set however, therefore it is not 100% clear where the duty calculation will get its raw data from
+* The conditions should be applied in the sequence 34 then 14, i.e. positive followed by negative
+* There is only one current certificate in use that is used with this condition code / action code combination
+ * D008 - Invoice with a signed declaration
 
 > Conditions B, C and H are identical in meaning 
 
 > C and H are used when multiple condition sets using the same mechanic need to be applied to the same measure.
 
-Condition codes B, C & H
+**Condition codes B, C & H**
 
 ![image](https://user-images.githubusercontent.com/61055197/93797576-530bc280-fc34-11ea-8075-759993263d62.png)
 
@@ -299,3 +299,149 @@ Condition codes B, C & H
 * This essentially sets a minimum import 
 
 ![image](https://user-images.githubusercontent.com/61055197/93797978-d75e4580-fc34-11ea-8b9e-1f889fbadd51.png)
+
+Condition code L
+
+![image](https://user-images.githubusercontent.com/61055197/93821295-48622500-fc56-11ea-9b0b-ef497953d502.png)
+
+* This is currently used only 30 times and is always applied to measures of type 652 - Additional duty based on cif price
+* This measure type is used in managing a complex agricultural duty called “Representative prices for chicken”, which in the EU tariff is applied to certain poultry products that are being traded from Argentina, Brazil, Chile and Thailand – the most aggressive of chicken traders.
+* The UK is not going to be taking on this policy, unless plans change between now and the end of 2020.
+* The policy is far too complex to describe here, but is described in detail in the general training manual.
+
+**Condition code M **
+
+![image](https://user-images.githubusercontent.com/61055197/93821499-852e1c00-fc56-11ea-9f43-33ec45d62b84.png)
+
+* Condition code M is used in two circumstances:
+ * The first circumstance is the in managing EU supplied credibility checks of type:
+  * 430 Control of particulars of the declaration (suspicious value/net weight or value/supplementary unit)
+  * 483 Declaration of subheading submitted to restrictions (value)
+* A credibility check is a mechanism that is employed in a border system to attempt to reduce errors in declarations by enforcing a check on (for example) the weight versus item count ratio of a declaration.
+* 430 and 483 are measures (along with 431) that are used by the EU to ensure that discrepancies are avoided.
+* The EU provides these across the whole of the EU because they are trying to ensure consistency and reduce errors (that they have to fix for all 28 member states).
+* After EU Exit, the UK will provide its own credibility checks – the EU’s measures will be terminated
+* In reality, the EU’s credibility checks are a small subset of the overall number of checks that are carried out. CHIEF and CDS are replete with many UK-specific credibility checks as well. In the future, these will all be managed by HMRC, not by DIT MTPO, therefore are out of scope for DIT (albeit there is nothing to prevent TAP from creating these).
+* The second circumstance will continue after EU Exit, as it deals with Trade Remedies. The existing conditions of this type are against measure type ID 552 Definitive anti-dumping duty, but there is no reason why this would not also be assigned to measure types 551, 553 and 554.
+* This follows a similar pattern to other threshold-based commodities previously noted
+* There are currently (Jan 2020) 84 instances of condition code M.
+* In the examples to the right, there are two conditions which behave more or less the same as condition type F, where the applicable punitive duty is dependent the declared price [F depends on net free at frontier price before duty].
+
+![image](https://user-images.githubusercontent.com/61055197/93821534-970fbf00-fc56-11ea-9ded-0909e536e23d.png)
+
+**Condition code Q**
+
+![image](https://user-images.githubusercontent.com/61055197/93822545-48632480-fc58-11ea-9248-e7d404094fdd.png)
+
+* Condition type Q is used in all cases where a measure is put in place to represent a licensed quota. And in all cases it refers to the single license Y100 (Special entries on the import licence AGRIM). It is used in measures of type:
+ * 122	Non preferential tariff quota
+ * 123	Non preferential tariff quota under end-use
+ * 142	Tariff preference
+ * 143	Preferential tariff quota
+* It is only used for licensed quotas; it is never used for FCFS quotas.
+
+![image](https://user-images.githubusercontent.com/61055197/93822572-5618aa00-fc58-11ea-9b8d-4556b8066802.png)
+
+**Condition code R**
+
+![image](https://user-images.githubusercontent.com/61055197/93822667-75afd280-fc58-11ea-9afb-28fda63aca2e.png)
+
+* As per scenario 1 for condition code M, this is used to apply conditions to credibility checks to ensure that the weight ‘looks right’ against the number of declared goods. The supplementary unit identifies what additional unit beyond the KGM weight must be supplied by the trader on declaring their import.
+* Again, as per condition code M, the UK will be abandoning the practise of managing credibility checks in the Taric file after EU Exit.
+
+**Condition code U**
+
+![image](https://user-images.githubusercontent.com/61055197/93822928-ddfeb400-fc58-11ea-843a-dd13f7ca6416.png)
+
+* As per scenario 1 for condition codes M & R, this is used to apply conditions to credibility checks to ensure that the declared value ‘looks right’ against the number of declared goods.
+* The supplementary unit identifies what additional unit beyond the KGM weight must be supplied by the trader on declaring their import.
+* As per condition codes M & R, the UK will be abandoning the practise of managing credibility checks in the Taric file after EU Exit.
+
+**Condition code V – The Entry price System**
+
+* The Entry Price System (EPS) is a complex mechanism to apply tiered duties to 31 agricultural products, primarily fruit.
+* The EPS is described in detail elsewhere, so this page will not go into that much detail, especially as the UK will be abandoning the Entry Price System. It supports growers of (primarily) citrus fruits in Southern Europe: the UK’s less sunny climes do not lend themselves to industrial-scale citriculture.
+
+![image](https://user-images.githubusercontent.com/61055197/93823127-359d1f80-fc59-11ea-91c2-5c72639d322e.png)
+
+* The screen above is captured from the third country duty for cherry tomatoes – this shows the EPS in action.
+* The duties that are applicable depend on the import price: the cheaper the import, the more expensive the duty
+* The purpose of this is to protect domestic growers in s. Europe from influxes of very cheap goods
+
+**Condition code V**
+
+![image](https://user-images.githubusercontent.com/61055197/93823300-7eed6f00-fc59-11ea-9028-2e0929b5b66a.png)
+
+The data for EPS-related measures is as per the example to the right – just one row (marquee below).
+
+![image](https://user-images.githubusercontent.com/61055197/93823436-b825df00-fc59-11ea-8bea-46fc0806bdb8.png)
+
+In the example above, each row is a price threshold: if the import price falls below a given threshold, then the duty from the row below is charged.
+
+![image](https://user-images.githubusercontent.com/61055197/93823318-8876d700-fc59-11ea-8a7d-c415132558cf.png)
+
+
+This is, as its name suggests a catch all that can be used to manage effectively any condition not specifically covered by the other condition codes. In practice, this seems to have been used in the past by the EU for managing certificates, much in the vein of conditions with code B, C or H. But the real reason for using this is for non-specific conditions that are not associated with a specific document.
+
+These miscellaneous conditions are linked to in much the same way that certificates are referenced, using the certificate type code and certificate code fields. Here are a few examples of conditions that are referenced by condition code Y. None of these are documents per se: they reference properties of goods or activities undertaken by traders outside of the core declaration flow.
+
+For example:
+* Y019	Request for preferential treatment for Iceland
+* Y021	Request for EEA preferential treatment
+* Y034	Derogation from export prohibition by virtue of Article 4.1 of Council Regulation (EU) 2017/1509
+* Y037	Goods exempted from the prohibition – biathlon equipment
+
+None of the conditions linked to via the condition code ‘Y’ utilise the price threshold fields.
+
+Condition code Z
+
+![image](https://user-images.githubusercontent.com/61055197/93824173-e6f08500-fc5a-11ea-966a-dd3ecf50b2ad.png)
+
+Condition code Z is used solely on national P & R measures currently, though it is by no means a stipulation that this has to be so. Indeed, all the national P & R will become homogenised with the measures inherited from the EU after EU Exit – though the management of measures to support the NI Protocol may influence the specific approach.
+
+These are the measure types where Z is used:
+
+* ATT	Attestation Document (horticulture and potatoes)
+* CEX	DCMS Open General Export Licence
+* COE	Home Office Controlled Drugs (export)
+* COI	HMI Conformity Certificate (fruit and veg) issued in UK
+* EQC	Certificate of Conformity
+* HOP	Home Office pre-cursor chemical authorisation
+* PRE	Home Office Pre-cursor chemicals
+* PRT	Home Office Controlled Drugs (import)
+
+There is no reason why this condition code should be used in preference to B, C or H. Indeed there are occasions where the Z type is used, but only one positive condition is included, which seems to make the condition type pretty redundant (e.g. with EQC measures).
+
+The advice to tariff managers would be to always use condition code B, then C then H before resorting to Z.
+
+### Key business processing rules 
+
+|    <br>#        |    <br>Rule                                                                                                                                                                                                                            |    <br>Notes                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|    <br>ME53     |    <br>The referenced measure condition must exist.                                                                                                                                                                                    |    <br>Required<br>   <br>This applies when assigning conditions components to   conditions A measure obvs has to be in existence too for a measure condition   to be generated in the first place.                                                                                                                                                                                                                                                       |
+|    <br>ME54     |    <br>The validity period of the referenced measure condition   must span the validity period of the measure.                                                                                                                         |    <br>Not required - disregard<br>   <br>As far as we can see, this is an erroneous business rule:   the measure condition table does not have a start and end date field. The   condition adopts the start and end dates of the parent measure. Similarly,   there are no start and end dates associated with a measure condition   component (or for that matter a measure component). They all adopt the date   constraints of the parent measure.    |
+|    <br>ME55     |    <br>A measure condition refers to a measure condition or to a condition   + certificate or to a condition + amount specifications.                                                                                                  |    <br>Disregard<br>   <br>This has been written so vaguely that there are no rules   to be gleaned from it                                                                                                                                                                                                                                                                                                                                               |
+|    <br>ME56     |    <br>The referenced certificate must exist.                                                                                                                                                                                          |    <br>Required<br>   <br>A certificate must exist before being assigned to a   condition – match must be made on the 2 clustered primary key fields of   certificate type code and certificate code                                                                                                                                                                                                                                                      |
+|    <br>ME57     |    <br>The validity period of the referenced certificate must   span the validity period of the measure.                                                                                                                               |    <br>Required<br>   <br>The optimal way for us to handle this is to NEVER expire   certificates – there is literally no need. However the validity start dates   and end dates of the measure and the certificate need to be checked. See note   at the foot of this document as to how null end dates have been dealt with in   terms of comparing extents – to reduce code                                                                            |
+|    <br>ME58     |    <br>The same certificate can only be referenced once by the   same measure and the same condition type.                                                                                                                             |    <br>Required<br>   <br>There should never be a requirement to apply a certificate   more than once, but it needs to be checked. Again – use the 2 pronged cluster   primary key.                                                                                                                                                                                                                                                                       |
+|    <br>ME59     |    <br>The referenced action code must exist.                                                                                                                                                                                          |    <br>Debatable<br>   <br>The measure action table should remain fixed – by making   any modifications to this table, we are creating a lot of work for downstream   systems which need to be adjusted to cater for the change (CDS, Gems,   Caesar).                                                                                                                                                                                                    |
+|    <br>ME60     |    <br>The referenced monetary unit must exist.                                                                                                                                                                                        |    <br>Required <br>   <br>Conditions are put in place to respond either to the   provision of some sort of document / license or to respond to a minimum   threshold import price – if the latter then there is a requirement to specify   a valid monetary unit, which is always likely to be GBP.                                                                                                                                                      |
+|    <br>ME61     |    <br>The validity period of the referenced monetary unit must   span the validity period of the measure.                                                                                                                             |    <br>Required - debatable<br>   <br>The unit will always be GBP or EUR – all we need to do is   to ensure that the units are not end-dated                                                                                                                                                                                                                                                                                                              |
+|    <br>ME61     |    <br>The validity period of the referenced monetary unit must   span the validity period of the measure.                                                                                                                             |    <br>Required - debatable<br>   <br>The unit will always be GBP or EUR – all we need to do   is to ensure that the units are not end-dated                                                                                                                                                                                                                                                                                                              |
+|    <br>ME62     |    <br>The combination measurement unit + measurement unit   qualifier must exist.                                                                                                                                                     |    <br>Required<br>   <br>The relationship between a measurement_unit and any   qualifer that can be used against that measurement unit is defined in the   table “measurements” – this needs to be observed fully or CDS will generate   an error. Measurements have start and end dates against them, and these also   need to be observed.                                                                                                             |
+|    <br>ME63     |    <br>The validity period of the measurement unit must span the   validity period of the measure.                                                                                                                                     |    <br>Required<br>   <br>Measurement units have start dates end dates – we need   to observe these start and end dates in the creation of measures. We are not   offering a tool to manage measurement units in the first instance.                                                                                                                                                                                                                      |
+|    <br>ME64     |    <br>The validity period of the measurement unit qualifier must   span the validity period of the measure.                                                                                                                           |    <br>Required<br>   <br>Measurement unit qualifiers have start dates end dates   – we need to observe these start and end dates in the creation of measures.   We are not offering a tool to manage qualifiers in the first instance.                                                                                                                                                                                                                   |
+|    <br>ME105    |    <br>The referenced duty expression must exist.                                                                                                                                                                                      |    <br>Required<br>   <br>There is a specified list of duty expressions that can   be used in TAP / CDS. We must not use any duty expressions that are not   valid.                                                                                                                                                                                                                                                                                       |
+|    <br>ME106    |    <br>The VP of the duty expression must span the VP of the   measure.                                                                                                                                                                |    <br>Required<br>   <br>There are a number of duty expressions that are no   longer valid – they have been end dated (in 1996 and 2016 primarily). We must   not use these.                                                                                                                                                                                                                                                                             |
+|    <br>ME108    |    <br>The same duty expression can only be used once within   condition components of the same condition of the same measure. (i.e. it can   be re-used in other conditions, no matter what condition type, of the same   measure)    |    <br>Required<br>   <br>Even if an expression that (in English) reads the same   needs to be used more than once in a measure, we must use a different   expression ID, never the same one twice.                                                                                                                                                                                                                                                       |
+|    <br>ME109    |    <br>If the flag 'amount' on duty expression is 'mandatory'   then an amount must be specified. If the flag is set to 'not permitted' then   no amount may be entered.                                                               |    <br>Required<br>   <br>The three possible values for this field on the   duty_expressions table are:<br>   <br>0 - Permitted<br>   <br>1 - Mandatory<br>   <br>2 - Not permitted<br>   <br>These values must be observed – By the way, we should   not allows users to modify the data associated with duty expressions, as the   knock on impact will be too significant.                                                                             |
+|    <br>ME110    |    <br>If the flag 'monetary unit' on duty expression is   'mandatory' then a monetary unit must be specified. If the flag is set to   'not permitted' then no monetary unit may be entered.                                           |    <br>Required<br>   <br>The three possible values for this field on the   duty_expressions table are:<br>   <br>0 - Permitted<br>   <br>1 - Mandatory<br>   <br>2 - Not permitted<br>   <br>These values must be observed – As above, we should not   allows users to modify the data associated with duty expressions.                                                                                                                                 |
+|    <br>ME111    |    <br>If the flag 'measurement unit' on duty expression is   'mandatory' then a measurement unit must be specified. If the flag is set to   'not permitted' then no measurement unit may be entered.                                  |    <br>Required<br>   <br>The three possible values for this field on the   duty_expressions table are:<br>   <br>0 - Permitted<br>   <br>1 - Mandatory<br>   <br>2 - Not permitted<br>   <br>These values must be observed – As above, we should not   allows users to modify the data associated with duty expressions.                                                                                                                                 |
+
+### Comparing null dates
+
+coalesce(validity_end_date, TO_DATE('2999-12-31', 'YYYY-MM-DD'))
+
+
+
+
