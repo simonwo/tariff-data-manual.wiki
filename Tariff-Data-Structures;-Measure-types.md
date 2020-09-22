@@ -1,20 +1,6 @@
 # Measure types
 
-```dot
-digraph "Measure Types" {
-    rankdir=LR
-    graph [id=database]
-    node [shape=record]
-    
-    Measure [label="Measure|<1>measure_sid|<2>measure_type_id|<3>..."]
-    MeasureType [label="Measure Type|<1>measure_type_id|<2>validity_start_date|<3>validity_end_date"]
-    MeasureTypeDescription [label="Measure Type Description|<1>measure_type_id|<2>language_id|<3>description"]
-
-    Measure:2 -> MeasureType:1
-    MeasureTypeDescription:1 -> MeasureType:1
-}
-```
-### Introduction to measure types
+## Introduction to measure types
 **Structure of measure types**
 
 * Each measure belongs to exactly one measure type. The measure types describe to the border systems how to execute some kind of action on the trade in question (e.g. charge a duty / require a document).
@@ -163,7 +149,7 @@ This table illustrates, per measure series, the measure types that have not been
 * According to the additive rules of thumb re: measure type series, it is unclear by what mechanism the quota (type 122) can cancel out the additional duties (safeguard).
 * The understanding is that this must have been achieved via some custom configuration in the border systems.
 
-### Measure type fields
+## Measure type fields
 
 |     Field    |  |
 |-|-|
@@ -178,7 +164,7 @@ This table illustrates, per measure series, the measure types that have not been
 |     measure.explosion.level    |     This field determines how far down the hierarchy a measure   can be ‘exploded’ according to the less than helpful elements guide.   Essentially this means that the number of digits in the hierarchy to which   measures of this type can be assigned.     Always set this to 10 for import measures and to 8 for   export measures (in declaring exports, traders are only required to declare   at 8 digit level).    |
 |     measure.type.series.id    |     The ID of the series – single alphabetical character; acts   as foreign key into the measure type series table, where additional   properties that relate to the execution of the measure types is set.    |
 
-### Logical view of measure types
+## Logical view of measure types
 **Primary duty-bearing measures – logical layout**
 
 ![image](https://user-images.githubusercontent.com/61055197/93370303-83c0b600-f848-11ea-97b1-5ee634e48173.png)
@@ -211,7 +197,7 @@ This table illustrates, per measure series, the measure types that have not been
 * I can either rejig the measures in the entire hierarchy to suit to new measure OR …
 * I can invent a new measure type “Import control for sieved fruit puree” … which is what the EU has done, and which we will also need to do in the future.
 
-### Relationship of measure types to additional code types
+## Relationship of measure types to additional code types
 
 * Relationship of measure types to additional code types
 * The joining table additional_code_type_measure_types has been created to manage the limitations as to which additional codes can be applied to which measure types.
@@ -219,7 +205,38 @@ This table illustrates, per measure series, the measure types that have not been
 * The Northern Ireland protocol is looking to bring in a revolutionary way of managing commodity codes, which may see UK commodity codes being represented as additional codes – if this is the case, then the case for this tool grows.
 * Lists of all existing relationships of the following page.
 
-![image](https://user-images.githubusercontent.com/61055197/93371576-7e646b00-f84a-11ea-8862-746dba8d1243.png)
+```dbml
+Table "Measure Types" {
+  measure_type_id int [PK]
+  validity_start_date date
+  validity_end_date date
+  trade_movement_code int
+  priority_code int
+  measure_component_applicability_code int
+  origin_dest_code int
+  order_number_capture_code int
+  measure_explosion_level int
+  measure_type_series_id int [FK]
+}
+
+Table "Additional Code Type Measure Types" {
+  measure_type_id int [FK]
+  additional_code_type_id int [FK]
+  validity_start_date date
+  validity_end_date date
+}
+
+Table "Additional Code Types" {
+  additional_code_type_id int [PK]
+  validity_start_date date
+  validity_end_date date
+  application_code int
+  meursing_table_plan_id [note: 'Always null in UK tariff']
+}
+
+Ref: "Additional Code Type Measure Types".measure_type_id > "Measure Types".measure_type_id
+Ref: "Additional Code Type Measure Types".additional_code_type_id > "Additional Code Types".additional_code_type_id
+```
 
 **Additional codes cannot be applied universally …**
 
@@ -234,14 +251,14 @@ There is an additional many to many table within the tariff database that determ
  * changes to certain measure type descriptions (trade remedies)
  * mutation of EU suspensions into UK reliefs
 
-### Data structures
+## Data structures
 
 ![image](https://user-images.githubusercontent.com/61055197/93372048-3e51b800-f84b-11ea-94e1-7beaaf87f04c.png)
 
-### Screen designs - footnotes 
+## Screen designs - footnotes 
 [THIS MIGHT BE MOVED TO A DIFFERENT SECTION SO HAVE NOT INCLUDED IT FOR NOW]
 
-### Key user needs - footnotes
+## Key user needs - footnotes
 
 |     UK Tariff Manager    |     to find measure types    |     I can view the measures associated with that measure type, view the   detail of that measure type and act as a gateway to edit the measure type.    |     There will be very little requirement to edit the detail of measure   types, however there are c. 15 descriptions that need to be edited.    |
 |-|-|-|-|
@@ -252,7 +269,7 @@ There is an additional many to many table within the tariff database that determ
 |     UK   Tariff Manager    |     to   manage the association of measure types with additional code types    |     any   newly created additional codes can be used against existing measure types and   any newly created measure types can be used against existing additional code   types.    |     This   will become a relatively important piece if the work that is being undertaken   in the Northern Ireland Protocol leads to a solution where commodities are   managed via additional codes.          This   function should be managed through the additional code type function, not   through measure types.    |
 |     UK   Tariff Manager    |     to   view the measures that are associated with a measure type    |     I   can perform bulk operations / generate bulk reports or extracts on those   measure types, as required.    |         |
 
-### Key business rules - footnotes
+## Key business rules - footnotes
 
 |     #    |     Rule    |  |     Notes    |
 |-|-|-|-|
