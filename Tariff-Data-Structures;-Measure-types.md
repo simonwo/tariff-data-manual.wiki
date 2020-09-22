@@ -231,7 +231,7 @@ Table "Additional Code Types" {
   validity_start_date date
   validity_end_date date
   application_code int
-  meursing_table_plan_id [note: 'Always null in UK tariff']
+  meursing_table_plan_id int [note: 'Always null in UK tariff']
 }
 
 Ref: "Additional Code Type Measure Types".measure_type_id > "Measure Types".measure_type_id
