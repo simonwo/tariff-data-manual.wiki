@@ -40,15 +40,9 @@ graph "Measures and Regulations" {
 }
 ```
 
-**The UK tariff is currently a combination of EU and national measures**
-
-Until the end of the Transition Period, we remain a part of the EU’s customs union. As a result of this, we do not get to determine our own trade policy: we cannot enforce our own trade agreements (though we can begin to negotiate them); we cannot impose punitive anti-dumping duties, nor can we decide our own MFN duties.
-
-But we can manage certain aspects of the duties & regulatory controls that are applied to imports and exports.
-
 The EU build all of their measures in their Taric application and then export them overnight for common application across all of the 28 member states (including us). This will continue until (at the earliest) Jan 1st 2021.
 
-Meanwhile, the UK (and all of the other members states) as permitted to manage some aspects that influence trade policy, namely:
+Meanwhile, all of the other members states are permitted to manage some aspects that influence trade policy, namely:
 
 * VAT
 * Excise
@@ -62,31 +56,25 @@ There are training packs dedicated to each of these areas, so this is just a ver
 
 ![](https://user-images.githubusercontent.com/61055197/92616842-9d955280-f2b6-11ea-850a-14bb2c5767ef.png)
 
-**Measure types & responsibilities prior to the TP**
+**Measure types & responsibilities*
 
 * There are c. 260 measure types in existence prior to the end of the Transition Period (TP).
 * Some of these have not been used in some time and can be considered as dead, even if they are not formally terminated on the database.
 * c. 80 of these are VAT and excise measures that DIT will never get involved in
 * There remain about 85 measure types that will crop up over the course of the next year and will need to be understood, even if some of these are going to be omitted from the UK tariff (in the first instance).
 * The measure types can be broadly broken in to the following groups, with the table to the right showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
-* These will evolve after the TP (Jan 2021).
 
 ![image](https://user-images.githubusercontent.com/61055197/93492809-26d60600-f903-11ea-9e0e-983b4d4db74a.png)
 
-**Measure types & responsibilities post-TP**
-
 After the Transition Period, there will be a great degree of similarity in the applicable trade measures. The UK is not revolutionising the types of trade measures that are to be imposed.
 
-The major difference in responsibility will see the MTPO team in DIT’s Trade Policy Group replacing the role of the EU in co-ordinating and maintaining the measures that were previously seen as pan-European.
-
-There are a number of other changes too, as per the notes column
 These groups of measure types are detailed in subsequent pages.
 
 ![image](https://user-images.githubusercontent.com/61055197/93492680-fc844880-f902-11ea-886c-ec0a2e3be277.png)
 
 **National P&R**
 
-There are c. 14 national prohibition and restriction type measures that are currently managed by the HMRC tariff management team. In the future, these will be translation into standard measures managed by the MTPO. After the Transition Period, there will be no differentiation between measures formerly provided by the EU and national P&R.
+There are c. 14 national prohibition and restriction type measures. After the Transition Period, there will be no differentiation between measures formerly provided by the EU and national P&R.
 
 | ID | Description | Measure count (Jan 20) | UK measure type |
 |-|-|-|-|
@@ -106,7 +94,6 @@ There are c. 14 national prohibition and restriction type measures that are curr
 | QRC | Quarantine Release Certificate | 78 | 363 |
 
 The CVD measure type is a complete duplicate of measure type 410 (Veterinary control) applied in the Taric measures.
-Measures of this type are being removed from the UK Tariff in Feb 2020.
 
 **Measures and geographical areas**
 
@@ -305,7 +292,6 @@ _Conditionally-assigned duties_
 ### Entering duties
 **Duty sentence deconstructor**
 
-* The Ruby application had some usability issues in terms of entering duties. See the subsequent guide to components, which deals in the specifics of measure components, but essentially the tariff manager needs to know the measure components and potentially select multiple of these components from dropdowns.
 * While this offers a decent route to ensure that no business rules are contravened, it is problematic in terms of screen space, especially for complex conditions, where multiple duties are dependent on those conditions.
 * In addition, it uses a lot of JavaScript, which is not great for accessibility.
 * Therefore the approach was taken to prototype something simpler – the nattily named duty sentence deconstructor.
