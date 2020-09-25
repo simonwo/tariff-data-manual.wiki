@@ -21,23 +21,23 @@ How we choose to adopt these in the UK tariff will depend on the emerging UK tra
 
 These instances are discussed in detail on subsequent pages.
 
-_Live from Day One_
+<ins>Live from Day One</ins>
 
 * Lamb, sheep and goat meat (WTO quota)
 * Beef (WTO quota)
 * Orange juice (Israel)
 
-_Live from Day One in theory_
+<ins>Live from Day One in theory</ins>
 
 * Steel (safeguards)*
 * Clothing (C. America quota of quotas)**
 
-_Agreements not yet transitioned_
+<ins>Agreements not yet transitioned</ins>
 
 * Bison meat (Canada)
 * Eggs and egg albumin (Mexico)
 
-_No longer required_
+<ins>No longer required</ins>
 
 * Tomatoes (Morocco)
 
