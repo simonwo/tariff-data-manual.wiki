@@ -24,7 +24,7 @@
 * Therefore the EU put in place, from early 2018 onwards, a set of safeguard measures to attempt to restore a pre-Trump balance of trade. These took the form of a combination of a 25% additional duty (to be charged over and above the MFN or any preference applied duty), which was then moderated by the application of quotas to certain goods that were made available to specific countries, such that the EU could take advantage of a given volume of ‘cheap’ imported products without wrecking businesses across the EU’s industrial heartlands.
 * Do not confuse safeguards with retaliatory duties, which display many overt similarities – see separate guide.
 
-Relationship with the DDaT / TRA Trade Remedies Case Mgmt System
+**Relationship with the DDaT / TRA Trade Remedies Case Mgmt System**
 
 * DDaT has also constructed a dedicated case management application for use by the TRA in managing a Trade Remedy case from initiation to completion.
 * While the subject matter is the same, there is no data link currently between this application and Tariffs.
@@ -139,9 +139,9 @@ The UK Government intends to create an efficient and effective trade remedies fr
 |    <br>561    |    <br>Notice of initiation of an anti-dumping   or countervailing proceeding    |    <br>4                |    <br>13            |    <br>19                  |
 
 * This table illustrates the current usage of measures within the UK (as shown on the UK Trade Tariff Service) related to Trade Remedies in descending order of usage
-* # Regulations denotes the number of active EU regulations that impact on the import of goods from outside of EU
-* # Measures denotes the number of individual ‘transactional’ measures that have been applied to importable goods
-* # Goods impacted denotes the number of commodity codes impacted
+*  Regulations denotes the number of active EU regulations that impact on the import of goods from outside of EU
+*  Measures denotes the number of individual ‘transactional’ measures that have been applied to importable goods
+*  Goods impacted denotes the number of commodity codes impacted
 
 ### Measure types
 **Declaration of subheading submitted to authorised use provisions (464)**
