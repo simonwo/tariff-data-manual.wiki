@@ -213,6 +213,7 @@ The UK Government intends to create an efficient and effective trade remedies fr
 * In practice, registration is most frequently requested as a result of circumvention. Circumvention is any activity designed to avoid the payment of anti-dumping or countervailing duties imposed on a particular product manufactured in and/or exported from a non-EU country.
 * Registration takes place to put in place immediate measure to help to dissuade circumvention.
 
+**Anti-dumping/countervailing review (565)**
 
 * There are multiple kinds of review that can be held with trade reviews. In most cases, the review type is an expiry review, which kicks in after the fourth year of an anti-dumping or countervailing case. However there are multiple reviews that can result in review-type measures being created.
 
@@ -220,3 +221,35 @@ The UK Government intends to create an efficient and effective trade remedies fr
 
 * Each review is accompanied by a new piece of legislation (tertiary / public notice). This measure is for informational purposes only – there is no duty or operational impact of a review measure being created.
 
+**Changes to measure type description**
+
+The following changes will be required for measure type descriptions related to Trade Remedies – essentially, any reference to “countervailing” will be replaced by a reference to “anti-subsidy’ and any reference to “definitive” will be replaced by “final”.
+
+|    <br>MEASURE TYPE ID    |    <br>DESCRIPTION (EU CURRENT)                                                  |    <br>DESCRIPTION (UK FUTURE)                                                 |
+|---------------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+|    <br>552                |    <br>Definitive   anti-dumping duty                                            |    <br>Final   anti-dumping duty                                               |
+|    <br>553                |    <br>Provisional   countervailing duty                                         |    <br>Provisional   anti-subsidy duty                                         |
+|    <br>554                |    <br>Definitive   countervailing duty                                          |    <br>Final   anti-subsidy duty                                               |
+|    <br>555                |    <br>Anti-dumping   / countervailing duty - Pending collection                 |    <br>Anti-dumping   / anti-subsidy duty - Pending collection                 |
+|    <br>561                |    <br>Notice   of initiation of an anti-dumping or countervailing proceeding    |    <br>Notice   of initiation of an anti-dumping or anti-subsidy proceeding    |
+|    <br>562                |    <br>Suspended   anti-dumping or countervailing duty                           |    <br>Suspended   anti-dumping or anti-subsidy duty                           |
+|    <br>564                |    <br>Anti-dumping   or countervailing registration                             |    <br>Anti-dumping   or anti-subsidy registration                             |
+|    <br>565                |    <br>Anti-dumping   / countervailing review                                    |    <br>Anti-dumping   / anti-subsidy review                                    |
+|    <br>566                |    <br>Anti-dumping   / countervailing statistic                                 |    <br>Anti-dumping   / anti-subsidy statistic                                 |
+|    <br>570                |    <br>Anti-dumping   / countervailing duty – Control                            |    <br>Anti-dumping   / anti-subsidy duty – Control                            |
+
+**Additional duties (695)**
+
+* Additional duties are imposed on imports of goods from overseas states in retaliation for trade activities that are seen to contravene WTO guidelines. 
+
+* This may be as a result of a formal Trade Disputes case or as a safeguarding measure. There are very few measures of this kind of the EU database currently, however those that are present are all in response to behaviour from the USA, including the recent retaliation to President Trump's steel and aluminium tariffs in which 25% duties were raised against imports of those products from the EU, Mexico and Canada. The EU exacted revenge by imposing 25% duties on multiple US-sourced products including Harley Davidson (and other) motorcycles from the USA etc.
+
+* Duties are also applied against imports of other US-sourced goods such as sweetcorn (maize), corrective glasses, denim and cranes
+
+* Additional duties are imposed on top of any other applicable duties, much in the way that anti-dumping and countervailing duties are added to the more standard duties.
+
+At a glance:
+
+* Additional duties in form of ‘safe guards’
+* Applied in retaliation to trade activities that are seen as not complying with WTO guidelines
+* Additional charge on top of standard duty
