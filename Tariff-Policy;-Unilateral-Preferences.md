@@ -82,6 +82,7 @@ Once a country is granted GSP+, the EU monitors that the beneficiary country abi
 <ins>Beneficiary countries</ins>
 
 The following countries will be members of GSP+
+
 * Armenia
 * Bolivia
 * Cape Verde
@@ -119,7 +120,7 @@ The following countries will be members of GSP+
 
 * Economic Partnership Agreements (EPAs) are trade and development agreements negotiated between the EU and African, Caribbean and Pacific (ACP) partners, aimed at promoting trade and to foster sustainable development and poverty reduction.
 * In actual fact, EPAs are identical in nature to the EU’s FTAs and are discussed in that document: they are discussed here due to joint ownership with DFID and the sustainability / developmental nature of their being.
-* The UK will adopt all of these, though the component countries will depend on who signs when, and the international political standing of these states – for example, it is not thought that the Comoros Islands will be included in the ESA EPA.
+* The UK will adopt all of these, though the component countries will depend on who signs when, and the international political standing of these states – for example, it is not thought that the Comoros Islands will be included in the ESA EPA.
 * The following EPAs exist:
  * Central Africa (Cameroon)
  * Eastern and Southern Africa (Comoros, Madagascar, Mauritius, Seychelles , Zimbabwe)
@@ -128,7 +129,7 @@ The following countries will be members of GSP+
  * West Africa (Côte d'Ivoire and Ghana)
  * Caribbean (CARIFORUM)
  * Pacific (Fiji, Samoa and Papua New Guinea)
-* See https://ec.europa.eu/trade/policy/countries-and-regions/development/economic-partnerships/index_en.htm for more
+* See [https://ec.europa.eu/trade/policy/countries-and-regions/development/economic-partnerships/index_en.htm](https://ec.europa.eu/trade/policy/countries-and-regions/development/economic-partnerships/index_en.htm) for more
 
 **Transitional Protection Measure (TPM)**
 
