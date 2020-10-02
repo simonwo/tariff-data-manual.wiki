@@ -20,7 +20,7 @@
 * 111 has never been used, while the others have been used extensively. 109 is by far the more common of the two, and is used when the unit is to be applied to both imports and exports.
 * 110 is applied when the unit is to be applied solely to the import of goods.
 
-![image](https://user-images.githubusercontent.com/61055197/94955878-2b91e100-04e3-11eb-8410-db37aeaafdde.png)
+![image](https://user-images.githubusercontent.com/61055197/94966989-24280300-04f6-11eb-85c0-926e8e9a028c.png)
 
 Supplementary unit will continue after the end of the Implementation period and will remain the responsibility of DIT MTPO.
 
