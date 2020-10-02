@@ -93,7 +93,7 @@ The ultimate (but not quiet achievable) goal is to remove tariff barriers entire
 ![image](https://user-images.githubusercontent.com/61055197/94462650-c02ed300-01b3-11eb-8dd8-139f51915206.png)
 [https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:22019A1114(01)&from=EN#page=128](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:22019A1114(01)&from=EN#page=128)
 
-**Staging of tariff rate quotas*
+**Staging of tariff rate quotas**
 
 * Contrary to tariff preference staging, the aim of TRQ staging is not quite to get to absolute zero, though in some cases the quota can disappear altogether at the end of a specified period.
 * This differentiation between choosing quotas and preferences and, by extension, staging in the two, depends on the sensitivity of the goods in question and the presence of domestic suppliers.
