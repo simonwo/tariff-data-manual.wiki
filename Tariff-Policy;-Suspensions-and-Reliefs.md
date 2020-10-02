@@ -8,6 +8,7 @@
 * There are already many suspensions in the EU tariff, as described in later slides. In the event of a No Deal, the UK will be retaining some of these, but in the form of reliefs.
 
 **What is the difference between reliefs and suspensions?**
+
 * In terms of their operation on the tariff, nothing at all.
 * A suspension and a relief both reduce the duties on the import of a good to zero or a significantly reduced rate upon invocation by the trader. A suspension is intended to be temporary; a relief could be permanent, though in the EU there is no differentiation – they are all called suspensions (in the UK they would all be reliefs).
 * The trader needs to actively indicate on their declaration that they would like to take advantage of a suspension / relief and provide the necessary documentation to back this up – this is typically an authorised use certificate or similar.
