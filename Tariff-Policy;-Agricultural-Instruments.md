@@ -3,6 +3,7 @@
 ### Introduction to agricultural instruments 
 
 There are 5 types of agricultural measure that you will need to be aware of, albeit not all are likely to be active in the UK tariff on day one. These are:
+
 * The Meursing table and Meursing codes
 * Unit prices or Simplified Procedural Values (SPVs)
 * The Entry Price System & Standard Import Values
@@ -337,7 +338,7 @@ Member States may round upwards or downwards to the nearest decimal point the su
 ![image](https://user-images.githubusercontent.com/61055197/94838935-36c70d00-040e-11eb-9734-e4d294ad4805.png)
 
 
-**The Entry Price System in Action **
+**The Entry Price System in Action**
 
 * The screen grab to the right shows a fragment of the page on the Trade Tariff Service for the import of Cider apples (0808108010).
 * There are two rows that are interesting. First, the SIV itself for Erga Omnes
@@ -364,7 +365,7 @@ Member States may round upwards or downwards to the nearest decimal point the su
 * Representative prices an be raised at any time and the prices and trigger tiers are modified regularly (once a month for chicken products).
 * There are also representative price measures for molasses, but this function has been dormant for a number of years, therefore does not need to be considered for the UK tariff.
 
-**How Representative Prices work **
+**How Representative Prices work**
 
 * The concept behind representative prices for poultry is very similar to the Entry Price System for Fruit and Vegetables, however there are a number of additional operational challenges that traders face in importing goods against this regime.
 * To the right is a view of the measures that are associated with the import of boneless chicken cuts (0207141000) from Argentina.
@@ -375,7 +376,7 @@ Member States may round upwards or downwards to the nearest decimal point the su
 
 * The first measure to be looked at is the representative price measure itself (measure type 489).
 
-* ![image](https://user-images.githubusercontent.com/61055197/94839511-0338b280-040f-11eb-806a-9a65b155bb5e.png)
+![image](https://user-images.githubusercontent.com/61055197/94839511-0338b280-040f-11eb-806a-9a65b155bb5e.png)
 
 * This is similar in purpose to the Standard Import Value measure (490) used for fruit & veg – it sets an expected acceptable import price for a good.
 * As per the regulation covering this, which is refreshed on a regular basis in the EU:
@@ -389,7 +390,7 @@ Member States may round upwards or downwards to the nearest decimal point the su
 * The importer must lodge a security (deposit)  equal to the amount of additional duty which he would have paid if the calculation of the additional duty had been made on the basis of the representative price applicable to the product in question.
 * So here is the second of the five measures explained (measure type 653):
 
-* ![image](https://user-images.githubusercontent.com/61055197/94839476-f61bc380-040e-11eb-826b-cce16308f908.png)
+![image](https://user-images.githubusercontent.com/61055197/94839476-f61bc380-040e-11eb-826b-cce16308f908.png)
 
 * Essentially, border authorities do not trust that the goods being brought in are going to be sold at the value documented on the purchasing contract: securities are lodged until the importer can prove that they are not lying.
 
