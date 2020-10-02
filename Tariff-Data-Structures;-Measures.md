@@ -56,7 +56,7 @@ There are training packs dedicated to each of these areas, so this is just a ver
 
 ![](https://user-images.githubusercontent.com/61055197/92616842-9d955280-f2b6-11ea-850a-14bb2c5767ef.png)
 
-**Measure types & responsibilities*
+**Measure types & responsibilities**
 
 * There are c. 260 measure types in existence prior to the end of the Transition Period (TP).
 * Some of these have not been used in some time and can be considered as dead, even if they are not formally terminated on the database.
@@ -131,6 +131,7 @@ For example, while Haiti is a part of CARIFORUM (both officially and in the Tari
 A measure can be assigned to a single additional code only.
 
 As with commodity codes, there are multiple fields used to link the measure to the single additional code:
+
 * additional_code_type_id
 * additional_code_id
 * additional_code_sid
@@ -138,6 +139,7 @@ As with commodity codes, there are multiple fields used to link the measure to t
 Unlike commodity codes, there is no concept of inheritance with additional codes – the code is given meaning solely by the additional code type (single digit); the additional code ID (three digits) is essentially a meaningless sequentially sourced number.
 
 An additional code is assigned to a measure for multiple reasons, which could potentially be extended in the future:
+
 * to reference a specific company which will be assigned anti-dumping or anti-subsidy duties
 * to reference the route of ingress into the Union (wheat & other cereals)
 * to reference product usage (e.g. pharmaceutical usage gets a reduced import duty)
@@ -167,7 +169,7 @@ See the additional codes training manual for more information on why additional 
 
 A measure is associated to two sets of regulations, depending on its status. These are referred to as follows:
 
-Measure-generating regulations:
+<ins>Measure-generating regulations:</ins>
 
 * The measure-generating regulation is mandatory for all measures.
 * This is the regulation that gives measures their legal base. The reference to the measure-generating regulation is split into two fields
@@ -175,8 +177,7 @@ Measure-generating regulations:
   - measure_generating_regulation_role
   - measure_generating_regulation_id
 
-
-Justification regulations:
+<ins>Justification regulations:</ins>
 
 * The term “justification” regulation is short-hand for “justification for closing” – it is used to identify the legal base that causes the regulation to be terminated in the EU. The UK does not have a similar kind of legislative function – we will not be using the justification regulation as a way of formally auditing the closure of regulations. But there are business rules that make this piece of data critical.
 * A justification regulation is not created when a measure is started unless an end-date is also supplied – however, if an end date is supplied, then the justification regulation is mandatory. If the end-date is not entered, then the justification regulation must not be supplied.
@@ -203,12 +204,12 @@ Justification regulations:
   - directly assigned to the measure under all circumstances
   - conditionally assigned to the measure in certain conditions
 
-_Directly-assigned duties_
+<ins>Directly-assigned duties</ins>
 
 * Directly-assigned duties are assigned to measures via the measure_components table
 * A duty (direct- or conditionally-assigned) is often made up of more than one component, which are sequenced in ascending order, according to their duty_expression ID
 
-_Conditionally-assigned duties_
+<ins>Conditionally-assigned duties</ins>
 
 * Conditionally-assigned duties are assigned to measures via the measure_condition_components table, via the measure_conditions table.
 * These state that a certain condition needs to be fulfilled for the duty to apply, e.g. a certain entry price or supply of a certificate.
@@ -432,5 +433,4 @@ The import control team should eventually review the complexity of this and redu
 * I can either rejig the measures in the entire hierarchy to suit to new measure OR …
 * I can invent a new measure type “Import control for sieved fruit puree” … which is what the EU has done, and which we will also need to do in the future.
 
-[have not included from page 60-88]
-[have not included create new measures section in this section]
+[have not included 'create new measures' section - pages 60-88 in powerpoint]
