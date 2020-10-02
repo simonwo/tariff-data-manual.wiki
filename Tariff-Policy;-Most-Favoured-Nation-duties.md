@@ -55,6 +55,7 @@ This allows a reduced or zero rate of customs duty on some goods when used for s
 End-Use Relief is available on certain goods imported into the EU that are to be put to a specific use within the customs territory of EU. To be eligible for End-Use Relief, products must meet defined criteria and be identified in the Trade Tariff.
 
 End-use goods include:
+
 * shipwork goods
 * aircraft and parts
 * hydrocarbon oil
