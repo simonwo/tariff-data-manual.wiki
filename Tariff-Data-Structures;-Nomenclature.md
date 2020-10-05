@@ -1,23 +1,27 @@
 # Nomenclature
 
-Combined Nomenclature, Harmonised System - Structure
+### Background
 
-HS - Harmonised System
+**Combined Nomenclature, Harmonised System - Structure**
+
+<ins>HS - Harmonised System</ins>
 
 * The first six digits of the code numbers of the tariff or TARIC have been regulated by the World Customs Organization (WCO) in the form of the HS nomenclature world-wide since 1988.
 * HS is currently used in 176 countries. A revision takes place regularly, roughly every 5 years (so far, 1996, 2002, 2007, 2012, 2017). Next change anticipated in 2022.
 
-CN - Combined Nomenclature
+<ins>CN - Combined Nomenclature</ins>
 
 * The "Combined Nomenclature" is published in the Official Journal of the European Community in October each year and specifies the first eight digits of the Tariff/Taric, as well as third country tariff rates for the following year. This eight-digit nomenclature can not be changed over a period of one year and applies both in the EU and the Associated States (BG, RO, TR, etc.).
 
-TARIC - Tarif Intégré Communautaire / Tarif intégré des Communautés européennes
+<ins>TARIC - Tarif Intégré Communautaire / Tarif intégré des Communautés européennes</ins>
 
 * Taric, the tariff rate of the European Communities, is the same as the CN in the first eight digits. There is, therefore, a uniform marking for customs purposes and statistics. The Taric is subdivided however by the Taric sub-positions (from the ninth place) more deeply.
 * As the combined nomenclature is not sufficiently detailed to support the community tariff and commercial legislation, the 8-digit codes can be broken down into 10-digit codes called "TARIC codes". 
 * These codes are created at any time, according to the legislative needs.
 
-image
+
+![image](https://user-images.githubusercontent.com/61055197/95098814-0db4be00-0727-11eb-9a6d-6fc92145d3a9.png)
+
 
 **Harmonised system sections**
 
@@ -26,7 +30,9 @@ image
 * Each chapter, which is a subdivision of a section, is fully self-contained within the logical section.
 * Sections are represented by Roman numerals (1 to 21 / I to XXI)
 
-image
+
+![image](https://user-images.githubusercontent.com/61055197/95098835-13aa9f00-0727-11eb-8451-0e1702cbfcc1.png)
+
 
 |    <br>ID      |    <br>Description                                                                                                                                                                                                   |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -64,8 +70,6 @@ image
 * There is a total of 24,504 commodity codes (as of 1st December 2019): of these 15,887 are declarable end-lines (see definition later).
 
 ![image](https://user-images.githubusercontent.com/61055197/93874914-fd82f480-fccb-11ea-86f0-d5afa1ac5272.png)
-
-**Concept definition & terminology 2**
 
 There are three key concepts to understand in this section. All of these have a significant impact on the measures that can be defined and managed by Tariff Managers:
 
