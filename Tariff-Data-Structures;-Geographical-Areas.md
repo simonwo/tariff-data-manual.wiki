@@ -8,7 +8,8 @@
 * A quota though may be assigned to multiple geographical area entities. While this is the case in the EU, the UK is trying to abandon this, for example there is a wine quota (09.1530) in use for the West Balkan countries1 that is going to be split into 6 individual quotas post-implementation period.
 * A geographical area that is defined as being a country group will have one or more countries (or regions) designated as members of that country group.
 
-### Identifying geographical areas
+**Identifying geographical areas**
+
 * An identifier for a country group (geographical_area_id) is structured depending on the type of area in question.
 * The geographical code field dictates what type of geographical area is involved:
    - 0 Country
@@ -22,7 +23,8 @@
    - For nationally setup groups (historically managed by HMRC), the groups are alpha-numeric, for example F006 (Phytosanitary certificates)
 
 
-### About country groups
+**About country groups**
+
 The last example on the previous page (F006 Phytosanitary certificates) shows that the country groups do not have to align to an enshrined globally understood trading entity like EU (1011), CARIFORUM (1033) or GSP LDC (2005).
 
 Because the meat and drink of Taric and TAP is to produce measures, which can be connected to just one single geographical area, it is often simpler just to create a group of countries and apply the measure to the group and not the individual countries.
@@ -31,7 +33,7 @@ This can often be at the expense of making total sense however. For example, to 
 
 ![](https://user-images.githubusercontent.com/61055197/92506166-eee10b80-f1fc-11ea-9d9a-ef1157fad306.png)
 
-## Geographical area membership
+### Geographical area membership
 Geographical areas that represent country groups (area code 1) are designed to include member countries
 
 A geographical area group can only contain regions or countries (area codes 0 and 2), not other geographical area groups – any attempt to assign a country group to another country group as a member must not be permitted and cause a business rule failure at HMRC. A geographical area’s membership of a country group is bookended by a start date and potentially and end date, where absolutely required.
@@ -42,14 +44,16 @@ Steel safeguards work on country groups created specifically for the purpose of 
 
 The UK may choose to create country groups to apply specific regulatory controls.
 
-### Relationship of measures to geographical areas
+**Relationship of measures to geographical areas**
+
 * All measures are assigned to precisely one geographical area.
 * That area may be a country, region (non-incorporated country) or a group of countries.
 * If the geographical area is a country group, then it is possible to exclude (one or more) members of that country group from the measure via inclusion in the measure_excluded_geographical_areas table.
 * The excluded country must be a member of that group.
 * Please note: both the excluded_geographical_area and geographical_area_id fields refer to the excluded country, not the group.
 
-### Relationship of quotas to geographical areas
+**Relationship of quotas to geographical areas**
+
 * All quotas need to be represented both as measures and within the structures related to quotas.
 * With licensed quotas, these are only represented by quotas.
 * The relationship of geographical areas to quotas needs to be reflected in both the measures and quotas structures (except for licensed quotas).
