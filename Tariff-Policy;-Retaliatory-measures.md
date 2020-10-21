@@ -1,4 +1,4 @@
-# Retaliatory Measures
+# Retaliatory measures
 
 **History of retaliatory measures**
 
