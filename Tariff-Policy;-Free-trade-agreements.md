@@ -1,4 +1,4 @@
-# Free Trade Agreements
+# Free trade agreements
 
 **The EU’s Free Trade Agreements and Economic Partnership Agreements**
 
