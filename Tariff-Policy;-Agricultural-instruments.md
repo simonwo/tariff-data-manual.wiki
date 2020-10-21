@@ -1,4 +1,4 @@
-# Agricultural Instruments 
+# Agricultural instruments 
 
 ### Introduction to agricultural instruments 
 
