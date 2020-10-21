@@ -1,4 +1,4 @@
-# Quota Suspensions
+# Quota suspensions
 
 **Background to Quotas**
 
