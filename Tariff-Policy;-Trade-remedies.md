@@ -1,4 +1,4 @@
-# Trade Remedies
+# Trade remedies
 
 ### Introduction to Trade Remedies
 
