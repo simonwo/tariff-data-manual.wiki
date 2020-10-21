@@ -1,4 +1,4 @@
-#  Miscellaneous Measures
+#  Miscellaneous measures
 
 **SAD guidance & credibility checks, monitoring measure types**
 
