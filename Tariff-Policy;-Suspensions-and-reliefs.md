@@ -1,4 +1,4 @@
-# Suspensions and Reliefs
+# Suspensions and reliefs
 
 ### Introduction to suspensions and reliefs
 
