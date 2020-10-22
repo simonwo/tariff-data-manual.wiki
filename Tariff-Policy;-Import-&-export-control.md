@@ -33,7 +33,7 @@ The following measure types, which behave as prohibitions, are set up with measu
 * In most cases, the restrictions is set up as a pair of items:
   * one describing what should happen if the conditions are fulfilled
   * the other describing what happens if the conditions are not fulfilled
-* To the right is the simplest of all – import control on cat and dog fur.
+* Below is the simplest of all – import control on cat and dog fur.
 * Some are vastly more complex – much more definition of the complexity and logic is included in the training guide to measure conditions.
 
 ![image](https://user-images.githubusercontent.com/61055197/94949525-f54f6400-04d8-11eb-8b96-4a2fdc2e8f41.png)
