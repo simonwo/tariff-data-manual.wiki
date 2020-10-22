@@ -3,7 +3,7 @@
 ### Introduction to measure conditions
 
 * Not all measures apply in all circumstances – approximately half of all the measures on the EU database are usable by traders only under certain conditions – for example, the presentation of a document.
-* The screen grab to the right (top) show ‘bison carcasses’ on the UK Trade Tariff Service.
+* The screen grab below show ‘bison carcasses’ on the UK Trade Tariff Service.
 * The highlighted column indicates all the conditions that apply to the import of the good under certain circumstances.
 * Below shows the detail of the condition for veterinary control – an EU wide measure that ensures that animal product is checked by the relevant professionals before ingress to the EU to protect against lower standards.
 * The pages below identify
@@ -56,7 +56,7 @@ A condition code identifies what sort of condition is to be fulfilled in order f
 
 ![image](https://user-images.githubusercontent.com/61055197/93781575-6cefda00-fc21-11ea-859e-6d27c3c1cd0e.png)
 
-* Going back to the list of condition codes, there are a number of condition codes which make reference to a minimum or maximum import price, otherwise known as a reference price (or trigger price). These are highlighted in blue to the left.
+* Going back to the list of condition codes, there are a number of condition codes which make reference to a minimum or maximum import price, otherwise known as a reference price (or trigger price). These are highlighted in blue above.
 * The most frequent & volatile example of this in the EU tariff is condition type V – this is used to manage the Entry Price System (detailed later).
 
 ![image](https://user-images.githubusercontent.com/61055197/93781509-5b0e3700-fc21-11ea-9229-629cd227fe9b.png)
@@ -105,9 +105,9 @@ The different varieties of condition code are really just variations on two them
 ### Action codes
 
 * If the condition code identifies the type of condition that has to be met, then the action code identifies the type of action that will be taken in response.
-* The table to the right lists the action codes that can be associated with a condition
+* The table below lists the action codes that can be associated with a condition
 * The action code is mandatory – there is no value in a condition if there is no action to be taken on the back of it.
-* The list to the right is initially daunting – it is simplified when one observes that most action codes have a positive / negative variant: most action codes come in pairs
+* The list below is initially daunting – it is simplified when one observes that most action codes have a positive/negative variant: most action codes come in pairs
 
 | ID | Description                                                                                                                           |
 |----|---------------------------------------------------------------------------------------------------------------------------------------|
@@ -183,7 +183,7 @@ The following pairs of action codes always go together:
 **AND / OR logic for condition codes**
 
 * Conditions are grouped together according to their condition code.
-* Within that group, the individual conditions are grouped together in an OR relationship, for example, in the conditions associated with the B condition code to the right, only one of the three noted goods needs to be provided, however it must be provided alongside one of the other conditions from block E being met (provision of a document or the weight of the imported good being below 2kg).
+* Within that group, the individual conditions are grouped together in an OR relationship, for example, in the conditions associated with the B condition code below, only one of the three noted goods needs to be provided, however it must be provided alongside one of the other conditions from block E being met (provision of a document or the weight of the imported good being below 2kg).
 * In this way, an additional tier is added to the logical condition model via the condition code grouping.
 
 ![image](https://user-images.githubusercontent.com/61055197/93788967-2b632d00-fc29-11ea-8ebf-af4fafc689d7.png)
@@ -292,7 +292,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 * These conditions allow duties to be charged against imported goods subject to Trade Remedies (Anti dumping or anti subsidy duties) that are dependent upon the unit price of the import.
 * This is significantly less commonly used than condition code A, which is also used to apply conditional logic to the trade of a good subject to an AD / AS duty, but remains an option for the TRA: there are 119 such conditions against 17,000 + of type A.
-* In the example to the right on measure 3571830 on commodity 2933610000 (melamine), there are two F-type conditions, which are dependent on the import price: the duties are set accordingly.
+* In the example below on measure 3571830 on commodity 2933610000 (melamine), there are two F-type conditions, which are dependent on the import price: the duties are set accordingly.
 * What these conditions say is:
  * if the goods is imported at a price of higher than €1153 per tonne, then apply zero additional punitive duty (condition 1)
  * BUT if the import of the good is at a lower price, apply the difference between the import price and the punitive duty
@@ -300,7 +300,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 ![image](https://user-images.githubusercontent.com/61055197/93797978-d75e4580-fc34-11ea-8b9e-1f889fbadd51.png)
 
-Condition code L
+**Condition code L**
 
 ![image](https://user-images.githubusercontent.com/61055197/93821295-48622500-fc56-11ea-9b0b-ef497953d502.png)
 
@@ -309,7 +309,7 @@ Condition code L
 * The UK is not going to be taking on this policy, unless plans change between now and the end of 2020.
 * The policy is far too complex to describe here, but is described in detail in the general training manual.
 
-**Condition code M **
+**Condition code M**
 
 ![image](https://user-images.githubusercontent.com/61055197/93821499-852e1c00-fc56-11ea-9f43-33ec45d62b84.png)
 
@@ -325,7 +325,7 @@ Condition code L
 * The second circumstance will continue after EU Exit, as it deals with Trade Remedies. The existing conditions of this type are against measure type ID 552 Definitive anti-dumping duty, but there is no reason why this would not also be assigned to measure types 551, 553 and 554.
 * This follows a similar pattern to other threshold-based commodities previously noted
 * There are currently (Jan 2020) 84 instances of condition code M.
-* In the examples to the right, there are two conditions which behave more or less the same as condition type F, where the applicable punitive duty is dependent the declared price [F depends on net free at frontier price before duty].
+* In the examples below, there are two conditions which behave more or less the same as condition type F, where the applicable punitive duty is dependent the declared price [F depends on net free at frontier price before duty].
 
 ![image](https://user-images.githubusercontent.com/61055197/93821534-970fbf00-fc56-11ea-9ded-0909e536e23d.png)
 
@@ -359,6 +359,8 @@ Condition code L
 
 **Condition code V – The Entry price System**
 
+![image](https://user-images.githubusercontent.com/61055197/93823300-7eed6f00-fc59-11ea-9028-2e0929b5b66a.png)
+
 * The Entry Price System (EPS) is a complex mechanism to apply tiered duties to 31 agricultural products, primarily fruit.
 * The EPS is described in detail elsewhere, so this page will not go into that much detail, especially as the UK will be abandoning the Entry Price System. It supports growers of (primarily) citrus fruits in Southern Europe: the UK’s less sunny climes do not lend themselves to industrial-scale citriculture.
 
@@ -366,17 +368,13 @@ Condition code L
 
 * The screen above is captured from the third country duty for cherry tomatoes – this shows the EPS in action.
 * The duties that are applicable depend on the import price: the cheaper the import, the more expensive the duty
-* The purpose of this is to protect domestic growers in s. Europe from influxes of very cheap goods
-
-**Condition code V**
-
-![image](https://user-images.githubusercontent.com/61055197/93823300-7eed6f00-fc59-11ea-9028-2e0929b5b66a.png)
-
-The data for EPS-related measures is as per the example to the right – just one row (marquee below).
+* The purpose of this is to protect domestic growers in s. Europe from influxes of very cheap goods.
 
 ![image](https://user-images.githubusercontent.com/61055197/93823436-b825df00-fc59-11ea-8bea-46fc0806bdb8.png)
 
 In the example above, each row is a price threshold: if the import price falls below a given threshold, then the duty from the row below is charged.
+
+The data for EPS-related measures is as per the example to the below – just one row (marquee below).
 
 ![image](https://user-images.githubusercontent.com/61055197/93823318-8876d700-fc59-11ea-8a7d-c415132558cf.png)
 
