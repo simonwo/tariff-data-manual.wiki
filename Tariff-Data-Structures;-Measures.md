@@ -62,7 +62,7 @@ There are training packs dedicated to each of these areas, so this is just a ver
 * Some of these have not been used in some time and can be considered as dead, even if they are not formally terminated on the database.
 * c. 80 of these are VAT and excise measures that DIT will never get involved in
 * There remain about 85 measure types that will crop up over the course of the next year and will need to be understood, even if some of these are going to be omitted from the UK tariff (in the first instance).
-* The measure types can be broadly broken in to the following groups, with the table to the right showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
+* The measure types can be broadly broken in to the following groups, with the table below showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
 
 ![image](https://user-images.githubusercontent.com/61055197/93492809-26d60600-f903-11ea-9e0e-983b4d4db74a.png)
 
@@ -313,7 +313,7 @@ A measure is associated to two sets of regulations, depending on its status. The
   - MAX 18.90 % + 16.50 EUR / 100 kg
 * If you copy this into the Duty field, you get a translation of it into the 4 clauses (parts field) and from there into the 4 respective measure components
 * Most important thing to note is that actually clauses 1, 3 and 4 are effectively the same duty expression – the tool has worked out not to repeat an existing duty expression, hence 01 becomes 04, which becomes 19, so as to not repeat and break business rule ME43.
-* The validity column to the right is just a check (adding 1, 2, 4 and 8 to make 15) that the expression is valid according to the criteria noted bottom left.
+* The validity column is just a check (adding 1, 2, 4 and 8 to make 15) that the expression is valid according to the criteria noted bottom left.
 * The PHP is rough and ready but should be easily interpretable for translation into Python and componentisation.
 
 ### Screens – measures
