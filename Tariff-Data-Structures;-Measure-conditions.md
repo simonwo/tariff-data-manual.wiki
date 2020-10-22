@@ -1,4 +1,4 @@
-# Measures conditions
+# Measure conditions
 
 ### Introduction to measure conditions
 
