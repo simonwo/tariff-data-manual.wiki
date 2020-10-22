@@ -367,7 +367,7 @@ For each line in the conditions column, this is what is meant:
 * green – the action code
 * black – the applicable duties
 
-Not all elements are likely to occur together – in fact the nature of conditions is such that there will either be a reference price or there will be a requirement for a certificate, not both, as per the example to the left. Taking the first row, against commodity 85 41 40 90 41 and additional code B845, the following data applies:
+Not all elements are likely to occur together – in fact the nature of conditions is such that there will either be a reference price or there will be a requirement for a certificate, not both, as per the example above. Taking the first row, against commodity 85 41 40 90 41 and additional code B845, the following data applies:
 
 * Condition 1 of type A, which requires certificate D018, in which case the declared subheading is allowed
 * Condition 2 of type A, which states that if no certificate is provided, then the declared subheading is not allowed (i.e. the counterpoint to condition 1)
@@ -390,7 +390,7 @@ Not all elements are likely to occur together – in fact the nature of conditio
 
 ![image](https://user-images.githubusercontent.com/61055197/92722796-07b60200-f360-11ea-893d-81cdfcffa2be.png)
 
-The image to the left shows the 99 footnotes that currently apply to the import of various dual use goods into the EU.
+The image to the above shows the 99 footnotes that currently apply to the import of various dual use goods into the EU.
 
 The import control team should eventually review the complexity of this and reduce, however it is unlikely to happen for day one.
 
