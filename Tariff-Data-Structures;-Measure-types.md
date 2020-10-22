@@ -29,7 +29,7 @@ Any changes to measures, additions of new measures will need to be agreed by HMR
 * Some of these have not been used in some time and can be considered as dead, even if they are not formally terminated on the database.
 * c. 80 of these are VAT and excise measures that DIT will never get involved in.
 * There remain about 100 measure types that will crop up over the course of the next year and will need to be understood, even if some of these are going to be omitted from the UK tariff (at least in the first instance).
-* The measures that we need to manage can be broadly broken in to the following groups, with the table to the right showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
+* The measures that we need to manage can be broadly broken in to the following groups, with the table below showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
 * These will evolve after the IP (Jan 2021).
 
 |     Responsibility    |     Instrument    |
