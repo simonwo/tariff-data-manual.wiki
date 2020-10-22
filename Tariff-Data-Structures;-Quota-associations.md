@@ -93,7 +93,7 @@ Quota associations are used:
 ![image](https://user-images.githubusercontent.com/61055197/94262386-513f4900-ff2b-11ea-886d-f591beebd9f7.png)
 
 * Page 3 of the noted regulation shows the effect and implementation of quota associations (EQ type).
-* The red marquee to the left shows the details of this specific sheep and goat meat quota for New Zealand (the same applies to other countries).
+* The red marquee above shows the details of this specific sheep and goat meat quota for New Zealand (the same applies to other countries).
 * The EU is allowed to import 228,254 tonnes of meat from New Zealand annually. The notes above the final column are instrumental – “in tonnes of carcase weight equivalent” illustrates there is a calculation to undertake for goods of various different types in order to determine “what constitutes a tonne”.
 * In this case bone-in carcases are counted as 1 tonne, boneless mutton / sheep counts as 1.81 tonnes and boneless lamb counts as 1.67 tonnes. These values are reflected in the coefficients on the printed regulation and also in the quota associations table in the database (orange marquee). This setup is echoed with Bison meat (Canada).
 
@@ -206,7 +206,7 @@ COMMISSION IMPLEMENTING REGULATION (EU) No 481/2012 of 7 June 2012 laying down r
 
 Orange juice from Israel
 
-* The Israel orange juice quota association is designed to limit the import of a certain range of orange juice commodity codes into the EU (and in future the UK). As per the diagram to the right, taken from the EU’s regulation 1154/2009, main quota 09.1331 is set up to accept a large volume (35,000 tonnes) of all orange juice commodities
+* The Israel orange juice quota association is designed to limit the import of a certain range of orange juice commodity codes into the EU (and in future the UK). As per the diagram below, taken from the EU’s regulation 1154/2009, main quota 09.1331 is set up to accept a large volume (35,000 tonnes) of all orange juice commodities
 * Sub quota 09.1333 is set up to allow a max of 21,280 tonnnes of juice in smaller containers
 * Due to the association, when a trader brings in goods against either of the quotas, the main quota is decremented: when the sub quota (small containers) is exhausted, traders may still continue to bring goods in on the main quota, provided they are not the commodities that identify small containers of orange juice.
 * This quota is set up with relation type NM (Normal – restrictive to main quota), such that a quantitive limit is applied to the sub quota
