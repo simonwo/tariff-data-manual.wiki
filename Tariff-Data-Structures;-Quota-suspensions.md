@@ -10,11 +10,11 @@
 
 > Quota suspensions are applicable only to First Come First Serve quotas
 
-What are quota suspensions?
+**What are quota suspensions?**
 
 * Quota suspensions are functions that are enabled in legal text to allow for First Come First Serve quotas to be made effectively unavailable to traders for a given period of time, for a number of reasons – these reasons are typically written into the initial legal text, such that there is no requirement to legislate to bring in the suspension.
 * Some typical reasons are as follows:
-  * The administrative costs of running the quota mean that there is no value in doing so while the MFN rate is equal to or lower than the in-quota rate – for example, the image to the right is a fragment of EU regulation “2016/1219, amending Council Regulation (EC) No 499/96 as regards Union tariff quotas for certain fish and fishery products originating in Iceland” – the footnote explains why the quota is suspended from 15 Feb to 15 June.
+  * The administrative costs of running the quota mean that there is no value in doing so while the MFN rate is equal to or lower than the in-quota rate – for example, the image to the below is a fragment of EU regulation “2016/1219, amending Council Regulation (EC) No 499/96 as regards Union tariff quotas for certain fish and fishery products originating in Iceland” – the footnote explains why the quota is suspended from 15 Feb to 15 June.
   * e.g. for fishing quotas, a quota is applicable only while overall catch volumes do not exceed a given amount.
 
 ![image](https://user-images.githubusercontent.com/61055197/94133161-35b73e00-fe58-11ea-8e5f-5c80d579475a.png)
