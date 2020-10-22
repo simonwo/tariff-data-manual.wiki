@@ -66,10 +66,11 @@
 * The UK refers to the full list of products in the UK Tariff as the Goods Classification – this is synonymous with the broad name for the full list of products: goods nomenclature or just nomenclature.
 * In the EU, this is referred to under multiple names: often the EU refers to the Tariff as the “Combined Nomenclature” (CN), though officially this refers only to the first 8 digits of the code.
 * Within the broader body, the individual elements referring to specific products are called commodity codes.
-* The commodity code is what is entered into the SAD (C88) form – the Single Administrative Document that acts as the import declaration form – see ringed box to the right.
+* The commodity code is what is entered into the SAD (C88) form – the Single Administrative Document that acts as the import declaration form – see ringed box below.
 * There is a total of 24,504 commodity codes (as of 1st December 2019): of these 15,887 are declarable end-lines (see definition later).
 
-![image](https://user-images.githubusercontent.com/61055197/93874914-fd82f480-fccb-11ea-86f0-d5afa1ac5272.png)
+![image](https://user-images.githubusercontent.com/61055197/96881070-c98b2280-1475-11eb-8ca5-08181532ec9b.png)
+
 
 There are three key concepts to understand in this section. All of these have a significant impact on the measures that can be defined and managed by Tariff Managers:
 
@@ -81,7 +82,7 @@ There are three key concepts to understand in this section. All of these have a 
 
 **Commodity codes, product line suffixes and indents in practice**
 
-* The schematic to the right illustrates a ‘hierarchy’ starting from the very first commodity code in the Tariff (0100 00 00 00) down to the last end-line under the 1st major HS heading branch (0101 90 00 00), i.e. Live horses, asses, mules and hinnies
+* The schematic below illustrates a ‘hierarchy’ starting from the very first commodity code in the Tariff (0100 00 00 00) down to the last end-line under the 1st major HS heading branch (0101 90 00 00), i.e. Live horses, asses, mules and hinnies
 * This shows the commodity codes, split into segments for ease of reading, the product line suffix and the indent, as well as the current description of the commodity code.
 * The physical indent on the description matches the indent field.
 * Hence, Horses is a ‘child’ of ‘Live horses, asses, mules and hinnies’ and ‘Pure-bred breeding animals’ is a child of ‘Horses’ – however these relationships are inferred, not explicit.
@@ -101,10 +102,11 @@ If one were to try and print out the whole commodity tree (c. 24,500 lines), you
 * There are two rules that define whether or not a good is declarable, i.e. whether or not it can be entered onto a SAD form:
 * first, a good must have a product line suffix (PLS) of “80”: anything else cannot be traded – these commodity codes are in the database purely as structural fillers
 * second, a good must be an end-line aka a leaf. i.e. it must not have any children.
-* In the example to the left, the declarable commodities are those with a      against them
+* In the example below, the declarable commodities are those with a **D** against them
 * Although 0101 29 00 00, 01010 00 00 00 and 0101 00 00 00 all have a PLS of “80”, they all have child codes underneath them, therefore cannot be declared.
 
-![image](https://user-images.githubusercontent.com/61055197/93875556-18099d80-fccd-11ea-9413-83b915134c58.png)
+![image](https://user-images.githubusercontent.com/61055197/96892856-f80efa80-1481-11eb-9750-c4abc5f193cb.png)
+
 
 * In the example above (red marquee), it is interesting to note (and this is key in understanding where a product line suffix other than “80” is used), that there are two items with the commodity code 0101 21 00 00.
 * One has a PLS of 10, the other has a PLS of 80.
@@ -140,7 +142,7 @@ If one were to try and print out the whole commodity tree (c. 24,500 lines), you
 
 ![image](https://user-images.githubusercontent.com/61055197/93876547-ee517600-fcce-11ea-91b2-4eaeb49a4fcc.png)
 
-* The graph to the left shows the peaks and troughs of nomenclature management over the last 10 years
+* The graph above shows the peaks and troughs of nomenclature management over the last 10 years
 * The 2 big peaks are on 1st Jan 2012 and 1st Jan 2017, the to dates in the last 10 years where the WCO has made alterations to their HS6 structures.
 * Every non-WCO year follows a similar peak / trough structure
 * Big peak in Jan (annual CN code changes, smaller peak in July (new suspension), ad hoc for the rest of the year
