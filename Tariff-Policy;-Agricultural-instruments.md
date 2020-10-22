@@ -21,7 +21,7 @@ There are 5 types of agricultural measure that you will need to be aware of, alb
 
 **The Meursing table**
 
-* The trader works out the constituent parts of sugar, butter etc, looks for the correct cell in the table to the right for their product’s recipe.
+* The trader works out the constituent parts of sugar, butter etc, looks for the correct cell in the table below for their product’s recipe.
 * The then declares this number, prefaced by the Meursing identifier “7”, on their import declaration form, after which the duty is calculated in the border system.
 
 ![image](https://user-images.githubusercontent.com/61055197/94799734-7fb19e00-03db-11eb-98ea-d0f286d96b97.png)
@@ -93,13 +93,16 @@ Whether this is deliverable by 2021 is in doubt.But the UCC includes Meursing,
 
 * Meursing codes break the mould in nearly every way. Everything you have learnt about the tariff, relearn it for Meursing codes.
 * First, these are the sole instances in the tariff of duties (measures and measure components) being assigned against an additional code alone, and not against a combination of commodity code and additional code.
-* The Image top right shows the absence of commodity code (goods_nomenclature_item_id) but presence of the Meursing additional code (7012)
+* The image below shows the absence of commodity code (goods_nomenclature_item_id) but presence of the Meursing additional code (7012)
+
+![image](https://user-images.githubusercontent.com/61055197/96895115-f6463680-1483-11eb-8fcf-ded6cf5a7117.png)
+
 * The measure type of 674 indicates that this duty, once calculated with the specific ingredient percentages, will insert a duty to replace an EA (agricultural component) placeholder.
-* The duties assigned to this measure are highlighted in the image right bottom.
+* The duties assigned to this measure are highlighted in the image below.
 * Read more about this in the measure components guide, which explains what all these fields mean in detail.
 * Basically this means “add a duty equal to 17.18 Euros per 100kg (1 decitonne)” to any measure that includes an EA placeholder, regardless of the commodity code.
 
-![image](https://user-images.githubusercontent.com/61055197/94802223-29465e80-03df-11eb-8552-4587846a6b7d.png)
+![image](https://user-images.githubusercontent.com/61055197/96895174-0bbb6080-1484-11eb-9092-e29541314c0c.png)
 
 **Calculating Meursing duties on complex duties**
 
@@ -213,7 +216,7 @@ It is not clear what is going on with Switzerland (CH), why there is just a subs
 |    <br>672024         |    <br>32.49                    |    <br>29.24                    |    <br>0.89996922    |    <br>0.9        |
 |    <br>etc.           |                                 |                                 |                      |                   |
 
-* The table to the left shows the following, for Meursing duties in the Singapore trade agreement, which has 2 reduction indicators and all three ingredient axes:
+* The table above shows the following, for Meursing duties in the Singapore trade agreement, which has 2 reduction indicators and all three ingredient axes:
   * column 1 – measure type, concatenated with additional code (would reach all the way down to 996 with the same results)
   * column 2 – duties applicable that ‘recipe’ for the given axis (AC, SD or FD) under reduction indicator 1 (full duty, no reduction)
   * column 3 – duties applicable that ‘recipe’ for the given axis (AC, SD or FD) under reduction indicator 2 (preferential reduction on Meursing duties applies)
@@ -320,7 +323,7 @@ Member States may round upwards or downwards to the nearest decimal point the su
 **The relationship of SIVs to SPV**
 
 * There are 7 commodity codes (data from 2019), where both SIVs and SPVs apply (below).
-* The two pivot tables to the right show the usage of SPVs and SIVs throughout a year on commodity code 0805102200 (Sweet oranges).
+* The two pivot tables below show the usage of SPVs and SIVs throughout a year on commodity code 0805102200 (Sweet oranges).
 * The tables show that the SIV applies while the EPS is running (in the EU) and the SPV applies when it does not, according to European growing (marketing) seasons. SPV and SIV are never concurrent on the same commodity code.
 
 ![image](https://user-images.githubusercontent.com/61055197/94838284-3ed27d00-040d-11eb-8e29-feeb7834b4a8.png)
@@ -328,7 +331,7 @@ Member States may round upwards or downwards to the nearest decimal point the su
 **SIVs and key origins**
 
 * The Entry Price Systems is not one-size fits all. There are multiple countries which have specific SIVs that differ from the SIV applied to MFNs (this is never the case with SPVs).
-* For example, on the commodity to the right (Monreales – 0805220011 [a type of clementine]), there are multiple geography-specific SIV rates, as per the image to the right, showing the applicable measures for Israel (which has its own SIV for monreales), compares to the SIV for Erga Omnes (bottom right).
+* For example, on the commodity below (Monreales – 0805220011 [a type of clementine]), there are multiple geography-specific SIV rates, as per the image below, showing the applicable measures for Israel (which has its own SIV for monreales), compares to the SIV for Erga Omnes.
 * This is a reflection of the prices of goods when they are gathered in the EU markets on a per origin basis.
 * The following slide shows the countries which have their own SIV values (2019 Jan 1st onwards).
 * Erga Omnes (1011) has full coverage, while other nations’ SIVs are very specific, e.g. for Australia, the EU has SIVs solely for apples
@@ -340,7 +343,7 @@ Member States may round upwards or downwards to the nearest decimal point the su
 
 **The Entry Price System in Action**
 
-* The screen grab to the right shows a fragment of the page on the Trade Tariff Service for the import of Cider apples (0808108010).
+* The screen grab below shows a fragment of the page on the Trade Tariff Service for the import of Cider apples (0808108010).
 * There are two rows that are interesting. First, the SIV itself for Erga Omnes
 * Secondly, the third country duty – in most cases, a third country duty is not conditional: it is applicable to all trades in goods from non-preferential zones.
 * On goods where the EPS applies, the third country duty is dependent on the import price, which, if the good is brought in on consignment, may be determined by the SIV.
@@ -368,7 +371,7 @@ Member States may round upwards or downwards to the nearest decimal point the su
 **How Representative Prices work**
 
 * The concept behind representative prices for poultry is very similar to the Entry Price System for Fruit and Vegetables, however there are a number of additional operational challenges that traders face in importing goods against this regime.
-* To the right is a view of the measures that are associated with the import of boneless chicken cuts (0207141000) from Argentina.
+* Below is a view of the measures that are associated with the import of boneless chicken cuts (0207141000) from Argentina.
 * All 5 of these measures contribute to the duties and securities that will be required of a chicken importer.
 * Under a No Deal, this trade safeguard would have been abandoned in the UK, but it is potentially back on the table.
 
@@ -447,7 +450,7 @@ It is likely that the UK will not vary duties on cereals, but will retain the le
 
 **Import duties set by route into the Union**
 
-* The screen grab to the right shows commodity code 1007900000 (Grain sorghum – a type of millet)
+* The screen grab below shows commodity code 1007900000 (Grain sorghum – a type of millet)
 * You can see that there are 3 additional codes assigned to the commodity code that must be used by traders in these goods to identify the route taken to get the goods into the Union.
 * You can also see that the duties are all 0.00%, meaning that the differentiation is of little value.
 * In fact, variable duties for cereals exists in name & (dormant) legislative power only – the EU has not operationalised these powers for some time, and the UK has (at the last count) no intention of operationalising it.
