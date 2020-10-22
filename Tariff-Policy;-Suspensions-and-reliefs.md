@@ -19,7 +19,7 @@
 * The main difference between suspensions and reliefs is their permanence and the legislative structures that underpin them.
 * Temporary tariff suspensions are designed to allow manufacturing industries within the EU / UK to compete on equal terms with non-domestic producers of finished products whereas reliefs are permanent (until forcibly ended).
 * Formally, suspensions are typically in place for 5 years before review, but in the Tariff, there are no end dates on suspensions.
-* The process by which traders request access to new suspensions is yet to be defined, however broadly speaking it will be something like that to the right (massively over-simplified to show impact on tariff only).
+* The process by which traders request access to new suspensions is yet to be defined, however broadly speaking it will be something like that to below (massively over-simplified to show impact on tariff only).
 
 
 ![image](https://user-images.githubusercontent.com/61055197/94553343-4a2c7980-0250-11eb-93b9-30688fd333dd.png)
