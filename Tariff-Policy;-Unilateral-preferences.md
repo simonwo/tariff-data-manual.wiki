@@ -1,4 +1,4 @@
-# Unilateral Preferences
+# Unilateral preferences
 
 **What are unilateral preferences?**
 
