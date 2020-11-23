@@ -176,6 +176,7 @@ Clearly the OJ journal and page and the URL on EUR-LEX are of no value to future
 
 ## Identifying regulations
 Under EU jurisdiction, the identification of the legal act is composed of four elements:
+
 |     Char(s)    |     Usage                                                                                                                                                                                                                |
 |----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |     1          |     To   contain the alphabetic regulation type identifier as listed below.                                                                                                                                              |
