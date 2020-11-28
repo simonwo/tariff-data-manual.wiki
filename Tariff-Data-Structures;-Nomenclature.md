@@ -1,8 +1,6 @@
 # Nomenclature
 
-### Background
-
-**Combined Nomenclature, Harmonised System - Structure**
+## The Combined Nomenclature and the Harmonised System
 
 <ins>HS - Harmonised System</ins>
 
@@ -23,7 +21,7 @@
 ![image](https://user-images.githubusercontent.com/61055197/95098814-0db4be00-0727-11eb-9a6d-6fc92145d3a9.png)
 
 
-**Harmonised system sections**
+### Sections
 
 * The Harmonised System is categorised into sections and chapters
 * The section is a logical grouping that is not reflected in the nomenclature.
@@ -34,7 +32,7 @@
 ![image](https://user-images.githubusercontent.com/61055197/95098835-13aa9f00-0727-11eb-8451-0e1702cbfcc1.png)
 
 
-|    <br>ID      |    <br>Description                                                                                                                                                                                                   |
+|    Chapter      |    <br>Description                                                                                                                                                                                                   |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |    <br>I       |    <br>Live   animals; animal products (chapter 1 - 5)                                                                                                                                                               |
 |    <br>II      |    <br>Vegetable   products (chapter 6 - 14)                                                                                                                                                                         |
@@ -46,10 +44,7 @@
 |    <br>VIII    |    <br>Raw   hides and skins, leather, furskins and articles thereof; saddlery and   harness; travel goods, handbags and similar containers; articles of animal   gut (other than silkworm gut) (chapter 41 - 43)    |
 |    <br>IX      |    <br>Wood   and articles of wood; wood charcoal; cork and articles of cork; manufactures   of straw, of esparto or of other plaiting materials; basketware and   wickerwork (chapter 44 - 46)                      |
 |    <br>X       |    <br>Pulp   of wood or of other fibrous cellulosic material; recovered (waste and scrap)   paper or paperboard; paper and paperboard and articles thereof (chapter   (chapter 47 - 49)                             |
-|    <br>XI      |    <br>Textiles   and textile articles (chapter 50 - 63)                                                                                                                                                             |
-
-|    <br>ID       |    <br>Description                                                                                                                                                                                                                            |
-|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|    <br>XI      |    <br>Textiles   and textile articles (chapter 50 - 63)                                                                                                                                                            
 |    <br>XII      |    <br>Footwear,   headgear, umbrellas, sun umbrellas, walking-sticks, seat-sticks, whips,   riding-crops and parts thereof; prepared feathers and articles made   therewith; artificial flowers; articles of human hair (chapter 64 - 67)    |
 |    <br>XIII     |    <br>Articles   of stone, plaster, cement, asbestos, mica or similar materials; ceramic   products; glass and glassware (chapter 68 - 70)                                                                                                   |
 |    <br>XIV      |    <br>Natural   or cultured pearls, precious or semi-precious stones, precious metals, metals   clad with precious metal and articles thereof; imitation jewellery; coins   (chapter 71)                                                     |
@@ -61,7 +56,7 @@
 |    <br>XX       |    <br>Miscellaneous   manufactured articles (chapter 94 - 96)                                                                                                                                                                                |
 |    <br>XXI      |    <br>Works   of art, collectors' pieces and antiques (chapter 97 - 99)                                                                                                                                                                      |
 
-**Concept definition & terminology 2**
+## Concepts and terminology
 
 * The UK refers to the full list of products in the UK Tariff as the Goods Classification – this is synonymous with the broad name for the full list of products: goods nomenclature or just nomenclature.
 * In the EU, this is referred to under multiple names: often the EU refers to the Tariff as the “Combined Nomenclature” (CN), though officially this refers only to the first 8 digits of the code.
@@ -78,15 +73,25 @@ There are three key concepts to understand in this section. All of these have a 
 * product line suffixes
 * indents
 
-![image](https://user-images.githubusercontent.com/61055197/93875068-38852800-fccc-11ea-89f5-175beb19cb7a.png)
+### Commodity codes
+These are the 10-digit codes that traders put on their declaration forms when importing or exporting goods. 
 
-**Commodity codes, product line suffixes and indents in practice**
+Commodity codes are often shown with fewer than 10 characters to represent higher levels of the classification hierarchy – in these cases, the missing digits are always zeroes. For example, HS4 code "0102" really represents the 10-digit code "0102000000". Any spaces or dots added to commodity codes are for presentation purposes only.
+
+### Product line suffixes
+The product line suffix is a decide that has been introduced by the WCO and adopted by the EU and UK to be able to add order and structure to the goods hierarchy. A value of "80" means that the good represents a commodity code that in theory could be declared and exists in legislation. A value of less than 80 (e.g. "10", "20", "30", etc) means that the commodity code is only present for grouping and structure purposes. Measures can only be attached to codes with a suffix of 80.
+
+### Indents
+The tariff originated primarily as a printed document. The indent was used to identify how many centimetres the heading was to be indented on the page. This gives a good indication as to how deep the commodity code is in the hierarchy but unfortunately there are several issues that prevent it from representing the depth exactly.
+
+### In practice
 
 * The schematic below illustrates a ‘hierarchy’ starting from the very first commodity code in the Tariff (0100 00 00 00) down to the last end-line under the 1st major HS heading branch (0101 90 00 00), i.e. Live horses, asses, mules and hinnies
 * This shows the commodity codes, split into segments for ease of reading, the product line suffix and the indent, as well as the current description of the commodity code.
 * The physical indent on the description matches the indent field.
 * Hence, Horses is a ‘child’ of ‘Live horses, asses, mules and hinnies’ and ‘Pure-bred breeding animals’ is a child of ‘Horses’ – however these relationships are inferred, not explicit.
 * You will notice that there are two zeroes at the start of the tree – this is a slightly bewildering treatment from the EU, but we need to work with it: the HS chapter and the HS heading both use an indent of 0. This will not be of huge immediate interest, as these codes will not change until the lead-up to January 2022.
+* Note that in some chapters (e.g. 29) there are _three_ levels of 0-indent headings. This is because there are additional grouping headings in the legislation with Roman numerals and these are represented in the tariff at zero indent and with a suffix of 10.
 
 ![image](https://user-images.githubusercontent.com/61055197/93875201-75e9b580-fccc-11ea-86b6-7f6917067959.png)
 
@@ -96,7 +101,7 @@ If one were to try and print out the whole commodity tree (c. 24,500 lines), you
 * sort them by commodity code and then product line suffix
 * indent them using the indent field
 
-**Declarability and measure assignment**
+### Declarability and measure assignment
 
 * A SAD form requires that the trader enter the most detailed description possible for the good that is being traded, not something vague like ‘Horses’
 * There are two rules that define whether or not a good is declarable, i.e. whether or not it can be entered onto a SAD form:
@@ -112,7 +117,7 @@ If one were to try and print out the whole commodity tree (c. 24,500 lines), you
 * One has a PLS of 10, the other has a PLS of 80.
 * This is common and is likely to be a treatment we need to get used to in the UK for future change.
 
-**Jams and jellies are very complex**
+#### Jams and jellies are very complex
 
 ![image](https://user-images.githubusercontent.com/61055197/93875615-32dc1200-fccd-11ea-8384-78c564883f46.png)
 
@@ -123,7 +128,7 @@ If one were to try and print out the whole commodity tree (c. 24,500 lines), you
 * Please also note the apparently inconsistent use of product line suffixes: why has 2007 99 39 00 got a PLS of “80” when it is clearly an intermediate code?
 * The answer seems to be that the non-80 code is used where there is a need to insert a structural heading with the same commodity code as the subsequent code, presumably due to space restrictions in the hierarchy.
 
-**Smashing preconceptions on hierarchical inheritance**
+#### Smashing preconceptions on hierarchical inheritance
 
 ![image](https://user-images.githubusercontent.com/61055197/93876229-63707b80-fcce-11ea-951f-2357ec18703f.png)
 
