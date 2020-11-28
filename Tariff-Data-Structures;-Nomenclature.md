@@ -101,6 +101,13 @@ If one were to try and print out the whole commodity tree (c. 24,500 lines), you
 * sort them by commodity code and then product line suffix
 * indent them using the indent field
 
+#### Chapters 98 and 99
+Chapters 98 and 99 are part of the EU's special coding system and are not defined by the WCO Harmonised System.
+
+Chapter 98 is for statistical reporting purposes for industrial plant and is never declared directly by traders – no codes in this chapter have measures so it would be impossible to declare on it.
+
+Chapter 99 contains codes for certain specific movements of goods, such as personal effects belonging to a person moving house. These codes are available to traders. It’s also worth noting that chapter 99, despite having extra subheadings like chapter 29, doesn’t have three levels of zero indent.
+
 ### Declarability and measure assignment
 
 * A SAD form requires that the trader enter the most detailed description possible for the good that is being traded, not something vague like ‘Horses’
