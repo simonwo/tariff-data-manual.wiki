@@ -79,7 +79,9 @@ These are the 10-digit codes that traders put on their declaration forms when im
 Commodity codes are often shown with fewer than 10 characters to represent higher levels of the classification hierarchy – in these cases, the missing digits are always zeroes. For example, HS4 code "0102" really represents the 10-digit code "0102000000". Any spaces or dots added to commodity codes are for presentation purposes only.
 
 ### Product line suffixes
-The product line suffix is a decide that has been introduced by the WCO and adopted by the EU and UK to be able to add order and structure to the goods hierarchy. A value of "80" means that the good represents a commodity code that in theory could be declared and exists in legislation. A value of less than 80 (e.g. "10", "20", "30", etc) means that the commodity code is only present for grouping and structure purposes. Measures can only be attached to codes with a suffix of 80.
+The product line suffix is a device introduced by the WCO and adopted by the EU and UK to be able to add order and structure to the goods hierarchy. A value of "80" means that the good represents a commodity code that in theory could be declared and exists in legislation.
+
+A value of less than 80 (e.g. "10", "20", "30", etc) means that the commodity code is only present for grouping and structure purposes. Measures can only be attached to codes with a suffix of 80.
 
 ### Indents
 The tariff originated primarily as a printed document. The indent was used to identify how many centimetres the heading was to be indented on the page. This gives a good indication as to how deep the commodity code is in the hierarchy but unfortunately there are several issues that prevent it from representing the depth exactly.
