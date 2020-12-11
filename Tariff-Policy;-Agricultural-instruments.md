@@ -12,6 +12,8 @@ There are 5 types of agricultural measure that you will need to be aware of, alb
 
 ### The Meursing table and Meursing codes
 
+**Note: Meursing is no longer part of the UK Tariff, so the below is for information only.**
+
 **About Meursing codes**
 
 * Meursing codes are used in the EU to apply specific duties to compound agri-goods (the official term for delicious cakes and biscuits), depending on the relative content of sugar, flour and milk starch / solids.
@@ -71,7 +73,7 @@ The duty is not just a simple ad valorem or a specific duty based on a weight (o
 
 ![image](https://user-images.githubusercontent.com/61055197/94801643-3d3d9080-03de-11eb-9603-d7bd35687c24.png)
 
-### The future or Meursings … mixed
+### The future of Meursing … mixed
 
 This is an extremely complex process for traders, and almost impossible to marshal for Border Force, therefore the UK had taken the decision to abandon the Meursing system for No Deal – this may be reversed for the end of the Implementation period.
 
