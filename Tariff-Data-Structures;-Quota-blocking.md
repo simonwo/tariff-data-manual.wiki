@@ -1,8 +1,8 @@
 # Quota blocking
 
-> Please read the discussion on blocking quotas before reading this … the introduction to quotas is useful and the concepts are very similar
+> Unlike suspensions, blocks don’t prevent declarations being made against a quota, instead they temporarily block quota allocations from being taken, so demand for a quota can be assessed. Quota blocking periods are applicable only to First Come First Serve quotas.
 
-> As with suspensions, quota blocking periods are applicable only to First Come First Serve quotas
+> Please read the discussion on blocking quotas before reading this - the introduction to quotas is useful and the concepts are very similar.
 
 **Why are quotas blocked?**
 
