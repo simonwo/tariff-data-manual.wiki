@@ -1,4 +1,7 @@
 # Certificates
+
+> Certificates are associated to measures via measure conditions, this term refers to the certificates, licenses, and non-paper conditions that are stored in certificate tables and are required to bring goods through customs.
+
 ### Introduction to certificates
 
 **What are certificates?**
