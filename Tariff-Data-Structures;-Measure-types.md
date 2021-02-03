@@ -1,5 +1,7 @@
 # Measure types
 
+> Measure types indicate the reasons or contexts for rates and conditions, and they also indicate rules that the measure types’ measures must comply with, for example, quota measure types require that their measures have a quota order number defined. 
+
 ## Introduction to measure types
 **Structure of measure types**
 
