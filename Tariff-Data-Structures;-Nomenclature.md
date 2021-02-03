@@ -1,4 +1,8 @@
-# Nomenclature
+# Goods nomenclature
+
+> Also known as goods classification, or commodity code hierarchy or classification, nomenclature is the name for the full list of products in the UK Tariff. 
+
+### Introduction to Goods nomenclature
 
 ## The Combined Nomenclature and the Harmonised System
 
