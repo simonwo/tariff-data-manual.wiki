@@ -1,5 +1,7 @@
 # Quota suspensions
 
+> Quota suspensions invalidate a quota; during the suspension period the suspended First Come First Serve (FCFS) quotas are unavailable to traders.
+
 **Background to Quotas**
 
 * A quota provides an opportunity for an importer to import goods at a rate that is lower than the prevailing MFN (or preferential rate) until the specified volume of goods has run out (or exhausted).
