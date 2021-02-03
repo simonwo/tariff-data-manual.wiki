@@ -1,3 +1,9 @@
+# Measure generating regulations
+
+> Every measure must be associated with a measure generating regulation, the regulation ensures that there is a legal basis for all tariff and regulatory activities. 
+
+### Introduction to measure generating regulations
+
 Every measure entered into the Tariff database must be associated with a regulation. The purpose of this is to ensure that there is a ‘legal base’ for all tariff and regulatory activity, without which the measures could not be traced back to the initial purpose for their existence.
 
 The requirement for a regulation is built into the the schema for TARIC files and is a mandatory field for the measure table. 
