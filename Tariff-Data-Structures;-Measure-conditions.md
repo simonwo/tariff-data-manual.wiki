@@ -1,5 +1,7 @@
 # Measure conditions
 
+> Measure conditions specify when there are conditions that must be met, for example when documentation such as veterinary documents are required. 
+
 ### Introduction to measure conditions
 
 * Not all measures apply in all circumstances – approximately half of all the measures on the EU database are usable by traders only under certain conditions – for example, the presentation of a document.
