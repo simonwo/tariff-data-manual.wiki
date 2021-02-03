@@ -1,3 +1,7 @@
+# Geographical areas
+
+> All measures must be assigned to a geographical area - the area to which a measure applies - and a geographical area may contain single or multiple countries. 
+
 ### Introduction to geographical areas
 * All measures must be assigned to a single geographical area entity.
 * This entity, derived from the geographical_areas view may itself be:
