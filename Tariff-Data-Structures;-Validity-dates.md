@@ -1,3 +1,7 @@
+# Validity dates
+
+> Tariff elements such as measures and measure descriptions have validity dates, which show when those elements are live.  
+
 The tariff database implements a version control system that specifies which elements of the tariff are live on the border on a given day. Most elements use a pair of **validity dates**: the element is live after the validity start date and before the validity end date.
 
 If the validity end date is blank then the element is live indefinitely. Validity dates can be modified after the initial creation of an element, so an element that initially has a blank end date can be updated to subsequently add one.
