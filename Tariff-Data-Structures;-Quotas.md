@@ -1,5 +1,7 @@
 # Quotas
 
+> A quota is used to control quantities of particular goods being imported. 
+
 ### Introduction to quotas
 
 * A quota is used as a means of controlling the flow of goods into a country in order to create a balance between:
