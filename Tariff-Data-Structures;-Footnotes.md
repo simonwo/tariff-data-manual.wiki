@@ -1,4 +1,7 @@
 # Footnotes
+
+> Footnotes are used to give more information about measures. 
+
 ### Introduction to footnotes
 
 **Structure of footnotes & footnote types**
