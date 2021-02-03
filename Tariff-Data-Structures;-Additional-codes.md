@@ -1,4 +1,7 @@
 # Additional codes
+
+> Additional codes are used when the 10-digit commodity code is not enough to identify the product that is being traded, for example, for trade remedy purposes, most additional codes identify the companies that the trade is coming from. 
+
 ### Introduction to additional codes 
 **What is an additional code?**
 
