@@ -1,4 +1,7 @@
 # Measure components 
+
+> Measure components are duties that are applied to tariff measures, not all measures have duties associated with them. 
+
 ### Introduction to measure components
 * Measure components basically equate to duties applied to tariff measures.
 * Not all tariff measures have duties associated with them – for instance measures of type 103, 142 or 143 (third country duty, tariff preference and preferential tariff rate quota) require duties, but for others, e.g. 277 Import prohibition, measure components are not permitted.
