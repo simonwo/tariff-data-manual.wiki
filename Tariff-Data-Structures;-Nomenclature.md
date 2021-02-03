@@ -1,8 +1,8 @@
-# Goods nomenclature
+# Commodity codes
 
-> Also known as goods classification, or commodity code hierarchy or classification, nomenclature is the name for the full list of products in the UK Tariff. 
+> Commodity codes are 10-digit codes that refer to specific products, traders must put these codes on their declaration forms when importing or exporting goods.
 
-### Introduction to Goods nomenclature
+> Nomenclature, also known as goods classification, goods nomenclature or commodity code classification, is the name for the full list of products in the UK Tariff. 
 
 ## The Combined Nomenclature and the Harmonised System
 
@@ -77,7 +77,7 @@ There are three key concepts to understand in this section. All of these have a 
 * product line suffixes
 * indents
 
-### Commodity codes
+## Commodity codes
 These are the 10-digit codes that traders put on their declaration forms when importing or exporting goods. 
 
 Commodity codes are often shown with fewer than 10 characters to represent higher levels of the classification hierarchy – in these cases, the missing digits are always zeroes. For example, HS4 code "0102" really represents the 10-digit code "0102000000". Any spaces or dots added to commodity codes are for presentation purposes only.
