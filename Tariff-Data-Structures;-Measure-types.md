@@ -8,7 +8,7 @@
 * Each measure belongs to exactly one measure type. The measure types describe to the border systems how to execute some kind of action on the trade in question (e.g. charge a duty / require a document).
 * While the data associated with a measure type is a pretty good explainer of what the measure is intended to do, there is a significant amount of work to be done by HMRC to make the measure behave as intended.
 
-![image](https://user-images.githubusercontent.com/61055197/93358021-e4e08d80-f838-11ea-9279-fab13ffa86db.png)
+<%= warning_text('It is not enough to create a new measure type and expect it to just work.') %>
 
 * This is even more important when one considers the continuing role that CHIEF will play during the dual running of the two border systems - CHIEF is unable to extend its measure type capability without programming: at least CDS can be configured to extend its measure type list.
 
