@@ -1,6 +1,6 @@
 # Trade remedies
 
-### Introduction to Trade Remedies
+## Introduction to Trade Remedies
 
 * Trade Remedy is the name given to defensive trade instruments that can be used to protect domestic industry against illicit trade activity by overseas nations or companies, or to protect against a sudden an unexpected glut of goods entering the market.
 * Trade Remedies come in three flavours:
