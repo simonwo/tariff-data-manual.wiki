@@ -2,7 +2,7 @@
 
 **SAD guidance & credibility checks, monitoring measure types**
 
-![image](https://user-images.githubusercontent.com/61055197/94955712-e8377280-04e2-11eb-85ac-e535ab0c0e34.png)
+![image](images/sad-guidance.svg)
 
 * These measures are not responsible for imposing duties or prohibitions of restrictions, but they are critical to the monitoring of the EU tariff.
 * <ins>Supplementary units</ins> are set up to ensure that traders define the ‘quantity / size’ of their trade in more than just kilogrammes, which is the default. This information is then used for statistical purposes and for credibility checks.
