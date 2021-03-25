@@ -449,11 +449,3 @@ The advice to tariff managers would be to always use condition code B, then C th
 |    ME109    |    If the flag 'amount' on duty expression is 'mandatory'   then an amount must be specified. If the flag is set to 'not permitted' then   no amount may be entered.                                                               |    Required   The three possible values for this field on the   duty_expressions table are:   0 - Permitted   1 - Mandatory   2 - Not permitted   These values must be observed – By the way, we should   not allows users to modify the data associated with duty expressions, as the   knock on impact will be too significant.                                                                             |
 |    ME110    |    If the flag 'monetary unit' on duty expression is   'mandatory' then a monetary unit must be specified. If the flag is set to   'not permitted' then no monetary unit may be entered.                                           |    Required   The three possible values for this field on the   duty_expressions table are:   0 - Permitted   1 - Mandatory   2 - Not permitted   These values must be observed – As above, we should not   allows users to modify the data associated with duty expressions.                                                                                                                                 |
 |    ME111    |    If the flag 'measurement unit' on duty expression is   'mandatory' then a measurement unit must be specified. If the flag is set to   'not permitted' then no measurement unit may be entered.                                  |    Required   The three possible values for this field on the   duty_expressions table are:   0 - Permitted   1 - Mandatory   2 - Not permitted   These values must be observed – As above, we should not   allows users to modify the data associated with duty expressions.                                                                                                                                 |
-
-### Comparing null dates
-
-coalesce(validity_end_date, TO_DATE('2999-12-31', 'YYYY-MM-DD'))
-
-
-
-
