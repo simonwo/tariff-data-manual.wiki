@@ -2,7 +2,8 @@
 
 > Additional codes are used when the 10-digit commodity code is not enough to identify the product that is being traded, for example, for trade remedy purposes, most additional codes identify the companies that the trade is coming from. 
 
-## Introduction to additional codes 
+## Introduction to additional codes
+
 ### What is an additional code?
 
 * As detailed in the training manual on goods nomenclature (commodity codes), in most cases, the 10 digits of the EU commodity code hierarchy are fully sufficient to identify the product that is being traded.
