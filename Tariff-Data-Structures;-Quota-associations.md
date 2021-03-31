@@ -2,7 +2,7 @@
 
 > A quota association is used to link together one main quota and one or more sub quotas, so that drawing down on one quota will have an impact on another. 
 
-**What are quota associations?**
+## What are quota associations?
 
 * A quota association is used as a mechanism in Taric to link together quotas in such a way that the drawing down on that quota by a trader will then have an impact on another.
 * The detail of the trade instruments that necessitate and make use of this function are described in detail below.
