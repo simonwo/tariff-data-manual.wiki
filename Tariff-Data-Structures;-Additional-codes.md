@@ -2,8 +2,8 @@
 
 > Additional codes are used when the 10-digit commodity code is not enough to identify the product that is being traded, for example, for trade remedy purposes, most additional codes identify the companies that the trade is coming from. 
 
-### Introduction to additional codes 
-**What is an additional code?**
+## Introduction to additional codes 
+### What is an additional code?
 
 * As detailed in the training manual on goods nomenclature (commodity codes), in most cases, the 10 digits of the EU commodity code hierarchy are fully sufficient to identify the product that is being traded.
 * However, there are certain scenarios where the 10-digits are not enough and an additional 4 digits are required (and sometimes 8) to communicate sufficient information to describe the trade.
@@ -14,7 +14,7 @@
 * Additional codes may be appended to a commodity code to make the number of (effective) digits up to 14, or possibly 18.
 * Importantly though, there is no such thing as a 14-digit commodity code: commodity codes can be augmented by additional codes, but the two entities are managed completely separately: a single additional code can and usually is appended to multiple commodity codes through the medium of measures; similarly a single commodity code can have an association with multiple additional codes, again through measures applied to a given combination of commodity and additional code.
 
-**What are additional codes used for?**
+### What are additional codes used for?
 
 * Additional codes are now used to manage:
 
@@ -29,7 +29,7 @@
 * Additional codes are made up of 4 digits, which are split into two parts:
 ![image](https://user-images.githubusercontent.com/61055197/93085607-b6727f00-f68d-11ea-8e91-6da831303f6e.png)
 
-**Structure of additional codes and additional code types**
+### Structure of additional codes and additional code types
 
 * Much like certificates and footnotes, additional codes are made up of a type and then a specific ID, which, when concatenated, form the unique ID of the additional code.	.
 * For example, the additional code C233 is constructed of a type (C) and a specific footnote ID (233) – the entire additional code is known as C233.
@@ -40,7 +40,7 @@
 
 ![image](https://user-images.githubusercontent.com/61055197/93088912-72ce4400-f692-11ea-962f-066d5ab58746.png)
 
-**Overview of existing additional code types**
+### Overview of existing additional code types
 
 
 |     ID    |     Description    |     AC count    |
@@ -124,7 +124,7 @@ a way of differentiating origin / specifics, even if via several intermediary st
 
 ![image](https://user-images.githubusercontent.com/61055197/93089966-048a8100-f694-11ea-8c7c-650e12fe3132.png)
 
-**Future of Meursing codes**
+## Future of Meursing codes
 
 * The Meursing code is a staple of EU agrifood trade.
 * The UK policy however is to abandon Meursing codes as an agricultural policy, due to the fact that it is universally disliked by trade and policy (Defra) alike – the tax-raising reasons for it having come into existence in the first place are not UK policy.
@@ -132,7 +132,7 @@ a way of differentiating origin / specifics, even if via several intermediary st
 * Initial thoughts are that the impact of the NI protocol will not be felt for GB traders, but NI traders will continue to need to apply Meursing codes to imports of specific types if the good is considered to be at risk of being further transported to the EU.
 * At the very least, this requires DIT policy and DDaT to retain some knowledge of the Meursing challenge, even if the majority of the UK will not be subject to the controls
 
-**Application of a Meursing code in detail – Waffles and wafers**
+## Application of a Meursing code in detail – Waffles and wafers
 
 * Let’s take “waffles and wafers - with a water content exceeding 10% by weight”, commodity code 1905320500.
 ![image](https://user-images.githubusercontent.com/61055197/93090892-4f58c880-f695-11ea-932f-23fcf0c80bb9.png)
@@ -146,7 +146,7 @@ a way of differentiating origin / specifics, even if via several intermediary st
 
 ![image](https://user-images.githubusercontent.com/61055197/93091003-74e5d200-f695-11ea-9b1c-2483f0b74b13.png)
 
-**Unpicking complex agricultural duties**
+## Unpicking complex agricultural duties
 
 * The waffle duty 9.00% + EA MAX 20.7% + ADFM is made up of 4 measure components – please review the training manual on measure components for a detailed view of these.
 
@@ -165,13 +165,13 @@ a way of differentiating origin / specifics, even if via several intermediary st
 ![image](https://user-images.githubusercontent.com/61055197/93091323-d312b500-f695-11ea-8ec4-a1b1d8c15452.png)
 https://www.gov.uk/additional-commodity-code
 
-**Implications for Tariffs project**
+## Implications for Tariffs project
 
 * Although it is theoretically possible that the UK will need to manage Meursing additional codes and their associated duties in the future, it is highly unlikely
 * Recommendation would be that no interface functionality is constructed to allow for managing Meursing codes themselves, as it is hugely complex.
 * Theoretically, if we wanted to just change the duties associated with the Meursing additional codes, this is possible: it is a matter of assigning duties direct to an additional code, rather than to a combination of commodity codes and additional codes.
 
-**Meursing table and the reduction indicator**
+## Meursing table and the reduction indicator
 
 * There is one Meursing table but multiple layers of tariffs assigned against it
 * The “reduction indicator” is assigned to the tariff measure on the commodity code and to the duty assigned to the additional code. The border system picks the indicator that matches to select the right duty.
@@ -217,12 +217,13 @@ Additional codes, according to the Taric schema may be alphabetical, as well as 
 
 > Be careful about the shenanigans that companies get up to evade punitive duties – most often by setting up subsidiaries in overseas nations with similar names: these are not the same company, nor the same additional code, but they may have very similar company names.
 
-**Additional codes cannot be applied universally …**
+## Additional codes cannot be applied universally
+
 There is an additional many to many table within the tariff database that determines which additional code types can be used against which measure types. Currently there are 74 permutations of additional codes against measure types: there is little surprising about the alignment – e.g. you can only assign additional codes of type 8, A, B or C to measure types that are associated with Trade Remedies.
 
 ![image](https://user-images.githubusercontent.com/61055197/93092034-d22e5300-f696-11ea-8230-d14b200a0016.png)
 
-**Additional codes, additional code types data entities**
+## Additional codes, additional code types data entities
 
 ![image](https://user-images.githubusercontent.com/61055197/93092047-d8243400-f696-11ea-808c-e40c6ce953cd.png)
 
