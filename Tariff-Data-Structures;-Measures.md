@@ -2,7 +2,7 @@
 
 > Measures are the fundamental building blocks of the tariff, they link everything together, and each piece of trade legislation that impacts the trade of goods must be translated into one or more measures. 
 
-### Introduction to measures
+## Introduction to measures
 A measure is the fundamental raison d’être of the tariff – every piece of trade legislation that is intended to impact the trade of goods through a country’s borders must end up in a measure (or usually more than one).
 
 If there is no measure, then the border systems will not react.
@@ -18,7 +18,7 @@ Below is a page from the UKTT for Asses (the animal) – each alternating grey &
 ![](https://user-images.githubusercontent.com/61055197/92616091-bbae8300-f2b5-11ea-8997-8fe2a54ffee7.png)
 
 
-**What a measure is not!**
+## What a measure is not!
 
 The tariff is a sea of intermingled terminologies – terms are used in different senses by different policy areas.
 
@@ -53,13 +53,13 @@ Meanwhile, all of the other members states are permitted to manage some aspects 
 
 ![](https://user-images.githubusercontent.com/61055197/92616495-32e41700-f2b6-11ea-93b3-06889de94145.png)
 
-**The Tariff is a big relational database centred around the measure**
+## The Tariff is a big relational database centred around the measure
 
 There are training packs dedicated to each of these areas, so this is just a very brief introduction.
 
 ![](https://user-images.githubusercontent.com/61055197/92616842-9d955280-f2b6-11ea-850a-14bb2c5767ef.png)
 
-**Measure types & responsibilities**
+## Measure types & responsibilities
 
 * There are c. 260 measure types in existence prior to the end of the Transition Period (TP).
 * Some of these have not been used in some time and can be considered as dead, even if they are not formally terminated on the database.
@@ -75,7 +75,7 @@ These groups of measure types are detailed in subsequent pages.
 
 ![image](https://user-images.githubusercontent.com/61055197/93492680-fc844880-f902-11ea-886c-ec0a2e3be277.png)
 
-**National P&R**
+## National P&R
 
 There are c. 14 national prohibition and restriction type measures. After the Transition Period, there will be no differentiation between measures formerly provided by the EU and national P&R.
 
@@ -98,7 +98,7 @@ There are c. 14 national prohibition and restriction type measures. After the Tr
 
 The CVD measure type is a complete duplicate of measure type 410 (Veterinary control) applied in the Taric measures.
 
-**Measures and geographical areas**
+## Measures and geographical areas
 
 The data model allows a single measure to be attached to a single geographical area.
 
@@ -115,7 +115,7 @@ For example, while Haiti is a part of CARIFORUM (both officially and in the Tari
 
 ![image](https://user-images.githubusercontent.com/61055197/93493651-0fe3e380-f904-11ea-9138-fc330c55aec2.png)
 
-**Measures and commodity codes**
+## Measures and commodity codes
 
 * A measure is applied to a single commodity code only
 * While a trade instrument (FTA, import restriction etc.) may and is likely to cover multiple commodity codes, this results in the creation of many individual measures.
@@ -129,7 +129,7 @@ For example, while Haiti is a part of CARIFORUM (both officially and in the Tari
 * A commodity code or goods nomenclature item is assigned to a measure via two fields, both of which point to the same data item (goods_nomenclature_item_id and goods_nomenclature_sid).
 * While a commodity code is fully characterised also by its productline_suffix (in places misspelled as producline_suffix), all measures must be assigned to commodity codes with a productline_suffix of 80, therefore this data would be superfluous on the the measure table.
 
-**Measures and additional codes**
+## Measures and additional codes
 
 A measure can be assigned to a single additional code only.
 
@@ -151,7 +151,7 @@ An additional code is assigned to a measure for multiple reasons, which could po
 
 See the additional codes training manual for more information on why additional codes are used.
 
-**Measures and time periods**
+## Measures and time periods
 
 * Like most (but not all) objects on the tariff database, measures come with validity_start_date and validity_end_date fields.
 * For measures, validity start dates are mandatory, whereas validity end dates are optional and usually left blank.
@@ -160,7 +160,7 @@ See the additional codes training manual for more information on why additional 
 * Even though the Taric business processing rules document states that the measure start date under certain circumstances is optional, it is wrong.
 * The schema requires a measure start date in the format yyyy-mm-dd
 
-**Validity start dates and end dates are treated differently in the Tariff.**
+*Validity start dates and end dates are treated differently in the Tariff.*
 
 * Validity start date means 00:00 at the start of the day
 * Validity end date means 00:00 at the end of the day.
@@ -168,7 +168,7 @@ See the additional codes training manual for more information on why additional 
 * There is no concept of time in the tariff for ‘Taric’ measures, i.e. those that fit into the normal EU schema, which we are adopting.
 * However, for VAT and excise, the concept of time has been introduced, as this is required to time changes with budget speeches.
 
-**Measures and regulations**
+## Measures and regulations
 
 A measure is associated to two sets of regulations, depending on its status. These are referred to as follows:
 
@@ -189,7 +189,7 @@ A measure is associated to two sets of regulations, depending on its status. The
  - a measure-generating regulation, valid on the day after the measure’s (explicit) end date.
 * When we end-date measures in TAP, we always use the measure-generating regulation as the justification regulation.
 
-**Measures and footnotes**
+## Measures and footnotes
 
 * It is possible to apply footnotes to both commodity codes and to measures.
 * As with anything else associated to the measure, the footnote is inherited down to child comm codes – therefore if a measure with a footnote is assigned at HS chapter, then both the measure and the footnote are inherited down to all comm codes in that chapter.
@@ -198,7 +198,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 
 ![image](https://user-images.githubusercontent.com/61055197/93493734-2722d100-f904-11ea-8be2-6abee348e61b.png)
 
-**Measures and duties**
+## Measures and duties
 
 * Duties are applicable to some, but not all measures. If the measure type is set up with data on the “measure_component_applicable_code” field of “0” or “1”, then a component may / must be applied. If the value of this field is “2”, then the component is not permitted.
 * Examples of where a duty is mandatory are 103 (Third country duty (MFN)) and 142 (Tariff preference)
@@ -218,11 +218,11 @@ A measure is associated to two sets of regulations, depending on its status. The
 * These state that a certain condition needs to be fulfilled for the duty to apply, e.g. a certain entry price or supply of a certificate.
 * These relationships are described in full in the measure components training manual.
 
-**Measure components and measure condition components**
+## Measure components and measure condition components
 
 ![image](https://user-images.githubusercontent.com/61055197/93494129-96002a00-f904-11ea-9907-935378ced1a8.png)
 
-**Measures, conditions and certificates**
+## Measures, conditions and certificates
 
 * A measure can be assigned any number of conditions. These are described in full in the measure conditions training manual, but are used to describe to the border systems:
   - duties that apply under certain circumstances
@@ -232,7 +232,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 
 ![image](https://user-images.githubusercontent.com/61055197/93494567-14f56280-f905-11ea-83a5-d24ddd9940c1.png)
 
-**Relationship between measures and quotas**
+## Relationship between measures and quotas
 
 * While First Come, First Served (FCFS) quotas are entirely separate objects on the database, it is not possible to allow traders to declare against quotas unless there is a quota measure exposing its presence to the trader – all trade instruments that are to be executed in CHIEF or CDS need measures to make them work.
 * Similarly, licensed quotas are operated via measures, though they do not have the additional quota data structures associated with them that are used by FCFS quotas.
@@ -242,7 +242,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 * The quota structures are linked to the measures via the use of the ordernumber field. This field takes a 6-digit quota order number and is the same data that is managed in the quota_order_number_id field of the quota_order_number table and similar.
 * For licensed quotas, the data is also entered into this field as a 6-digit code, but always starts ”094”.
 
-**Modifying measures**
+## Modifying measures
 
 * In most cases, making a change to a measure is not actually a case of actually modifying that measure entity, nor the ancillary objects (such as conditions and components).
 * Most fundamental changes to a measure are achieved by terminating the measure and replacing with an alternative from the date on which the change is scheduled to happen – otherwise, you run the risk of making changes to measures which have already been active and possibly declared against by traders: to change already live data, e.g. the commodity code or the applicable duties is simply not done.
@@ -256,7 +256,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 * In addition, changing fundamental details of the measure, such as the quota order number or the reduction indicator are to be achieved via replacing the measure.
 * If the user is wanting to modify the assigned footnotes, then there is no need to clone the measure: adding a footnote to the existing measure is fine.
 
-**The stopped flag**
+## The stopped flag
 
 * The stopped flag is set to ‘true’ when a regulation ends a measure using a specific function called ‘abrogation’.
 * This both sets the effective end date in the regulation and the stopped flag in the measures table.
@@ -265,7 +265,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 
 ![](https://user-images.githubusercontent.com/61055197/92634413-2ff42100-f2cc-11ea-81d0-3d589cc452e0.png)
 
-**Explosion level**
+## Explosion level
 
 * While this is a field that pertains to the measure type and not the measure itself, it is worth bringing it up here. The explosion level field can formally take 5 values, as per the XSD to the right, however in practice, only the values “8” and “10” are used.
 * The explosion level indicates how far down the goods classification hierarchy a measure can be assigned and the explosion level corresponds to the significant digits in the comm code. Treating comm codes as being 5 pairs of 2 digits …
@@ -279,7 +279,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 
 ![](https://user-images.githubusercontent.com/61055197/92635147-451d7f80-f2cd-11ea-86d4-4f8e224f1906.png)
 
-**The reduction indicator**
+## The reduction indicator
 
 * This field is used to apply preferential Meursing tables to measures.
 * The field is not mandatory and in most countries is set to null.
@@ -287,14 +287,14 @@ A measure is associated to two sets of regulations, depending on its status. The
 * This is discussed in the agricultural duties training manual.
 ![](https://user-images.githubusercontent.com/61055197/92635079-2cad6500-f2cd-11ea-9d4b-713b85d04f59.png)
 
-**Export refunds**
+## Export refunds
 
 * The export refund nomenclature was a specific nomenclature used for the refund on the export of some agricultural products. This nomenclature is composed of a CN code linked to a 4-digit code called "Export refund additional code".
 
 * This has been abandoned since 2013, so the field export_refund_nomenclature_sid should be set to null in all cases.
 
-### Entering duties
-**Duty sentence deconstructor**
+## Entering duties
+### Duty sentence deconstructor
 
 * While this offers a decent route to ensure that no business rules are contravened, it is problematic in terms of screen space, especially for complex conditions, where multiple duties are dependent on those conditions.
 * In addition, it uses a lot of JavaScript, which is not great for accessibility.
@@ -319,9 +319,9 @@ A measure is associated to two sets of regulations, depending on its status. The
 * The validity column is just a check (adding 1, 2, 4 and 8 to make 15) that the expression is valid according to the criteria noted bottom left.
 * The PHP is rough and ready but should be easily interpretable for translation into Python and componentisation.
 
-### Screens – measures
+## Screens – measures
 
-**Search for measures**
+### Search for measures
 
 ![image](https://user-images.githubusercontent.com/61055197/92721601-43e86300-f35e-11ea-972e-74a54987c413.png)
 
@@ -332,7 +332,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 * In the case of commodity code and regulation, the operator dropdown should include both “is one of” and “starts with” to allow exact matches, stemmed matches and searches against multiple precise items (by request of the policy team).
 * Use type ahead on measure type, geography and quota order number fields.
 
-**Measures search results**
+## Measures search results
 
 ![image](https://user-images.githubusercontent.com/61055197/92721862-a5a8cd00-f35e-11ea-9711-5d2802ac3173.png)
 
@@ -354,7 +354,7 @@ Search results screen is common across most data objects – with measures (and 
 * Show status as icon
 * Under table show paging – this screen grab has been doctored to show only 10 results: suggestion is 100 results per page for measures.
 
-**Display of complex conditions**
+## Display of complex conditions
 
 ![image](https://user-images.githubusercontent.com/61055197/92722197-21a31500-f35f-11ea-995f-b4d6bf4cd03c.png)
 
@@ -378,7 +378,7 @@ Not all elements are likely to occur together – in fact the nature of conditio
 * Condition 2 of type F, which states that if the net free at frontier price (import price) > 0.248 EUR WAT, then apply the difference between import price and duty up to 0.350%
 * Condition 3 of type F, which states that if the net free at frontier price (import price) > 0.0 EUR WAT, then apply the duty 31.300%
 
-**Extreme conditions**
+## Extreme conditions
 
 ![image](https://user-images.githubusercontent.com/61055197/92722598-bc035880-f35f-11ea-9072-e088585b422a.png)
 
