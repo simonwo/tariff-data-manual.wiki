@@ -1,11 +1,11 @@
 # Most Favoured Nation duties
 
-**What is the Most Favoured Nation principle?**
+## What is the Most Favoured Nation principle?
 
 * Under the WTO agreements, countries cannot normally discriminate between their trading partners. Grant someone a special favour (such as a lower customs duty rate for one of their products) and you have to do the same for all other WTO members.
 * MFN duties are those that are applied globally without favour or privilege.
 
-**Why ‘most-favoured’?**
+## Why ‘most-favoured’?
 
 * This sounds like a contradiction. It suggests special treatment, but in the WTO it actually means non-discrimination — treating virtually everyone equally. Each member treats all the other members equally as “most-favoured” trading partners.
 * If a country improves the benefits that it gives to one trading partner, it has to give the same “best” treatment to all the other WTO members so that they all remain “most-favoured”.
@@ -17,6 +17,7 @@
 * In general, MFN means that every time a country lowers a trade barrier or opens up a market, it has to do so for the same goods or services from all its trading partners — whether rich or poor, weak or strong.
 
 ### MFN - universal and the lowest common denominator
+
 * The MFN is unique, inasmuch as there must be coverage of the entire tariff with one of two measure types (or both):
   - 103 (Third country duty)
   - 105 (Non preferential duty under end-use)
@@ -28,6 +29,7 @@
 ![](https://user-images.githubusercontent.com/61055197/92483770-20e47480-f1e1-11ea-934c-86ba28004253.png)
 
 ### Understanding the commodity code hierarchy & impact on MFNs
+
 This is discussed in vastly more detail in the training guide on commodity codes, however it is useful to discuss with regard to MFN duties as well.
 
 Below is a relatively shallow hierarchy of commodities, leading to an end-line of Natural Chilean sodium nitrate (3102500010).
@@ -37,6 +39,7 @@ Below is a relatively shallow hierarchy of commodities, leading to an end-line o
 Apart from the “section”, which is a pseudo-tier in the classification hierarchy, the MFN duty, and indeed any measure at all, cold be attached to any tier (i.e. the four listed beneath the screen grab – it will then inherit down to any child codes.
 
 ### Erga Omnes
+
 * Erga Omnes is a Latin phrase which means "towards all" or "towards everyone". In trade terms, Erga Omnes is the geographical area group which covers the entire world
 * All MFN duties (103s and 105s) are created against Erga Omnes, as are the majority of global import measures.
 * Erga Omnes has a geographical area ID of 1011.
