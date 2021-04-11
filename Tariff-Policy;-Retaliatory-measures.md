@@ -1,6 +1,6 @@
 # Retaliatory measures
 
-**History of retaliatory measures**
+## History of retaliatory measures
 
 * Since 2006, the EU and the US have been waging trade wars against each others which have resulted in tit-for-tat duties being applied to goods coming from one party to the other.
 * These are expressed as ‘retaliatory measures’ on the Tariff in the form of measures of type 695.
@@ -11,7 +11,7 @@
 
 ![image](https://user-images.githubusercontent.com/61055197/94948803-d8fef780-04d7-11eb-843c-918b8e058d2a.png)
 
-**Retaliatory measures by example: EU regulation R0886/18**
+## Retaliatory measures by example: EU regulation R0886/18
 
 ![image](https://user-images.githubusercontent.com/61055197/94948723-ac4ae000-04d7-11eb-8d7a-9ee45285a23d.png)
 
