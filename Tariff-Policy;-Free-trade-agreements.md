@@ -1,10 +1,10 @@
 # Free trade agreements
 
-**The EU’s Free Trade Agreements and Economic Partnership Agreements**
+## The EU’s Free Trade Agreements and Economic Partnership Agreements
 
 ![image](https://user-images.githubusercontent.com/61055197/94459142-d5edc980-01ae-11eb-908c-22aa1ce13558.png)
 
-**Individual Trade Agreements (EU)**
+## Individual Trade Agreements (EU)
 
 * The world map on the previous page shows the Trade Agreements with whom the EU has Trade Agreements of one form or another – the map simplifies the distinction between the types of agreement, as the distinction is not relevant to the management of the regulations in the UK tariff. Even the EBA distinction makes zero difference to how data is managed.
 * Below is a list of the 40 blocs with which the EU has agreements (Vietnam expected in 2020). Some of these agreements incorporate trading blocs or more informally grouped countries - these groupings are discussed below. Some are special (looking at you Iceland and Norway). 
@@ -12,7 +12,7 @@
 
 ![image](https://user-images.githubusercontent.com/61055197/94458763-47794800-01ae-11eb-9266-80ddbcc0ec18.png)
 
-**Trading groups / blocs**
+## Trading groups / blocs
 
 thus table details the countries which belong to the various trade groups and hints at their probable treatment in the UK tariff.
 
@@ -21,7 +21,7 @@ thus table details the countries which belong to the various trade groups and hi
 |    <br>Each   of the countries in the Andean agreement are dealt with separately in the UK   and have very different tariffs and quotas applied    |    <br>Treated   as a single trading bloc, all duties apply as one – just tariff preferences,   no quotas. Haiti is formally a member but excluded from all measures (not yet   ratified)                                                                                                                                                                                                  |    <br>The   tariff preferences for each of these 6 countries are shared using the C.   America group ID (2200). There are a few shared quotas, some excluding   Panama, then individual quotas per country    |    <br>This   is a great example of where formal trading blocs operate effectively   independently. The bloc features Burundi, Kenya, Rwanda, Tanzania, and   Uganda, but only Kenya has ratified.    |    <br>All   tariff preferences are applied equally – watch out for Mauritius-specific   quotas.<br>   <br>Comoros   is likely to be excluded by the UK (check)    |    <br>The   EEA is bigger than just Norway and Iceland, but that is all that will apply   in the UK’s interpretation of the EEA (e.g. Liechtenstein is omitted). Norway   and Iceland merit their own page.    |    <br>Please   check with the EPA / FTA team on the UK future status of Samoa – it has   formally joined this group in the EU, but it is not clear if it will join the   UK EPA.    |    <br>Stands   for Southern African Customs Union and Mozambique.                                                          |    <br>Decision   was taken that Liechtenstein would not benefit from EEA duties, but would   receive precisely the same duties as Switzerland.    |
 |    <br>Colombia<br>   <br>Ecuador<br>   <br>Peru                                                                                                   |    <br>Antigua   and Barbuda  <br>   <br>Barbados  <br>   <br>Bahamas  <br>   <br>Belize  <br>   <br>Dominica  <br>   <br>Dominican   Republic  <br>   <br>Grenada  <br>   <br>Guyana  <br>   <br>Haiti  <br>   <br>Jamaica  <br>   <br>St   Kitts and Nevis  <br>   <br>St.   Lucia  <br>   <br>Suriname  <br>   <br>Trinidad   and Tobago  <br>   <br>St   Vincent and the Grenadines    |    <br>Costa   Rica<br>   <br>El   Salvador<br>   <br>Guatemala<br>   <br>Honduras<br>   <br>Nicaragua<br>   <br>Panama                                                                                        |    <br>Kenya                                                                                                                                                                                          |    <br>Comoros (excluding Mayotte)<br>   <br>Madagascar<br>   <br>Mauritius<br>   <br>Seychelles and dependencies<br>   <br>Zimbabwe                               |    <br>Norway<br>   <br>Iceland                                                                                                                                                                                 |    <br>Papua   New Guinea<br>   <br>Fiji<br>   <br>Samoa   (?)                                                                                                                       |    <br>South   Africa<br>   <br>Botswana<br>   <br>Lesotho<br>   <br>Namibia<br>   <br>Eswatini   1<br>   <br>Mozambique    |    <br>Switzerland<br>   <br>Liechtenstein                                                                                                         |
 
-**What do Trade Agreements contain?**
+## What do Trade Agreements contain?
 
 * There are really only two major entities that trade agreements contain: tariff preferences and tariff rate quotas.
 * These are the core components of a Trade Agreement and the vehicles by which Tariff barriers are removed and reduced.
@@ -40,7 +40,7 @@ thus table details the countries which belong to the various trade groups and hi
   * b) how they complete their SAD form
 * Individual commodity codes may belong to multiple quota order numbers (e.g. Kosovan wines belong to multiple preferential quotas)
 
-**Rules of Origin**
+## Rules of Origin
 
 The EU (and in the future the UK) has rules for establishing the country of origin of imported and exported goods. Traders need them to classify goods manufactured in more than one country.
 
@@ -58,13 +58,13 @@ The EU (and in the future the UK) has rules for establishing the country of orig
 * Traders who want to import goods at a reduced or nil preferential rate of duty (for bi-partite or unilateral preferences) must get proof of origin in the form of a EUR-1 or EUR-MED certificate, which needs to be completed by the exporter and presented to the border authorities at export and import.
 
 
-**Rules of origin and the tariff**
+## Rules of origin and the tariff
 
 * Oddly, there is very little in the Tariff that requests a proof of origin.
 * One would have expected all measures from preferential agreements to be linked to proofs of origin, but they are not
 * One less thing to worry about
 
-**Concept - staging**
+## Concept - staging
 
 * The first thing to say is that the term “Free Trade Agreement” is often used optimistically to refer to any kind of preferential trade agreement. The term free trade suggests complete removal of tariffs on all goods, which, even in Everything But Arms Economic Partnership Agreements (EBA EPAs) / Generalised System of Preferences for Least Developed Countries (GSP LDC) is not the case.
 * But freer trade and de-tariffication is the ultimate goal of Trade Agreements.
@@ -81,7 +81,7 @@ Trade Agreements will often aim to decrease tariff barriers over a number of yea
 Alternatively, many trade agreements contain recourse for preferential quotas where the volume of goods permitted into free circulation at a reduced in-quota rate increases by a set amount per year, as specified in the regulation that underpins the quotas.
 The ultimate (but not quiet achievable) goal is to remove tariff barriers entirely.
 
-**Staging of tariff preferences**
+## Staging of tariff preferences
 
 * Below are two fragments from the EU / Singapore Trade Agreement: the prose talks of the theory behind what is to be achieved and the split of commodities into staging categories. The table illustrates a set of commodities that are assigned to a given staging category and a bare rate from which the rate will reduce
 * For category 5 commodities, as per bullet (b), “customs duties on originating goods provided for in the items in staging category ‘5’ in a Party's Schedule shall be removed in six equal stages beginning on the date this Agreement enters into force, and such goods shall thereafter be free of any customs duty”
@@ -93,7 +93,7 @@ The ultimate (but not quiet achievable) goal is to remove tariff barriers entire
 ![image](https://user-images.githubusercontent.com/61055197/94462650-c02ed300-01b3-11eb-8dd8-139f51915206.png)
 [https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:22019A1114(01)&from=EN#page=128](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:22019A1114(01)&from=EN#page=128)
 
-**Staging of tariff rate quotas**
+## Staging of tariff rate quotas
 
 * Contrary to tariff preference staging, the aim of TRQ staging is not quite to get to absolute zero, though in some cases the quota can disappear altogether at the end of a specified period.
 * This differentiation between choosing quotas and preferences and, by extension, staging in the two, depends on the sensitivity of the goods in question and the presence of domestic suppliers.
@@ -103,7 +103,7 @@ The ultimate (but not quiet achievable) goal is to remove tariff barriers entire
 
 ![image](https://user-images.githubusercontent.com/61055197/94462920-1b60c580-01b4-11eb-8b25-4c2f8e0ca9ab.png)
 
-**FTA regulations are almost always wrong**
+## FTA regulations are almost always wrong
 
 * Trade Agreements can take years from inception to ratification and operationalisation. Once they are published, potentially even in draft form, they are rarely if ever re-opened.
 * Below is the same screen grab of the EU / Singapore trade agreement used earlier in this deck. Singapore Trade Agreement went live in November 2019.
@@ -117,7 +117,7 @@ The moral of the story is – don’t go looking in EU Trade Agreements for the 
 
 The situation much worse with older agreements, such as Switzerland, where virtually no commodity codes in the legal text match the reality.
 
-**The Trade Agreement Continuity (TAC) Programme**
+## The Trade Agreement Continuity (TAC) Programme
 
 * The TAC (or Trade Agreement Continuity) programme in DIT has been run since the Referendum with the sole purpose of ‘rolling over’ as many of the existing EU trade agreements into the UK as possible.
 * The approach of rolling over Trade Agreements, i.e. not changing anything substantive, was seen as a necessary expedient, due to the shortage of time, and also to try to avoid potential challenges at the WTO, whose members would undoubtedly feel the need to scrutinise anything more than ‘technical changes’, or small changes to numbers
@@ -130,7 +130,7 @@ The situation much worse with older agreements, such as Switzerland, where virtu
 * This quota coefficient is worked out on an agreement-by-agreement basis, rather than quota-by-quota. Thus, that 15% would apply to all quotas in an agreement if 15% is the mean.
 * Not all quotas are considered relevant to the UK – expect a number of quotas to drop off completely if there has been no or little use of them by the UK.
 
-**Norway and Iceland**
+## Norway and Iceland
 
 ![image](https://user-images.githubusercontent.com/61055197/94463295-9c1fc180-01b4-11eb-9348-aae0c8e35e55.png)
 
