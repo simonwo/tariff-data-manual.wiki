@@ -1,6 +1,6 @@
 #  Miscellaneous measures
 
-**SAD guidance & credibility checks, monitoring measure types**
+## SAD guidance & credibility checks, monitoring measure types
 
 ![image](images/sad-guidance.svg)
 
@@ -24,7 +24,7 @@
 
 Supplementary unit will continue after the end of the Implementation period and will remain the responsibility of DIT MTPO.
 
-**Supplementary units - detail**
+## Supplementary units - detail
 
 Supplementary units are non-volatile, unique and simple. Such a measure, of any of the three types, is set up as follows:
 
