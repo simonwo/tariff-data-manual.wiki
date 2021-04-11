@@ -7,14 +7,14 @@
 * Indeed, there is a plan to launch a suspensions consultation late in 2020 to allow UK traders to identify digitally the products on which they want suspensions to be applied, which at least suggests that there will be a suspensions regime in place at the end of the Implementation Period.
 * There are already many suspensions in the EU tariff, as described in later slides. In the event of a No Deal, the UK will be retaining some of these, but in the form of reliefs.
 
-**What is the difference between reliefs and suspensions?**
+## What is the difference between reliefs and suspensions?
 
 * In terms of their operation on the tariff, nothing at all.
 * A suspension and a relief both reduce the duties on the import of a good to zero or a significantly reduced rate upon invocation by the trader. A suspension is intended to be temporary; a relief could be permanent, though in the EU there is no differentiation – they are all called suspensions (in the UK they would all be reliefs).
 * The trader needs to actively indicate on their declaration that they would like to take advantage of a suspension / relief and provide the necessary documentation to back this up – this is typically an authorised use certificate or similar.
 * The reason for the authorised use certificate is that suspensions and reliefs are designed to provide impetus to domestic industries which cannot source enough or sufficiently affordable component parts, ingredients or raw materials from the home market to remain a viable industry. Therefore they make a request to the authoritative body (the European Commission / UK Government) for a suspension / relief to remove / reduce import duties on overseas goods.
 
-**Possible process**
+## Possible process
 
 * The main difference between suspensions and reliefs is their permanence and the legislative structures that underpin them.
 * Temporary tariff suspensions are designed to allow manufacturing industries within the EU / UK to compete on equal terms with non-domestic producers of finished products whereas reliefs are permanent (until forcibly ended).
@@ -24,7 +24,7 @@
 
 ![image](https://user-images.githubusercontent.com/61055197/94553343-4a2c7980-0250-11eb-93b9-30688fd333dd.png)
 
-**Keep an eye on suspensions over 2020**
+## Keep an eye on suspensions over 2020
 
 * This is an area that will evolve significantly in terms of thinking over the year.
 * In the lead-up to (the abortive) No Deal(s), suspensions were not legislated for, partially because the goods on which suspensions would have been applied were all covered by the Unilateral Liberalisation (all duties being reduced to zero, except a select few sensitive lines, negotiating capital and Trade Remedy-impacted products).
@@ -73,7 +73,7 @@ The following measure types exist on the EU tariff, which will continue to apply
 
 ![image](https://user-images.githubusercontent.com/61055197/94553552-97a8e680-0250-11eb-8d49-0ef85ebd806a.png)
 
-**Registered aircraft relief**
+## Registered aircraft relief
 
 ![image](https://user-images.githubusercontent.com/61055197/94555514-988f4780-0253-11eb-8636-8345acf57eed.png)
 
@@ -88,7 +88,7 @@ Will apply to just the following commodity codes:
 
 0% duty will apply to each of these. In a “No Negotiated Outcome” scenario, we would need to ask the question is this relief and all others actually required if we return to the idea of unilateral liberalisation, as all codes covered by this and the other reliefs will be universally 0%, regardless of the relief applied.
 
-**Pharmaceutical relief**
+## Pharmaceutical relief
 
 ![image](https://user-images.githubusercontent.com/61055197/94555538-a2b14600-0253-11eb-8fb5-1061160081c0.png)
 
@@ -101,7 +101,7 @@ Will apply to just the following commodity codes:
   * or, do we use the measure type.
 
 
-**Vessels relief**
+## Vessels relief
 ![image](https://user-images.githubusercontent.com/61055197/94555552-a93fbd80-0253-11eb-9c51-261c24d67716.png)
 
 Any commodity that previously had measure type 117 Suspension - goods for certain categories of ships, boats and other vessels and for drilling or production platforms attached to it.
@@ -109,7 +109,7 @@ Any commodity that previously had measure type 117 Suspension - goods for certai
 Of all the names selected for new measure types, this is the one that would appear to require most attention.
 
 
-**Authorised release relief**
+## Authorised release relief
 
 ![image](https://user-images.githubusercontent.com/61055197/94555558-ae047180-0253-11eb-8a05-ecb892c7aa15.png)
 
@@ -118,7 +118,7 @@ This is assigned to any commodity that previously had measure type 119 Airworthi
 This name has been provided by the policy team, so should be considered safer than some of the others.
 
 
-**Relief on certain types of aircraft**
+## Relief on certain types of aircraft
 
 ![image](https://user-images.githubusercontent.com/61055197/94555576-b3fa5280-0253-11eb-8f3b-12a1716c8a0b.png)
 
