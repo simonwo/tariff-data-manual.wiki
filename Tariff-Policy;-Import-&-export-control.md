@@ -13,7 +13,7 @@
 
 ![image](https://user-images.githubusercontent.com/61055197/94949326-a4d80680-04d8-11eb-9390-75fb2f041132.png)
 
-**Measure types and measure type series**
+## Measure types and measure type series
 
 According to the Tariff guide, prohibitions and meant to be set up using measure type series ‘A’ and restrictions using measure series ‘B’. While this is honoured for some prohibitions this has been somewhat loosely observed. Hence, the following measure types exist as ‘true’ prohibitions according to the measure types series:
 
@@ -27,7 +27,7 @@ The following measure types, which behave as prohibitions, are set up with measu
 * 740 Export control on cat and dog fur
 * 749 Export control of mercury
 
-**Restrictions**
+## Restrictions
 
 * Most restrictions are simple – they describe a measure type that has been applied to a commodity code from a given date (usually unterminated), which is then assigned a small number of conditions that describe how the trader can make the trade succeed, e.g. by supplying a document of some sort.
 * In most cases, the restrictions is set up as a pair of items:
@@ -43,11 +43,11 @@ The following measure types, which behave as prohibitions, are set up with measu
 This shows a pair of conditions: at the top the success condition and beneath it the failure condition. In this case, success if a specific “document code” is fulfilled.
 This is actually not a document at all, rather an indication as to which types of pelt are included in the restriction.
 
-**Why there are so many import control measures … ME32**
+## Why there are so many import control measures … ME32
 
 "There may be no overlap in time with other measure occurrences with a goods code in the same nomenclature hierarchy which references the same measure type, geo area, order number, additional code and reduction indicator. This rule is not applicable for Meursing additional codes."
 
-**Jams, fruit jellies, marmalades …**
+## Jams, fruit jellies, marmalades …
 
 ![image](https://user-images.githubusercontent.com/61055197/94949767-5f680900-04d9-11eb-98f6-75cea2bf4c05.png)
 
@@ -61,7 +61,7 @@ This is actually not a document at all, rather an indication as to which types o
 
 ### Types of export control
 
-**ECJU controls**
+## ECJU controls
 
 * A significant stakeholder in the management of UK export controls was the ECJU or Export Control Joint Unit in DIT.
 * The ECJU is in charge of a number of export controls (and as the name suggests - no export controls), as follows:
@@ -85,6 +85,7 @@ This is actually not a document at all, rather an indication as to which types o
 * however the volume of work to fully isolate what was meant to change for the UK was too much to achieve in the prep time available, such as the measure types that were to be assigned and most importantly, the certification – safest was to leave it.
 
 ### Future of import and export control
+
 * It is fair to say that there is a huge amount of complexity in the volume and variety of import and export controls.
 * So much so that the decision was taken during 2019 to essentially not address any of the import and export measures, with the exception of a very few, which we knew would no longer apply.
 * For No Deal 2019, it was critical to ensure that we did not introduce friction at the border by bringing in new / modified certification needs, therefore we left well alone.
