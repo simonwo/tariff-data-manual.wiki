@@ -4,7 +4,7 @@
 
 > Please read the discussion on blocking quotas before reading this - the introduction to quotas is useful and the concepts are very similar.
 
-**Why are quotas blocked?**
+## Why are quotas blocked?
 
 * Quota blocks are placed on quotas for a limited period of time to prevent allocations from being taken.
 * Unlike suspensions, which effectively invalidate a quota (as if it does not exist and is suspended in law), all a blocking period does is to prevent allocations from being made: it does not prevent declarations from being made against a quota: it just postpones any allocation decision.
@@ -15,7 +15,7 @@
 
 ![image](https://user-images.githubusercontent.com/61055197/94176716-687d2880-fe90-11ea-9828-4bb36fe20c4e.png)
 
-**Quota blocking reasons**
+## Quota blocking reasons
 
 Unlike with suspensions, where the Tariff Manager can only enter descriptive text to describe a suspension period, blocking periods include a field which describe the reason for the blocking period.
 
@@ -40,11 +40,11 @@ A quota starts on Jan 1st and runs throughout the year
 The decision is taken to place a block on the quota for the first 15 days, to allow HMRC to make an assessment on potential usage of the quota, by taking allocation requests, but not actually allocating / decrementing the opening balance
 This gives smaller traders and new entrants an opportunity to take advantage of the reduced rate
 
-**Simplified quotas data model (as applies to blocking periods)**
+## Simplified quotas data model (as applies to blocking periods) 
 
 ![image](https://user-images.githubusercontent.com/61055197/94176946-bb56e000-fe90-11ea-93c9-0d1911caa7b7.png)
 
-**Quota blocking data object in detail**
+## Quota blocking data object in detail 
 
 As with suspension periods, the quota blocking object is not one of the more complex objects in the database: there are few fields, in fact there are only three that you need to actively define.
 
@@ -62,7 +62,7 @@ As with suspension periods, the quota blocking object is not one of the more com
 ![image](https://user-images.githubusercontent.com/61055197/94177095-f35e2300-fe90-11ea-85ca-2be70cf3bbc8.png)
 
 
-**A blocking period must fit within a definition period**
+## A blocking period must fit within a definition period
 
 The critical point is that a quota blocking period is defined against a quota definition period: the blocking period MUST NOT straddle the boundary of the definition – in the rare occasion you need to straddle a boundary, create 2 blocking periods
 
