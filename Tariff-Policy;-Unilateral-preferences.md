@@ -1,6 +1,6 @@
 # Unilateral preferences
 
-**What are unilateral preferences?**
+## What are unilateral preferences?
 
 * As the name suggests, unilateral preferences represent favourable treatment afforded to third countries under certain circumstances with no expectation that the providing country will get any preferential treatment / market access in return.
 * Many developed nations have adopted one form or another of a unilateral preference programme in order to remove or reduce import duties from products coming into their domestic market from vulnerable developing countries. This helps developing countries to alleviate poverty and create jobs based on international values and principles, including labour and human rights.
@@ -11,18 +11,18 @@
 * The Generalised System of Preferences (GSP), instituted in 1971 under the aegis of UNCTAD (United Nations Conference on Trade and Development), has contributed over the years to creating an enabling trading environment for developing countries.
 * The following 13 countries/blocs grant GSP preferences: Australia, Belarus, Canada, the European Union, Iceland, Japan, Kazakhstan, New Zealand, Norway, the Russian Federation, Switzerland, Turkey and the United States of America.
 
-**Three GSP tiers**
+## Three GSP tiers
 
 ![image](https://user-images.githubusercontent.com/61055197/94472036-0f7c0000-01c2-11eb-9f44-50a72d93f775.png)
 
-**Ownership of Unilateral Preferences**
+## Ownership of Unilateral Preferences
 
 * The primary remit for Unilateral Preferences falls to DFID, the Department for International Development.
 * There is then a dotted line into DIT and a very close working relationship.
 
 ![image](https://user-images.githubusercontent.com/61055197/94472119-2de1fb80-01c2-11eb-93d3-214758896400.png)
 
-**About Standard GSP (GSP General Framework)**
+## About Standard GSP (GSP General Framework)
 
 Standard GSP reduces EU import duties for about 66% of all product tariff lines.
 
@@ -55,13 +55,13 @@ The EU can withdraw Standard GSP in exceptional circumstances, notably serious a
 * Duties are suspended totally, where the preferential treatment for an individual import declaration results in an ad valorem duty of 1 % or less or in a specific duty of EUR 2 or less, since the cost of collecting such duties might be higher than the revenue gained.
 * While this is rules-driven, the complexity of building a rules-driven service for the Tariff Application is yet to be attempted. This will feature on the backlog at some time.
 
-**Beneficiaries of GSP General Framework**
+## Beneficiaries of GSP General Framework
 
 The following countries are beneficiaries of the GSP General Framework – this is the list of countries that would have gone live in a November 2019 No Deal for GSP General Framework.
 
 ![image](https://user-images.githubusercontent.com/61055197/94472552-d42e0100-01c2-11eb-876e-52d323aa6eb9.png)
 
-**About GSP+ (GSP Enhanced Framework)**
+## About GSP+ (GSP Enhanced Framework)
 
 The special incentive arrangement for Sustainable Development and Good Governance GSP+ grants full removal of tariffs on over 66% of EU tariff lines.
 
@@ -92,7 +92,7 @@ The following countries will be members of GSP+
 * Philippines
 * Sri Lanka
 
-**About Everything But Arms EBA (GSP LDC Framework)**
+## About Everything But Arms EBA (GSP LDC Framework)
 
 * Everything but Arms (EBA) is an initiative of the European Union under which all imports to the EU from the Least Developed Countries are duty-free and quota-free, with the exception of armaments. EBA entered into force on 5 March 2001.
 * Arms are available in Chapter 93 of the goods classification (under the harmonised system), meaning that every one of the other chapters 91 to 98, except chapter 77) is duty- and quota-free.
@@ -104,7 +104,7 @@ The following countries will be members of GSP+
 
 ![image](https://user-images.githubusercontent.com/61055197/94473366-02601080-01c4-11eb-9a12-172eb9cb0140.png)
 
-**Volatility of GSP frameworks**
+## Volatility of GSP frameworks
 
 * Countries do move in and out of GSP frameworks as their economies progress or recede, or if they fail to adhere to conditions of membership, e.g. human rights.
 * However these changes are both rare and predictable, as they are telegraphed months or years ahead of the event.
@@ -116,7 +116,7 @@ The following countries will be members of GSP+
  * Swaziland (Eswatini) left the GSP scheme altogether on Dec 31st 2018
  * Côte d’Ivoire left the GSP scheme altogether on Dec 31st 2018
 
-**Economic Partnership Agreements (EPAs)**
+## Economic Partnership Agreements (EPAs)
 
 * Economic Partnership Agreements (EPAs) are trade and development agreements negotiated between the EU and African, Caribbean and Pacific (ACP) partners, aimed at promoting trade and to foster sustainable development and poverty reduction.
 * In actual fact, EPAs are identical in nature to the EU’s FTAs and are discussed in that document: they are discussed here due to joint ownership with DFID and the sustainability / developmental nature of their being.
@@ -131,7 +131,7 @@ The following countries will be members of GSP+
  * Pacific (Fiji, Samoa and Papua New Guinea)
 * See [https://ec.europa.eu/trade/policy/countries-and-regions/development/economic-partnerships/index_en.htm](https://ec.europa.eu/trade/policy/countries-and-regions/development/economic-partnerships/index_en.htm) for more
 
-**Transitional Protection Measure (TPM)**
+## Transitional Protection Measure (TPM)
 
 * The TPM or Transitional Protection Measure was to be put in place prior to the previous No Deals to make up for the fact that there had been insufficient time to transition a number of EPAs with African states.
 * While the fundaments had not been agreed, it was felt that to leave these states, some of which are members of the Commonwealth, with no advantageous trade deal, would be a political own goal.
@@ -144,7 +144,7 @@ The following countries will be members of GSP+
 * It remains to be seen if there is a need for the TPM at the end of the Implementation Period – it may well be that all EPAs have been transitioned.
 * The nature of the EPAs is, from a tariff duty perspective, identical to Everything But Arms (EBA) as applies to the LDC countries, i.e. full tariff removal on all goods except weaponry (chapter 93).
 
-**Unilateral preference measures**
+## Unilateral preference measures
 
 * All GSP measures are essentially tariff preferences – of type 142 and 145
 * The fact that they are unilateral makes no difference to the Tariff.
