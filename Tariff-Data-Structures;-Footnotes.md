@@ -4,7 +4,7 @@
 
 ### Introduction to footnotes
 
-**Structure of footnotes & footnote types**
+## Structure of footnotes & footnote types
 
 * Much like certificates and additional codes, footnotes are made up of a type and then a specific ID, which, when concatenated, form the unique ID of the footnote.
 * For example, the footnote CD491 is constructed of a type (CD) and a specific footnote ID (491) – the entire footnote is known as CD491.
@@ -14,7 +14,7 @@
 
 ![image](https://user-images.githubusercontent.com/61055197/93206097-c7d08f80-f750-11ea-9cbe-7a2ec4499251.png)
 
-**Overview of existing footnote types**
+## Overview of existing footnote types
 
 |     ID    |     Description    |     Measure count    |
 |-|-|-|
@@ -45,7 +45,7 @@
 * This lists the number of footnotes of a given type, not the number of times these footnotes are applied to measures or commodity codes.
 * The variety in volumes of footnotes shows the relative usefulness of the footnote type IDs.
 
-**Footnote type application codes**
+## Footnote type application codes
 
 |     Application code    |     Description    |     Applies to  …    |     Notes    |
 |-|-|-|-|
@@ -60,7 +60,7 @@
 |     9    |     Dynamic   footnote    |     n/a    |     •While   it is tempting to look at the dynamic footnote type and imagine that it can   be applied to any of the different data objects with impunity, and that may   have been the intention initially, it is pointed to note that the EU has only   ever created one type with this application code (TP – Dynamic footnote) and   the last time is was used was in 2015 – it is an answer to a question that   has not been posed, and should not be used.    |
 
 
-**Proposed new footnote types**
+## Proposed new footnote types
 
 * Footnotes are the last thing to be considered in a migration, as they are informational but not operational – the tariff will still function if the footnotes are omitted.
 * The only exception to this rule has been the ECJU, which has been very keen to create footnotes that explain the requirement with regard to export controlled goods (such as dual use, goods for torture or sanctioned countries)
@@ -80,7 +80,7 @@
 * Our proposal is to simplify the identification of footnotes, by in the future using only 2 footnote types for the majority of entities and to extend to 5-digits for footnote IDs.
 * The only exception could be in areas of specific interest, such as Dual Use Goods (which use the footnote type ID DU), though the preference should be for a clean slate – all footnotes use type FM for measures and type FC for commodities.
 
-**Linking tables for footnotes**
+## Linking tables for footnotes
 
 * The following is a list of all of the tables that are used to link footnotes to other entities in the Tariff database:
   * footnote_association_additional_codes_oplog
