@@ -9,7 +9,7 @@
 
 ![image](https://user-images.githubusercontent.com/61055197/93507608-d0be8e00-f915-11ea-90f7-208e03d30913.png)
 
-**Types of duty**
+## Types of duty
 
 Broadly speaking, there are three kinds of duties that can be applied to a measure:
 
@@ -26,7 +26,8 @@ Fourthly, there are duty placeholders that are used to manage Meursing code inse
 
 Finally, there are is a concept called “Supplementary units” which is dealt with in the ”Measurements” document but referenced here.
 
-**Introduction to measure components**
+## Introduction to measure components
+
 * A measure component is the term used in tariff management to describe the elements that make up a tariff duty.
 * The example to the right shows a screen grab of a page from the Trade Tariff Service for ‘white chocolate’
 * This is a deliberately extreme example, as the duties applied to the import of white chocolate into the European Union illustrate a number of the concepts behind management of duties and measure components.
@@ -37,7 +38,7 @@ Finally, there are is a concept called “Supplementary units” which is dealt 
 
 ![image](https://user-images.githubusercontent.com/61055197/93507687-f055b680-f915-11ea-8856-210c74c209eb.png)
 
-**Breaking down a duty string**
+## Breaking down a duty string
 
 ![image](https://user-images.githubusercontent.com/61055197/93507767-124f3900-f916-11ea-994c-21ebb8b2a923.png)
 
@@ -58,7 +59,7 @@ graph "Measures" {
   "Measure" -- measure4
 }
 
-**Introduction to duty expressions**
+## Introduction to duty expressions
 
 ![image](https://user-images.githubusercontent.com/61055197/93519105-b391bb80-f925-11ea-8ce6-31761d89017c.png)
 
@@ -69,13 +70,13 @@ graph "Measures" {
 * The numbers of the duty expression IDs are essentially arbitrary, but they imbue meaning that is shared across Taric-based systems.
 * They are immutable – we cannot change or append to these and we cannot delete any unless we want to cause significant heartache for the CDS team in HMRC.
 
-**Duty expression sequencing & duality**
+## Duty expression sequencing & duality
 
 ![image](https://user-images.githubusercontent.com/61055197/93519438-2c911300-f926-11ea-94d3-e60cb9a3c569.png)
 
 ![image](https://user-images.githubusercontent.com/61055197/93519449-3155c700-f926-11ea-9ff6-926aa8f00b63.png)
 
-**Grouping duty expressions**
+## Grouping duty expressions
 
 |     Requirement    |     Use duty expression …    |
 |-|-|
@@ -109,7 +110,7 @@ Simply speaking, follow these rules of thumb for standard duty expressions (excl
 * if the measurement unit is specified, you may also apply a qualifier – this is not mandated and is in fact quite uncommon, but is used to specify measurement units such as “kilogramme net weight” or ”kilogramme gross weight” etc.
 * The measurement unit qualifiers can only be applied to certain pre-mandated measurement units.
 
-**About measurement units**
+## About measurement units
 
 ![image](https://user-images.githubusercontent.com/61055197/93520800-f56f3180-f926-11ea-9788-82ad0ec18110.png)
 
@@ -120,7 +121,7 @@ Simply speaking, follow these rules of thumb for standard duty expressions (excl
 * The IDs of these units are not always especially self-explanatory
 * Pay special attention to NAR, which is very commonly used. Presumably, this is a German abbreviation (e.g. Nummer Artikeln), but it means number of items. To confuse even more, on the Trade Tariff Service and on the EU Taric Consultation, this is referred to as “p/s” (which stands for pièces / Stücke (items in FR / DE). Finally number of items is often referred to as “heads”, when referencing livestock, e.g. cattle especially in quotas. You have been warned.
 
-**About measurement unit qualifiers**
+## About measurement unit qualifiers
 
 ![image](https://user-images.githubusercontent.com/61055197/93520975-3d8e5400-f927-11ea-9619-752b32412f5e.png)
 
@@ -184,7 +185,7 @@ Step 2 – create a measure component
 * you may also set a measurement qualifier unit, however this is extremely rare.
 
 
-**Measure component data structures**
+## Measure component data structures
 
 ![image](https://user-images.githubusercontent.com/61055197/93506190-d4511580-f913-11ea-878a-924132f86482.png)
 
