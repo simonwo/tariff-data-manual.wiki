@@ -4,7 +4,7 @@
 
 ### Introduction to certificates
 
-**What are certificates?**
+## What are certificates?
 
 The certificates tables in TARIC-based applications store all of the certificates, licences and other conditions that are referenced via measure conditions in order to make the import (or export) of a good conditional on the provision of some entity.
 
@@ -18,7 +18,7 @@ These oddities are typically linked to measures using the measure_condition_code
 
 ![image](https://user-images.githubusercontent.com/61055197/93202924-71ad1d80-f74b-11ea-903d-0a4fc11b0b49.png)
 
-**What certificates are not**
+##  What certificates are not
 
 * A certificate is not a representation of the actual document itself
 * Our database stores only a certificate code (4 digits) and a description of that code
@@ -27,7 +27,7 @@ These oddities are typically linked to measures using the measure_condition_code
 * There is a feeling of ‘so what’ when confronted with the need for a certificate – the interaction may favour traders that know certification inside out and the regulations that underpin it, but for entryists, the concept can be bewildering
 * DIT may consider extending the model to allow more information than just a code and basic description to be stored against the certificate, bearing in mind that the majority of such documents or other entities would likely be owned by Defra or on occasion HMRC
 
-**Structure of certificates & certificate types**
+## Structure of certificates & certificate types
 
 ![image](https://user-images.githubusercontent.com/61055197/93203326-27786c00-f74c-11ea-8847-7ccfd18f17ca.png)
 
@@ -37,7 +37,7 @@ These oddities are typically linked to measures using the measure_condition_code
 * Certificate codes typically use numeric IDs, running from 001 to 999 can be reused across multiple certificate type codes. While the schema also allows for alphabetical certificate codes, these are rarely used: there are 11 instances of certificate codes using alpha instead of numeric digits.
 * Certificate codes must be 3 digits in length.
 
-**Overview of existing certificate type codes**
+## Overview of existing certificate type codes
 
 |     Code    |     Description    |     Measure count    |
 |-|-|-|
@@ -62,7 +62,7 @@ These oddities are typically linked to measures using the measure_condition_code
 * Those that are greyed out have not been used in the last 5 years.
 * The certificate type codes are somewhat meaningless – as you can see, two of the most frequently used code types are C (Other certificates) and Y (Particular provisions) – these are catch-alls for the large proportion of condition needs.
 
-**Use of certificate code types since 2015**
+## Use of certificate code types since 2015
 
 |     2015    |     31    |     707    |     1,693    |     3,290    |     1    |         |     988    |     843    |     583    |     54    |     1,820    |     10,010    |
 |-|-|-|-|-|-|-|-|-|-|-|-|-|
@@ -80,7 +80,7 @@ Just because there are a lot of instances of applications of certificates to mea
 
 In this period since 2015, 36k+ D (Anti-dumping) type certificates have been used, but this entails the application of just 7 unique certificates.
 
-**Who owns certificates?**
+## Who owns certificates?
 
 * It is anticipated that there will be numerous owners for certificates across government: Defra, the RPA, ECJU, Trade Remedies Authority for example
 * In the lead-up to the previous three abortive No Deal EU Exits, the question of migrating certification to a standard that differed from the EU’s was not mentioned – all certification would have remained exactly as-is, for two reasons:
