@@ -236,3 +236,17 @@ Draft regulations are unique, inasmuch as they are ‘live’ but the measures t
 Draft regulations are identified by the prefix ‘C’ – we are continuing to use these draft regulations in the UK tariff because of the special properties that they have.
 
 Draft regulations are especially useful for measures whose start date / legislative underpinning has not yet been decided, but out of expedience, it is necessary to start with measure data entry. If a draft regulation is not used, then any measures created on the Tariff Application will be ‘live’ and visible on the Trade Tariff Service, even if the user needs to move the time forward to see them.
+
+### Approved flag
+A regulation can either be “approved” or “not approved”. If a regulation is “not approved”, none of the measures that link to it will be active at the border, regardless of their validity dates. So the “approved” flag is like an on/off switch for all of the measures associated with a regulation.
+
+The use case is that sometimes it is appropriate to prepare and send new policy to border systems in advance before the legislation has been written or formally accepted by Parliament. In these cases, a draft regulation in a “not approved” state can be sent with all of the measures that it creates, and then when the legislation is signed off by Parliament the regulation can be simply updated to be “approved” and all of the measures become live.
+
+(The advantage of doing this over just not sending the measures until it is signed is that allows traders and other users to see what the changes _will be_ when they are signed off by Parliament without any risk that they will accidentally be applied at the border.)
+
+The approved flag is hence not related to the “status” field or the tariff workflow – it is possible to have a “published” regulation that is “not approved”, or a “unpublished” regulation that is “approved”.
+
+The approved flag follows the following rules:
+
+* Only “draft regulations” can be “not approved”. A “draft regulation” is any regulation with an ID that starts with a “C”. Other types of regulations must always be “approved”.
+* The approved flag can only be switched from “not approved” to “approved”. Once a regulation has been “approved”, it cannot subsequently be updated to be “not approved”. 
