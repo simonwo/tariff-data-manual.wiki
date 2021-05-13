@@ -1,6 +1,6 @@
 # Additional codes
 
-> Additional codes are used when the 10-digit commodity code is not enough to identify the product that is being traded, for example, for trade remedy purposes, most additional codes identify the companies that the trade is coming from. 
+> Additional codes are used when the 10-digit commodity code is not enough to identify the product that is being traded, for example, for trade remedy purposes, most additional codes identify the companies that the trade is coming from.
 
 ## Introduction to additional codes
 
@@ -10,7 +10,7 @@
 * However, there are certain scenarios where the 10-digits are not enough and an additional 4 digits are required (and sometimes 8) to communicate sufficient information to describe the trade.
 * This is where additional codes come in.
 
-![image](https://user-images.githubusercontent.com/61055197/93084648-4e6f6900-f68c-11ea-8a65-5981fae25376.png)
+![image](images/additional-codes-diagram.svg)
 
 * Additional codes may be appended to a commodity code to make the number of (effective) digits up to 14, or possibly 18.
 * Importantly though, there is no such thing as a 14-digit commodity code: commodity codes can be augmented by additional codes, but the two entities are managed completely separately: a single additional code can and usually is appended to multiple commodity codes through the medium of measures; similarly a single commodity code can have an association with multiple additional codes, again through measures applied to a given combination of commodity and additional code.
@@ -139,7 +139,7 @@ a way of differentiating origin / specifics, even if via several intermediary st
 ![image](https://user-images.githubusercontent.com/61055197/93090892-4f58c880-f695-11ea-932f-23fcf0c80bb9.png)
 * The third country duty reads as follows:9.00% + EA MAX 20.7% + ADFM
 * This is a complex compound duty involving both a ceiling and a pair of Meursing-related placeholders. These placeholders come in three forms, which, in the EU are labelled:
-* EA – Agricultural component 
+* EA – Agricultural component
 * ADFM – Additional duty on flour
 * ADSZ – Additional duty on sugar (not shown here, but the principle applies)
 * The labels are based on French and German abbreviations (élément agricole, farine / mehl; sucre / Zucker)
