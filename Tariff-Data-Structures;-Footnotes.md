@@ -2,52 +2,60 @@
 
 > Footnotes are used to give more information about measures. 
 
-### Introduction to footnotes
+## Introduction to footnotes
 
-## Structure of footnotes & footnote types
+### Structure of footnotes and footnote types
 
-* Much like certificates and additional codes, footnotes are made up of a type and then a specific ID, which, when concatenated, form the unique ID of the footnote.
-* For example, the footnote CD491 is constructed of a type (CD) and a specific footnote ID (491) – the entire footnote is known as CD491.
-* The numeric IDs, running from 001 to 999 can be reused across multiple footnote type IDs
-* In actual fact, footnote IDs may be either 3 or 5 digits long according to the XSD – all footnotes to date have been 3 digits long and while there is no clear reason to change, as footnotes are not so voluminous that the numbers are running out in many of the current database’s footnote type, there is benefit in considering a move to 5 digits (see below)
-* Footnote type IDs are either 2 alphabetical characters (those set by the EU) or 2 numeric characters (set as national footnotes by the UK). As with the footnote ID, there is additional redundancy here – the data schema gives an opportunity to use 3 digit footnote ID types – there should be no reason to adopt these.
+Similar to certificates and additional codes, footnotes consist of a type and a specific ID that make up the unique ID of the footnote.
+For example, the footnote CD491 is constructed of a type (CD) and a specific footnote ID (491) - the entire footnote is known as CD491.
+The numeric IDs from 001 to 999 can be reused across multiple footnote type IDs.  Footnote IDs may be either 3 or 5 digits long. 
+Footnote type IDs are either two alphabetical characters (that were set by EU) or two numeric characters set by the UK.
 
-![image](https://user-images.githubusercontent.com/61055197/93206097-c7d08f80-f750-11ea-9cbe-7a2ec4499251.png)
+```
+<xs:simpleType name="FootnoteId">
+  <xs:restriction base="xs:string">
+    <xs:pattern value="[0-9]{5}|[0-9]{3}"/>
+  </xs:restriction>
+</xs:simpleType>
+<xs:simpleType name="FootnoteTypeId">
+  <xs:restriction base="xs:string">
+    <xs:pattern value="[A-Z]{2}|[A-Z]{3}"/>
+  </xs:restriction>
+</xs:simpleType>
+```
 
-## Overview of existing footnote types
+### Overview of existing footnote types
 
-|     ID    |     Description    |     Measure count    |
-|-|-|-|
-|     01    |     UK   tax type, to distinguish which applies by tax type when several Excise   measures on commodity    |     49    |
-|     03    |     UK   VAT rate, to distinguish which applies when multiple rates on same commodity    |     4    |
-|     04    |     UK footnotes_oplog on   prohibitions and restrictions    |     14    |
-|     CA    |     Additional   nomenclature - CADD    |     6    |
-|     CD    |     Conditions    |     790    |
-|     CG    |     Cultural   goods    |     21    |
-|     DU    |     Dual   use goods    |     635    |
-|     EU    |     End   use    |     4    |
-|     IS    |     Invasive   alien species    |     16    |
-|     MG    |     Military   goods and technologies    |     769    |
-|     MH    |     Meursing   table    |     3    |
-|     MX    |     Export   refund measure    |     47    |
-|     NC    |     Combined   Nomenclature    |     31    |
-|     NM    |     CN   measure    |     218    |
-|     NX    |     Export   Refund Nomenclature    |     63    |
-|     OZ    |     Ozone-depleting   substances    |     10    |
-|     PB    |     Publication    |     2    |
-|     PN    |     See   annex    |     1    |
-|     TM    |     Taric   Measure    |     907    |
-|     TN    |     Taric   Nomenclature    |     88    |
-|     TP    |     Dynamic   footnote    |     6    |
-|     TR    |     Torture   and repression    |     36    |
+|     ID    |     Description    |
+|-|-|
+|     01    |     UK   tax type, to distinguish which applies by tax type when several Excise   measures on commodity    |
+|     03    |     UK   VAT rate, to distinguish which applies when multiple rates on same commodity    |
+|     04    |     UK footnotes_oplog on   prohibitions and restrictions    |
+|     CA    |     Additional   nomenclature - CADD    |
+|     CD    |     Conditions    |
+|     CG    |     Cultural   goods    |
+|     DU    |     Dual   use goods    |
+|     EU    |     End   use    |
+|     IS    |     Invasive   alien species    |
+|     MG    |     Military   goods and technologies    |
+|     MH    |     Meursing   table    |
+|     MX    |     Export   refund measure    |
+|     NC    |     Combined   Nomenclature    |
+|     NM    |     CN   measure    |
+|     NX    |     Export   Refund Nomenclature    |
+|     OZ    |     Ozone-depleting   substances    |
+|     PB    |     Publication    |
+|     PN    |     See   annex    |
+|     TM    |     Taric   Measure    |
+|     TN    |     Taric   Nomenclature    |
+|     TP    |     Dynamic   footnote    |
+|     TR    |     Torture   and repression    |
 
-* The table lists all of the footnote types and their frequency of use in the existing tariff.
-* This lists the number of footnotes of a given type, not the number of times these footnotes are applied to measures or commodity codes.
-* The variety in volumes of footnotes shows the relative usefulness of the footnote type IDs.
 
-## Footnote type application codes
 
-|     Application code    |     Description    |     Applies to  …    |     Notes    |
+### Footnote type application codes
+
+|     Application code    |     Description    |     Applies to     |     Notes    |
 |-|-|-|-|
 |     1    |     CN   nomenclature    |     Commodity   codes    |     •These   two application codes are both used for footnote types that are to be linked   to commodity codes (goods nomenclatures).     •The   difference is that application code 1 limits the use of the footnote such   that it can only be applied to commodity codes where the first 8 digits are   significant (i.e. ends in “00”).     •The   footnote types associated with application code 2 can be assigned to any   commodity code (the Taric nomenclature label references the full use of all   10-digits in Taric).     •There   is no clear reason to ever create a footnote that can only be applied to   commodity codes with 8 significant digits.    |
 |     2    |     TARIC   nomenclature    |     Commodity   codes    |  |
@@ -60,16 +68,7 @@
 |     9    |     Dynamic   footnote    |     n/a    |     •While   it is tempting to look at the dynamic footnote type and imagine that it can   be applied to any of the different data objects with impunity, and that may   have been the intention initially, it is pointed to note that the EU has only   ever created one type with this application code (TP – Dynamic footnote) and   the last time is was used was in 2015 – it is an answer to a question that   has not been posed, and should not be used.    |
 
 
-## Proposed new footnote types
 
-* Footnotes are the last thing to be considered in a migration, as they are informational but not operational – the tariff will still function if the footnotes are omitted.
-* The only exception to this rule has been the ECJU, which has been very keen to create footnotes that explain the requirement with regard to export controlled goods (such as dual use, goods for torture or sanctioned countries)
-* Therefore, in migration, there will be very little attention paid to footnotes, unless a sea change in direction comes about during 2020.
-  * No footnotes will be terminated
-  * No associations of footnotes to commodity codes will be terminated
-  * As EU measures are replaced by UK equivalents, in some cases the footnote assignment is not carried forward, though in like for like cases (e.g. a TAC agreement), the footnotes are carried forward like for like
-  * Even where footnotes reference specific EU legislation, the decision was taken to retain the footnotes as-is – it has been a case of ‘bigger fish to fry’.
-* The key changes that the project team has proposed is to create three new footnote types for the benefit of the UK tariff & Jersey / Guernsey
 
 |     FOOTNOTE TYPE ID    |     DESCRIPTION    |     APPLICATION CODE    |
 |-|-|-|
@@ -95,21 +94,7 @@
 ![image](https://user-images.githubusercontent.com/61055197/93206655-a91ec880-f751-11ea-9693-5c2a66642bc2.png)
 
 
-### Key user needs - footnotes
-|     As a …    |     I want to...     |     So that …    |     MoSCoW    |
-|-|-|-|-|
-|     Tariff   Manager    |     create   a new footnote type    |     I   can present it on the system and to be assigned to selected footnote.     |     Must   Have    |
-|     Tariff   Manager    |     edit   the description of an existing footnote type    |     I   can update the changes imposed and also be sent to the relevant external   systems.     |     Must   Have    |
-|     Tariff   Manager    |     create   a new footnote    |     I   can present it on the system and to be assigned to selected measures.     |     Must   Have    |
-|     Tariff   Manager    |     edit   the description of an existing footnote    |     I   can update the changes imposed and also be sent to the relevant external   systems.     |     Must   Have    |
-|     Tariff   Manager    |     assign   a footnote    |     I   can link it to one or more commodity codes on a given date.    |     Must   Have    |
-|     Tariff   Manager    |     terminate   the assignment of a footnote to one or more commodity codes    |     I   won’t accidentally assign a retired/incorrect footnote on the commodity code.    |     Could   Have    |
-|     Tariff   Manager    |     assign   a footnote    |     I   can link it to one or more measure(s) on a given date.    |     Must   Have    |
-|     Tariff   Manager    |     terminate   the assignment of a footnote to one or more measure(s)    |     I   won’t accidentally assign a retired/incorrect footnote on the measure.    |     Could   Have    |
-|     Tariff   Manager    |     find   out the ID of the next available footnote for a given footnote type    |     I   can be automatically be presented with a new ID generated by the system.    |     Should   Have    |
-|     Tariff   Manager    |     have   a workflow process    |     All   certificate changes can be validated and approved before being sent to CDS.     |     Must   Have    |
-|     Tariff   Manager    |     have   the system validate relevant business rules accordingly    |     It   won’t cause errors when validated in CDS.     |     Should   Have    |
-|     Tariff   Manager    |     have   a search filter     |     I   can find the footnotes I need quickly.    |     Must   Have    |
+
 
 ### Key business rules - footnotes
 |     #    |  |     Rule    |     Notes    |  |  |  |
