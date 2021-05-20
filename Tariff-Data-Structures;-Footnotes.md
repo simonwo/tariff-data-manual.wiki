@@ -94,27 +94,25 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
 ![image](https://user-images.githubusercontent.com/61055197/93206655-a91ec880-f751-11ea-9693-5c2a66642bc2.png)
 
 
-
-
 ### Key business rules - footnotes
-|     #    |  |     Rule    |     Notes    |  |  |  |
-|-|-|-|-|-|-|-|
-|     FOT1    |  |     The type of the footnote must be unique.    |     Required – High priority    |  |  |  |
-|     FOT2    |  |     The footnote type cannot be deleted if it is used in a   footnote.    |     Required – Low priority     Deletes are rarely required    |  |  |  |
-|     FOT3    |  |     The start date must be less than or equal to the end date.    |     Required – Medium priority     End date should not be set    |  |  |  |
-|     FO1    |  |     The referenced footnote type must exist.    |     Required – High priority     As the footnote type is selected from a dropdown, this   should not go wrong    |  |  |  |
-|     FO2    |  |     The combination footnote type and code must be unique.    |     Required – High priority    |  |  |  |
-|     FO3    |  |     The start date must be less than or equal to the end date.    |     Required – High priority    |  |  |  |
-|     FO4    |  |     At least one description record is mandatory. The start   date of the first description period must be equal to the start date of the   footnote. No two associated description periods may have the same start date.   The start date must be less than or equal to the end date of the footnote.    |     Required – High priority    As a ‘type 2’ data object where the description can change over time, the   footnote descriptions object cannot exist without at least 1 description   record & equivalent period record that starts on the same day as the   footnote record.    |  |  |  |
-|     FO5    |  |     When a footnote is used in a measure the validity period   of the footnote must span the validity period of the measure.    |     Required – High priority    End date for footnote is normally left open-ended.     |  |  |  |
-|     FO6    |  |     When a footnote is used in a goods nomenclature the   validity period of the footnote must span the validity period of the   association with the goods nomenclature.    |     Required – High priority    End date for footnote is normally left open-ended.     |  |  |  |
-|     FO7    |  |     When a footnote is used in an Export refund nomenclature   code the validity period of the footnote must span the validity period of the   association with the Export refund code.    |     Won’t Have    The use of Export Refund has been removed until further notice.     |  |  |  |
-|     FO9    |  |     When a footnote is used in an Additional code the validity   period of the footnote must span the validity period of the association with   the Additional code.    |     Won’t Have    No footnotes on additional codes    |  |  |  |
-|     FO10    |  |     When a footnote is used in a Meursing Table heading the   validity period of the footnote must span the validity period of the   association with the Meursing heading.    |     Won’t Have    No footnotes on Meursing / Meursing likely to be dropped    |  |  |  |
-|     FO17    |  |     The validity period of the footnote type must span the   validity period of the footnote.    |     Required – Medium priority     End date on footnotes and footnote types should not be set    |  |  |  |
-|      Delete   a footnote    |  |  |  |  |  |   |
-|     FO11    |     When a footnote is used in a measure then the footnote may   not be deleted.    |  |  |     Required    |     Should Have    |   |
-|     FO12    |     When a footnote is used in a goods nomenclature then the   footnote may not be deleted.    |  |  |     Required    |     Should Have    |   |
-|     FO13    |     When a footnote is used in an Export Refund code then the   footnote may not be deleted.    |  |  |     Not required    |     Won’t Have    - The use of Export Refund Code has been removed until further notice.     |   |
-|     FO15    |     When a footnote is used in an additional code then the   footnote may not be deleted.    |  |  |     Not required    |     Won’t Have    |   |
-|     FO16    |     When a footnote is used in a Meursing Table heading then   the footnote may not be deleted.    |  |  |     Not required    |     Won’t Have    - The use of Meursing table has been removed until further notice.     |   |
+|     Number    |  |     Rule    |    
+|-|-|-|
+|     FOT1    |  |     The type of the footnote must be unique.    |    
+|     FOT2    |  |     The footnote type cannot be deleted if it is used in a   footnote.    |      
+|     FOT3    |  |     The start date must be less than or equal to the end date.    |   
+|     FO1    |  |     The referenced footnote type must exist.    |   
+|     FO2    |  |     The combination footnote type and code must be unique.    
+|     FO3    |  |     The start date must be less than or equal to the end date.    |     
+|     FO4    |  |     At least one description record is mandatory. The start   date of the first description period must be equal to the start date of the   footnote. No two associated description periods may have the same start date.   The start date must be less than or equal to the end date of the footnote.    |    
+|     FO5    |  |     When a footnote is used in a measure the validity period   of the footnote must span the validity period of the measure.    | 
+|     FO6    |  |     When a footnote is used in a goods nomenclature the   validity period of the footnote must span the validity period of the   association with the goods nomenclature.    |     
+|     FO7    |  |     When a footnote is used in an Export refund nomenclature   code the validity period of the footnote must span the validity period of the   association with the Export refund code.    |    
+|     FO9    |  |     When a footnote is used in an Additional code the validity   period of the footnote must span the validity period of the association with   the Additional code.    |    
+|     FO10    |  |     When a footnote is used in a Meursing Table heading the   validity period of the footnote must span the validity period of the   association with the Meursing heading.    |    
+|     FO17    |  |     The validity period of the footnote type must span the   validity period of the footnote.    |    
+|      Delete   a footnote    |  |  |  
+|     FO11    |     When a footnote is used in a measure then the footnote may   not be deleted.    | 
+|     FO12    |     When a footnote is used in a goods nomenclature then the   footnote may not be deleted.    |    
+|     FO13    |     When a footnote is used in an Export Refund code then the   footnote may not be deleted.    |  
+|     FO15    |     When a footnote is used in an additional code then the   footnote may not be deleted.    |
+|     FO16    |     When a footnote is used in a Meursing Table heading then   the footnote may not be deleted.    | 
