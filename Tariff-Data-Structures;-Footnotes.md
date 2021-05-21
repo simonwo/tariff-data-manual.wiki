@@ -57,27 +57,13 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
 
 |     Application code    |     Description    |     Applies to     |     Notes    |
 |-|-|-|-|
-|     1    |     CN   nomenclature    |     Commodity   codes    |     •These   two application codes are both used for footnote types that are to be linked   to commodity codes (goods nomenclatures).     •The   difference is that application code 1 limits the use of the footnote such   that it can only be applied to commodity codes where the first 8 digits are   significant (i.e. ends in “00”).     •The   footnote types associated with application code 2 can be assigned to any   commodity code (the Taric nomenclature label references the full use of all   10-digits in Taric).     •There   is no clear reason to ever create a footnote that can only be applied to   commodity codes with 8 significant digits.    |
+|     1    |     CN   nomenclature    |     Commodity   codes    | These two application codes are used for footnote types that are to be linked to commodity codes (goods nomenclatures). The difference is that application code 1 limits the use of the footnote such that it can only be applied to commodity codes where the first 8 digits are significant (they end in “00”). The footnote types associated with application code 2 can be assigned to any commodity code (the Taric nomenclature label references the full use of all 10-digits in Taric). There is no reason to create a footnote that can only be applied to commodity codes with 8 significant digits. |
 |     2    |     TARIC   nomenclature    |     Commodity   codes    |  |
-|     3    |     Export   refund nomenclature    |     ERNs    |     •ERNs   are historical - ignore    |
-|     4    |     Wine   reference nomenclature    |     n/a    |     •Wine   references are historical - ignore    |
-|     5    |     Additional   codes    |     Additional   codes    |     •While   it is feasible that footnotes could be assigned to additional codes, there is   no value, as there is no public way to display them    |
-|     6    |     CN   measures    |     Measures    |     •These   two types share a similarity with the description of the nomenclature   application codes above.     •While   they are both applied to measures, only footnotes of application code type   ‘7’ can be applied to any measures, regardless of the tier in the code   hierarchy to which the measure is assigned     •There   is no clear reason to ever create a footnote that can only be applied to   measures with 8-digit commodity codes.    |
+|     3    |     Export   refund nomenclature    |     ERNs    | ERNs are historical and can be ignored.    |
+|     4    |     Wine   reference nomenclature    |     N/A    | Wine references are historical and can be ignored. |
+|     6    |     CN   measures    |     Measures    | These two types share a similarity with the description of the nomenclature application codes above. While they are both applied to measures, only footnotes of application code type ‘7’ can be applied to any measures, regardless of the tier in the code hierarchy to which the measure is assigned. There is no reason to create a footnote that can only be applied to measures with 8-digit commodity codes. |
 |     7    |     Other   measures    |     Measures    |  |
-|     8    |     Meursing   Heading    |     Meursing   headings    |     •Meursing   codes are / will be historical - ignore    |
-|     9    |     Dynamic   footnote    |     n/a    |     •While   it is tempting to look at the dynamic footnote type and imagine that it can   be applied to any of the different data objects with impunity, and that may   have been the intention initially, it is pointed to note that the EU has only   ever created one type with this application code (TP – Dynamic footnote) and   the last time is was used was in 2015 – it is an answer to a question that   has not been posed, and should not be used.    |
-
-
-
-
-|     FOOTNOTE TYPE ID    |     DESCRIPTION    |     APPLICATION CODE    |
-|-|-|-|
-|     FC    |     Footnote   to be applied to goods classification    |     2   (commodities)    |
-|     FM    |     Footnote   to be applied to measures    |     7   (measures)    |
-|     JG    |     Footnote   applicable specifically to Jersey / Guernsey    |     7   (measures)    |
-
-* Our proposal is to simplify the identification of footnotes, by in the future using only 2 footnote types for the majority of entities and to extend to 5-digits for footnote IDs.
-* The only exception could be in areas of specific interest, such as Dual Use Goods (which use the footnote type ID DU), though the preference should be for a clean slate – all footnotes use type FM for measures and type FC for commodities.
+|     9    |     Dynamic   footnote    |     N/A    | In theory a dynamic footnote type could be applied to any of the different data objects. Historically the EU has only ever created one type with this application code (TP – Dynamic footnote), the last time it was used was in 2015.  |
 
 ## Linking tables for footnotes
 
@@ -89,7 +75,7 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
   * footnote_association_meursing_headings_oplog
 * Those that are greyed out are of no interest, as there is no business requirement to link to them
 * The other two are important
-* Interestiung point to note here is that 
+* Interesting point to note here is that 
 
 ![image](https://user-images.githubusercontent.com/61055197/93206655-a91ec880-f751-11ea-9693-5c2a66642bc2.png)
 
