@@ -73,9 +73,7 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
   * footnote_association_goods_nomenclatures_oplog
   * footnote_association_measures_oplog
   * footnote_association_meursing_headings_oplog
-* Those that are greyed out are of no interest, as there is no business requirement to link to them
-* The other two are important
-* Interesting point to note here is that 
+ 
 
 ![image](https://user-images.githubusercontent.com/61055197/93206655-a91ec880-f751-11ea-9693-5c2a66642bc2.png)
 
