@@ -23,7 +23,8 @@ A certificate is not a representation of the actual document itself.  The databa
 
 ## Structure of certificates and certificate types
 
-![image](https://user-images.githubusercontent.com/61055197/93203326-27786c00-f74c-11ea-8847-7ccfd18f17ca.png)
+XML Structure
+
 ```
 <xs:simpleType name="CertificateCode">
     <xs:restriction base="xs:string">
