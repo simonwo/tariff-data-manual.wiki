@@ -15,6 +15,21 @@ where the condition references a property of the good being imported, and not an
 
 ![image](https://user-images.githubusercontent.com/61055197/93202924-71ad1d80-f74b-11ea-903d-0a4fc11b0b49.png)
 
+```
+<xs:simpleType name="CertificateCode">
+    <xs:restriction base="xs:string">
+            <xs:length value="3"/>
+            <xs:pattern value="[A-Z0-9][A-Z0-9][A-Z0-9]"/>
+    </xs:restriction>
+    </xs:simpleType>
+    <xs:simpleType name="CertificateTypeCode">
+        <xs:restriction base="xs:string">
+            <xs:length value="1"/>
+            <xs:pattern value="[A-Z0-9]"/>
+        </xs:restriction>
+</xs:simpleType>
+```
+
 ###  What certificates are not
 
 A certificate is not a representation of the actual document itself.  The database stores only a certificate code (4-digits) and a description of that code.  
