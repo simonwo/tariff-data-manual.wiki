@@ -23,7 +23,7 @@ A certificate is not a representation of the actual document itself.  The databa
 
 ## Structure of certificates and certificate types
 
-# XML Structure
+### XML Structure
 
 ```
 <xs:simpleType name="CertificateCode">
