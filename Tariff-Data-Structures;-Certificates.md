@@ -84,14 +84,14 @@ Two of the most frequently used code types are C (other certificates) and Y (par
 |     ID    |     Description    |     Notes    |
 |-|-|-|
 |         |     Certificate types    |         |
-|     CET1    |     The   type of the certificate must be unique.    |     Required – low priority     There   will be few requirements to modify certificate types    |
-|     CET2    |     The   certificate type cannot be deleted if it is used in a certificate.    |     Required – low priority     There   will be few requirements to modify certificate types    |
-|     CET3    |     The   start date must be less than or equal to the end date.    |     Required – low priority     There   will be few requirements to modify certificate types    |
+|     CET1    |     The   type of the certificate must be unique.    |    low priority     There   will be few requirements to modify certificate types    |
+|     CET2    |     The   certificate type cannot be deleted if it is used in a certificate.    |     low priority     There   will be few requirements to modify certificate types    |
+|     CET3    |     The   start date must be less than or equal to the end date.    |     low priority     There   will be few requirements to modify certificate types    |
 |         |     Certificates    |         |
-|     CE1    |     The   referenced certificate type must exist.    |     Required – medium priority     Will   be picked from a list, therefore unlikely to fail.    |
-|     CE2    |     The   combination certificate type and certificate code must be unique.    |     Required – high priority    |
-|     CE3    |     The   start date must be less than or equal to the end date.    |     Required – medium priority    |
-|     CE4    |     If   a certificate is used in a measure condition then the validity period of the   certificate must span the validity period of the measure.    |     Required – medium priority     As   with all such things – just do not end-date certificates    |
-|     CE5    |     The   certificate cannot be deleted if it is used in a measure condition.    |     Required – low priority     Do   not delete conditions unless absolutely required    |
-|     CE6    |     At   least one description record is mandatory. The start date of the first   description period must be equal to the start date of the certificate. No two   associated description periods for the same certificate and language may have   the same start date. The validity period of the certificate must span the   validity period of the certificate description.    |     Required – high priority     All   type 2 data sets need at least one description period, and it needs to start     |
-|     CE7    |     The   validity period of the certificate type must span the validity period of the   certificate.    |     Required – low priority     Just   do not end date certificate types    |
+|     CE1    |     The   referenced certificate type must exist.    |     medium priority     Will   be picked from a list, therefore unlikely to fail.    |
+|     CE2    |     The   combination certificate type and certificate code must be unique.    |      high priority    |
+|     CE3    |     The   start date must be less than or equal to the end date.    |      medium priority    |
+|     CE4    |     If   a certificate is used in a measure condition then the validity period of the   certificate must span the validity period of the measure.    |     medium priority     As   with all such things – just do not end-date certificates    |
+|     CE5    |     The   certificate cannot be deleted if it is used in a measure condition.    |     low priority     Do   not delete conditions unless absolutely required    |
+|     CE6    |     At   least one description record is mandatory. The start date of the first   description period must be equal to the start date of the certificate. No two   associated description periods for the same certificate and language may have   the same start date. The validity period of the certificate must span the   validity period of the certificate description.    |     high priority     All   type 2 data sets need at least one description period, and it needs to start     |
+|     CE7    |     The   validity period of the certificate type must span the validity period of the   certificate.    |     low priority     Just   do not end date certificate types    |
