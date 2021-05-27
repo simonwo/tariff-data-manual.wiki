@@ -57,27 +57,8 @@ Two of the most frequently used code types are C (other certificates) and Y (par
 * Those that are greyed out have not been used in the last 5 years.
 * The certificate type codes are somewhat meaningless – as you can see, two of the most frequently used code types are C (Other certificates) and Y (Particular provisions) – these are catch-alls for the large proportion of condition needs.
 
-## Use of certificate code types since 2015
-
-|     2015    |     31    |     707    |     1,693    |     3,290    |     1    |         |     988    |     843    |     583    |     54    |     1,820    |     10,010    |
-|-|-|-|-|-|-|-|-|-|-|-|-|-|
-|     2016    |     39    |     710    |     10,608    |     4,365    |     6    |     46    |     800    |     884    |     574    |     182    |     8,806    |     27,020    |
-|     2017    |     1,862    |     922    |     6,699    |     11,177    |     46    |     24    |     375    |     3,399    |     3,436    |     343    |     19,911    |     48,194    |
-|     2018    |     580    |     715    |     994    |     11,488    |     10    |     55    |     37    |     967    |     1,073    |     195    |     3,786    |     19,900    |
-|     2019    |     768    |     710    |     5,854    |     6,355    |     37    |     73    |     27    |     4,200    |     888    |     1,271    |     10,508    |     30,691    |
-|     2020    |         |     710    |     525    |     174    |     93    |         |     2    |     992    |     840    |     8    |     1,520    |     4,864    |
-|     2021    |         |     204    |         |         |         |         |         |     38    |         |         |     8    |     250    |
-|     Grand   Total    |     3,280    |     4,678    |     26,373    |     36,849    |     193    |     198    |     2,229    |     11,323    |     7,394    |     2,053    |     46,359    |     140,929    |
 
 ![image](https://user-images.githubusercontent.com/61055197/93204283-ba65d600-f74d-11ea-8f65-2e344314b41e.png)
-
- 
-
- 
-
-
- 
- 
 
 ### Business rules - certificates
 
@@ -89,7 +70,7 @@ Two of the most frequently used code types are C (other certificates) and Y (par
 |     CET3    |     The   start date must be less than or equal to the end date.    |     low priority     There   will be few requirements to modify certificate types    |
 |         |     Certificates    |         |
 |     CE1    |     The   referenced certificate type must exist.    |     medium priority     Will   be picked from a list, therefore unlikely to fail.    |
-|     CE2    |     The   combination certificate type and certificate code must be unique.    |      high priority    |
+|     CE2    |     The   combination of certificate type and certificate code must be unique.    |      high priority    |
 |     CE3    |     The   start date must be less than or equal to the end date.    |      medium priority    |
 |     CE4    |     If   a certificate is used in a measure condition then the validity period of the   certificate must span the validity period of the measure.    |     medium priority     As   with all such things – just do not end-date certificates    |
 |     CE5    |     The   certificate cannot be deleted if it is used in a measure condition.    |     low priority     Do   not delete conditions unless absolutely required    |
