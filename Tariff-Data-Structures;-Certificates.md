@@ -74,7 +74,7 @@ Two of the most frequently used code types are `C` (other certificates) and `Y` 
 
 ![image](https://user-images.githubusercontent.com/61055197/93204283-ba65d600-f74d-11ea-8f65-2e344314b41e.png)
 
-## Business rules - certificates
+## Business rules - Certificate types and Certificates
 
 ### Certificate types
 
