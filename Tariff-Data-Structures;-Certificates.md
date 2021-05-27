@@ -15,6 +15,15 @@ where the condition references a property of the good being imported, and not an
 
 ![image](https://user-images.githubusercontent.com/61055197/93202924-71ad1d80-f74b-11ea-903d-0a4fc11b0b49.png)
 
+
+
+###  What certificates are not
+
+A certificate is not a representation of the actual document itself.  The database stores only a certificate code (4-digits) and a description of that code.  
+
+## Structure of certificates and certificate types
+
+![image](https://user-images.githubusercontent.com/61055197/93203326-27786c00-f74c-11ea-8847-7ccfd18f17ca.png)
 ```
 <xs:simpleType name="CertificateCode">
     <xs:restriction base="xs:string">
@@ -29,14 +38,6 @@ where the condition references a property of the good being imported, and not an
         </xs:restriction>
 </xs:simpleType>
 ```
-
-###  What certificates are not
-
-A certificate is not a representation of the actual document itself.  The database stores only a certificate code (4-digits) and a description of that code.  
-
-## Structure of certificates and certificate types
-
-![image](https://user-images.githubusercontent.com/61055197/93203326-27786c00-f74c-11ea-8847-7ccfd18f17ca.png)
 
 Similar to footnotes and additional codes, certificates consist of a type code and then a specific code when joined together form the unique code of the certificate.  For example, the footnote `C656` is constructed of a type code `C` and a specific certificate code `656` – the entire certificate is known as `C656`.
  
