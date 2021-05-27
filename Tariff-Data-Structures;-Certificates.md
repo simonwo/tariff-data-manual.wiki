@@ -23,7 +23,7 @@ A certificate is not a representation of the actual document itself.  The databa
 
 ## Structure of certificates and certificate types
 
-XML Structure
+# XML Structure
 
 ```
 <xs:simpleType name="CertificateCode">
@@ -49,7 +49,7 @@ Historically, the alphabetical certificate type codes have been used for EU-wide
 Certificate codes typically use numeric IDs from `001` to `999` and can be reused across multiple certificate type codes. While the schema allows for alphabetical certificate codes, these are rarely used - there are 11 instances of certificate codes using alpha instead of numeric digits.  Certificate codes must be three digits in length.
 
 
-## Overview of existing certificate type codes
+## Certificate type codes
 
 |     Code    |     Description    |   
 |-|-| 
