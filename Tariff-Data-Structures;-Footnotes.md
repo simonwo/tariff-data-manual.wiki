@@ -11,6 +11,8 @@ For example, the footnote `CD491` is constructed of a type `CD` and a specific f
 The numeric IDs from `001` to `999` can be reused across multiple footnote type IDs.  Footnote IDs may be either 3 or 5-digits long. 
 Footnote type IDs are either two alphabetical characters (that were set by EU) or two numeric characters set by the UK.
 
+#### XML Structure
+
 ```
 <xs:simpleType name="FootnoteId">
   <xs:restriction base="xs:string">
