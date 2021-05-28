@@ -31,12 +31,12 @@ A certificate is not a representation of the actual document itself.  The databa
             <xs:length value="3"/>
             <xs:pattern value="[A-Z0-9][A-Z0-9][A-Z0-9]"/>
     </xs:restriction>
-    </xs:simpleType>
-    <xs:simpleType name="CertificateTypeCode">
-        <xs:restriction base="xs:string">
+</xs:simpleType>
+<xs:simpleType name="CertificateTypeCode">
+    <xs:restriction base="xs:string">
             <xs:length value="1"/>
             <xs:pattern value="[A-Z0-9]"/>
-        </xs:restriction>
+    </xs:restriction>
 </xs:simpleType>
 ```
 
