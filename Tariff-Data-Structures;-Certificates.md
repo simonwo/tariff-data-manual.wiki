@@ -6,11 +6,11 @@
 
 ### What are certificates?
 
-The certificates tables store all the certificates, licences and other conditions that are referenced through measure conditions to make the import (or export) of a good conditional on the provision of a document, declaration or similar.  The ‘certificate’ is usually a physical or digital document (for example a licence or official certificate), but it can be a non-paper condition. A good example of the ‘non-document’ condition is:
+The certificates tables store all the certificates, licences and other conditions that are referenced through measure conditions to make the import or export of a good conditional on the provision of a document, declaration or exemption.  The ‘certificate’ is usually a physical or digital document (for example a licence or official certificate), but it can also be a non-document condition. A good example of a ‘non-document’ condition is:
 
 `Y037 - Goods exempted from the prohibition – biathlon equipment` 
 
-where the condition references a property of the good being imported, and not an accompanying document. These rare cases are typically linked to measures using the `measure_condition_code` “Y”.   Refer to [measure conditions](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-structures/measure-conditions.html#measure-conditions) for more detail.
+Here the condition references a property of the good being imported, and not an accompanying document. These rare cases are typically linked to measures using the `measure_condition_code` “Y”.   Refer to [measure conditions](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-structures/measure-conditions.html#measure-conditions) for more detail.
 
 
 ![image](https://user-images.githubusercontent.com/61055197/93202924-71ad1d80-f74b-11ea-903d-0a4fc11b0b49.png)
