@@ -5,6 +5,7 @@
 ## Introduction to geographical areas
 
 All measures must be assigned to a single geographical area entity. This entity, derived from the `geographical_areas` view may itself be:
+
 * a single country (like Namibia)
 * a group of countries (like Cariforum, a Caribbean trading bloc)
 * a region – a country that has yet to be fully incorporated, like Kosovo, which remains partially recognised.
@@ -31,20 +32,17 @@ For country groups set up by the EU, these 4-digit strings are always numeric, f
  
 Nationally setup groups are alpha-numeric, for example F006 (Phytosanitary certificates)
 
-
-
 ## Country groups
 
 The last example on the previous page (F006 Phytosanitary certificates) shows that the country groups do not have to align to a globally understood trading entity like EU (1011), CARIFORUM (1033) or GSP LDC (2005).
 The fundamental of Taric and TAP is to produce measures, which can be connected to just one single geographical area, it is simpler to create a group of countries and apply the measure to that group and not the individual countries.
 Some geographical areas are created to implement specific elements of trade policy, for example to execute the regulations associated with handloomed products.   A group has been set up to accommodate the countries to which a quota applies for such products – the name of the group is “Silk or cotton handloom products”.
 
-
 ![](https://user-images.githubusercontent.com/61055197/92506166-eee10b80-f1fc-11ea-9d9a-ef1157fad306.png)
+
 
 ## Geographical area membership
 
- 
 Geographical areas that represent country groups (area code 1) are designed to include member countries.
 A geographical area group can only contain regions or countries (area codes 0 and 2), not other geographical area groups. A geographical area’s membership of a country group has a start date and where required an end date.
 There are a few  cases where membership of geographical areas change. For example, countries move in and out of Generalised System of Preferences (GSP) tiers from year to year as they progress or decline economically.
@@ -67,25 +65,9 @@ Country groups could also be created to apply specific regulatory controls.
 * The relationship of geographical areas to quotas needs to be reflected in both the measures and quotas structures (except for licensed quotas).
 * Therefore both the relationship of quotas to their origins and measures to the related geographical areas needs to be managed and synchronised in the data creation.
 
-### Key user needs – geographical area
-
-| As a … | I want to ... | So that … | Notes |
-|-|-|-|-|
-| Tariff Manager | create a new geographical area of type country or region | I can assign duties or regulatory measures specifically to that country or region | MUST HAVE This will be an extremely infrequent activity; very few new countries spring up. Fields required: -Start date -Geographical area ID -Description -Area code (0 or 2) |
-| Tariff Manager | create a new geographical area of type ‘country group’ | I can implement measures or quotas against more than one country via the same action | MUST HAVE Expected to be required up to 10 times a year (max) Fields required: -Start date -Geographical area ID -Description -Area code (1) |
-| Tariff Manager | update the description of a country group or country or region | the description best reflects the current status of that country | MUST HAVE Countries change name vey irregularly; in the outset, there are c. 40 changes required for countries whose descriptions are not ISO-compliant. After that, countries change name no more than c. one instance per year Fields required: -Start date -Description |
-| Tariff Manager | add a member country or region to a country group from a given start date | the country group can best reflect the policy requirement | MUST HAVE |
-| Tariff Manager | terminate a country or region’s membership of a country group | I won’t accidentally assign a retired/incorrect membership. | SHOULD HAVE This id a rare scenario to happen. Can also use end-dates to achieve the same outcome. |
-| Tariff Manager | assign measure(s) to a geographical area of any of the given types | Only the correct county/region will be affected. | SHOULD HAVE This can be done through the measure creation initially. |
-| Tariff Manager | exclude one or more countries from a measure, where that measure is assigned to a group of countries | Only the correct county will be affected. | MUST HAVE |
-| Tariff Manager | assign quota order number(s) to a geographical area of any of the given types | Only the correct quota order number(s) will be affected. | SHOULD HAVE This can be done through the quota creation initially. |
-| Tariff Manager | exclude one or more countries from a quota (order number), where that measure is assigned to a group of countries | Only the correct county will be affected. | SHOULD HAVE This can be done through the quota creation initially. |
-| Tariff Manager | have a workflow process | All certificate changes can be validated and approved before being sent to CDS. | Must Have |
-| Tariff Manager | have the system validate relevant business rules accordingly | It won’t cause errors when validated in CDS. | Should Have |
-| Tariff Manager | have a search filter | I can find the geographical areas I need quickly. | Must Have |
 ### Key business processing rules – geographical areas
 
-| # | Rule | Notes | MoSCoW |
+| ID | Rule | Notes | MoSCoW |
 |-|-|-|-|
 | GA1 | The combination geographical area id + validity start date must be unique. | Required | Must Have - While it is theoretically possible for there to be two areas with the same ID, and different start dates it has never happened. This rule should nonetheless be checked on the creation and update of a country group |
 | GA2 | The start date must be less than or equal to the end date. | Required | Must Have |
