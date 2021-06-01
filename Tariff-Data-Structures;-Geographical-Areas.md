@@ -18,9 +18,9 @@ An identifier for a country group geographical_area_id is structured depending o
  
 The geographical code field dictates what type of geographical area is involved:
 
-0 Country
-1 Country group
-2 Region
+* 0 Country
+* 1 Country group
+* 2 Region
 
 For all countries and regions, the code is a 2-digit upper-case alphabetical string.
 For countries, this is based on the [international standard ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
