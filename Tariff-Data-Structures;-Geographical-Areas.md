@@ -67,30 +67,30 @@ Country groups could also be created to apply specific regulatory controls.
 
 ### Key business processing rules – geographical areas
 
-| ID | Rule | Notes | MoSCoW |
-|-|-|-|-|
-| GA1 | The combination geographical area id + validity start date must be unique. | Required | Must Have - While it is theoretically possible for there to be two areas with the same ID, and different start dates it has never happened. This rule should nonetheless be checked on the creation and update of a country group |
-| GA2 | The start date must be less than or equal to the end date. | Required | Must Have |
-| GA3 | At least one description record is mandatory. The start date of the first description period must be equal to the start date of the geographical area. Two descriptions may not have the same start date. The start date of the description must be less than or equal to the end date of the geographical area. | Required | Must Have - As a ‘type 2’ data object where the description can change over time (e.g. Western Samoa), the geographical_area object cannot exist without at least 1 description record & equivalent period record that starts on the same day as the geographical area record. |
-| GA4 | The referenced parent geographical area group must be an existing geographical area with area code = 1 (geographical area group). | Not required | Won’t Have - The simplest and best way to deal with any business rules regarding parent geographical areas is to not set them up: TAP should set this field to null for all new geographical areas – the field is redundant, but still has business rules associated with it – to manage memberships, use the geographical_area_memberships many to many table. |
-| GA5 | If a geographical area has a parent geographical area group then the validity period of the parent geographical area group must span the validity period of the geographical area. | Not required | Won’t Have - As above |
-| Relationship with measures |  |  |  |
-| GA6 | Loops in the parent relation between geographical areas and parent geographical area groups are not allowed. If a geographical area A is a parent geographical area group of B then B cannot be a parent geographical area group of A (loops can also exist on more than two levels, e.g. level 3; If A is a parent of B and B is a parent of C then C cannot be a parent of A). | Not required | Won’t Have - As above |
-| GA7 | The validity period of geographical area must not overlap any other geographical area with the same geographical area id. | Required This should be handled at the same time as GA1 (above) | Won’t Have |
-| GA10 | When a geographical area is referenced in a measure then the validity period of the geographical area must span the validity period of the measure. | Required | Must Have - Unless explicitly required, a geographical area should be left open-ended to avoid this error – there is rarely a need to terminate a country group, especially as there is no public-facing aspect to this: however, in certain cases, e.g. a regularly refreshed pseudo-group (like used for steel safeguards) or countries whose borders have shifted as a result of wars (Serbia and Montenegro), this is still required. It is vital however that end dates are applied sparingly. |
+| ID | Rule | 
+|-|-|
+| GA1 | The combination geographical area id + validity start date must be unique. |  
+| GA2 | The start date must be less than or equal to the end date. |  
+| GA3 | At least one description record is mandatory. The start date of the first description period must be equal to the start date of the geographical area. Two descriptions may not have the same start date. The start date of the description must be less than or equal to the end date of the geographical area. |  
+| GA4 | The referenced parent geographical area group must be an existing geographical area with area code = 1 (geographical area group). |  
+| GA5 | If a geographical area has a parent geographical area group then the validity period of the parent geographical area group must span the validity period of the geographical area. |  
+| Relationship with measures |  | 
+| GA6 | Loops in the parent relation between geographical areas and parent geographical area groups are not allowed. If a geographical area A is a parent geographical area group of B then B cannot be a parent geographical area group of A (loops can also exist on more than two levels, e.g. level 3; If A is a parent of B and B is a parent of C then C cannot be a parent of A). |  
+| GA7 | The validity period of geographical area must not overlap any other geographical area with the same geographical area id. |  
+| GA10 | When a geographical area is referenced in a measure then the validity period of the geographical area must span the validity period of the measure. |  
 | GA11 | If a geographical area is referenced as an excluded geographical area in a measure then the membership period of the (excluded) geographical area must span the validity period of the measure. | Required | Must Have - As above – this is typically avoided by NOT end-dating geographical areas |
-| Relation with geographical area membership |  |  |  |
+| Relation with geographical area membership |  | 
 | GA12 | The referenced geographical area id (member) must exist. | Required | Must Have |
 | GA13 | The referenced geographical area id (member) can only be linked to a country or region (area code = 0 or 2). | Required | Must Have |
 | GA14 | The referenced geographical area group id must exist. | Required | Must Have |
 | GA15 | The membership start date must be less than or equal to the membership end date. | Required | Must Have |
 | GA16 | The validity period of the geographical area group must span all membership periods of its members. | Required | Must Have |
-| GA17 | The membership period of a geographical area (member) must be within (inclusive) the validity period of the geographical area group (geographical area’s start and end date). | Required | Must Have |
-| GA18 | When a geographical area is more than once member of the same group then there may be no overlap in their membership periods. | Required | Must Have |
+| GA17 | The membership period of a geographical area (member) must be within (inclusive) the validity period of the geographical area group (geographical area’s start and end date). | 
+| GA18 | When a geographical area is more than once member of the same group then there may be no overlap in their membership periods. | 
 | GA19 | If the associated geographical area group has a parent geographical area group then all the members of the geographical area group must also be members of the parent geographical area group. | Required | Must Have - But avoid creating parent groups, or terminating existing parent groups |
 | GA20 | If the associated geographical area group has a parent geographical area group then the membership period of each member of the parent group must span the membership period of the same geographical area in the geographical area group. | Required | Must Have But avoid creating parent groups, or terminating existing parent groups |
-| Delete a geographical area |  |  |  |
-| GA21 | If a geographical area is referenced in a measure then it may not be deleted1. | Required | Must Have - Though we should never be deleting geographical areas. |
-| GA22 | A geographical area cannot be deleted if it is referenced as a parent geographical area group. | Required | Must Have |
-|  Delete a geographical area membership |  |  |  |
-| GA23 | If a geographical area is referenced as an excluded geographical area in a measure, the membership association with the measure geographical area group cannot be deleted. | Required | Must Have |
+| Delete a geographical area |  |  
+| GA21 | If a geographical area is referenced in a measure then it may not be deleted. | 
+| GA22 | A geographical area cannot be deleted if it is referenced as a parent geographical area group. | 
+|  Delete a geographical area membership |  |  
+| GA23 | If a geographical area is referenced as an excluded geographical area in a measure, the membership association with the measure geographical area group cannot be deleted. | 
