@@ -78,17 +78,17 @@ Country groups could also be created to apply specific regulatory controls.
 | GA6 | Loops in the parent relation between geographical areas and parent geographical area groups are not allowed. If a geographical area A is a parent geographical area group of B then B cannot be a parent geographical area group of A (loops can also exist on more than two levels, e.g. level 3; If A is a parent of B and B is a parent of C then C cannot be a parent of A). |  
 | GA7 | The validity period of geographical area must not overlap any other geographical area with the same geographical area id. |  
 | GA10 | When a geographical area is referenced in a measure then the validity period of the geographical area must span the validity period of the measure. |  
-| GA11 | If a geographical area is referenced as an excluded geographical area in a measure then the membership period of the (excluded) geographical area must span the validity period of the measure. | Required | Must Have - As above – this is typically avoided by NOT end-dating geographical areas |
+| GA11 | If a geographical area is referenced as an excluded geographical area in a measure then the membership period of the (excluded) geographical area must span the validity period of the measure. | 
 | Relation with geographical area membership |  | 
-| GA12 | The referenced geographical area id (member) must exist. | Required | Must Have |
-| GA13 | The referenced geographical area id (member) can only be linked to a country or region (area code = 0 or 2). | Required | Must Have |
-| GA14 | The referenced geographical area group id must exist. | Required | Must Have |
-| GA15 | The membership start date must be less than or equal to the membership end date. | Required | Must Have |
-| GA16 | The validity period of the geographical area group must span all membership periods of its members. | Required | Must Have |
+| GA12 | The referenced geographical area id (member) must exist. |  
+| GA13 | The referenced geographical area id (member) can only be linked to a country or region (area code = 0 or 2). | 
+| GA14 | The referenced geographical area group id must exist. |  
+| GA15 | The membership start date must be less than or equal to the membership end date. |  
+| GA16 | The validity period of the geographical area group must span all membership periods of its members. |  
 | GA17 | The membership period of a geographical area (member) must be within (inclusive) the validity period of the geographical area group (geographical area’s start and end date). | 
 | GA18 | When a geographical area is more than once member of the same group then there may be no overlap in their membership periods. | 
-| GA19 | If the associated geographical area group has a parent geographical area group then all the members of the geographical area group must also be members of the parent geographical area group. | Required | Must Have - But avoid creating parent groups, or terminating existing parent groups |
-| GA20 | If the associated geographical area group has a parent geographical area group then the membership period of each member of the parent group must span the membership period of the same geographical area in the geographical area group. | Required | Must Have But avoid creating parent groups, or terminating existing parent groups |
+| GA19 | If the associated geographical area group has a parent geographical area group then all the members of the geographical area group must also be members of the parent geographical area group. | 
+| GA20 | If the associated geographical area group has a parent geographical area group then the membership period of each member of the parent group must span the membership period of the same geographical area in the geographical area group. | 
 | Delete a geographical area |  |  
 | GA21 | If a geographical area is referenced in a measure then it may not be deleted. | 
 | GA22 | A geographical area cannot be deleted if it is referenced as a parent geographical area group. | 
