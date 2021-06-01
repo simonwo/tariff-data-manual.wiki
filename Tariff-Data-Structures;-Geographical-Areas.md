@@ -1,52 +1,56 @@
 # Geographical areas
 
-> All measures must be assigned to a geographical area - the area to which a measure applies - and a geographical area may contain single or multiple countries. 
+> All measures must be assigned to a geographical area (the area to which a measure applies) and a geographical area may contain a single or multiple countries.
 
-### Introduction to geographical areas
-* All measures must be assigned to a single geographical area entity.
-* This entity, derived from the geographical_areas view may itself be:
-  - a single country (like Namibia)
-  - a group of countries (like Cariforum [a Caribbean trading bloc])
-  - a region – which is a slight misnomer, meaning as it does a country that has yet to be 
- fully incorporated, like Kosovo, which remains partially recognised.
-* A quota though may be assigned to multiple geographical area entities. While this is the case in the EU, the UK is trying to abandon this, for example there is a wine quota (09.1530) in use for the West Balkan countries1 that is going to be split into 6 individual quotas post-implementation period.
-* A geographical area that is defined as being a country group will have one or more countries (or regions) designated as members of that country group.
+## Introduction to geographical areas
+
+All measures must be assigned to a single geographical area entity. This entity, derived from the `geographical_areas` view may itself be:
+* a single country (like Namibia)
+* a group of countries (like Cariforum, a Caribbean trading bloc)
+* a region – a country that has yet to be fully incorporated, like Kosovo, which remains partially recognised.
+ 
+A quota may be assigned to multiple geographical area entities.  A geographical area that is defined as being a country group will have one or more countries (or regions) designated as members of that country group.
+
 
 ## Identifying geographical areas
 
-* An identifier for a country group (geographical_area_id) is structured depending on the type of area in question.
-* The geographical code field dictates what type of geographical area is involved:
-   - 0 Country
-   - 1 Country group
-   - 2 Region
-* For all countries and regions, the code is a 2-digit upper-case alphabetical string
-   - For countries, this is based on the international standard (ISO_3166-1) (https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
-   - For regions, i.e. unincorporated states, the code is typically a 2-digit string beginning with X, followed by the first letter of the country. e.g. as an upshot of the splintering of the former Yugoslavia, Serbia and Kosovo were formed as ‘regions’, not countries: Serbia = XS, Kosovo = XK. Even though Serbia is now a fully recognised sovereign state, it remains a region (practical implications of flipping; Kosovo is still officially considered to be a part of Serbia by over half the world).
-* For country groups, the code is an alpha-numeric string of 4-digits.
-   - For country groups set up by the EU, these 4-digit strings are always numeric, e.g. 1001 = Erga Omnes (whole world)
-   - For nationally setup groups (historically managed by HMRC), the groups are alpha-numeric, for example F006 (Phytosanitary certificates)
+An identifier for a country group geographical_area_id is structured depending on the type of area.
+ 
+The geographical code field dictates what type of geographical area is involved:
+
+0 Country
+1 Country group
+2 Region
+
+For all countries and regions, the code is a 2-digit upper-case alphabetical string.
+For countries, this is based on the [international standard ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
+
+For regions (unincorporated states) the code is typically a 2-digit string beginning with X, followed by the first letter of the country.  For country groups, the code is an alpha-numeric string of 4-digits.
+ 
+For country groups set up by the EU, these 4-digit strings are always numeric, for example 1001 = worldwide (Erga Omnes)
+ 
+Nationally setup groups are alpha-numeric, for example F006 (Phytosanitary certificates)
 
 
-## About country groups
 
-The last example on the previous page (F006 Phytosanitary certificates) shows that the country groups do not have to align to an enshrined globally understood trading entity like EU (1011), CARIFORUM (1033) or GSP LDC (2005).
+## Country groups
 
-Because the meat and drink of Taric and TAP is to produce measures, which can be connected to just one single geographical area, it is often simpler just to create a group of countries and apply the measure to the group and not the individual countries.
+The last example on the previous page (F006 Phytosanitary certificates) shows that the country groups do not have to align to a globally understood trading entity like EU (1011), CARIFORUM (1033) or GSP LDC (2005).
+The fundamental of Taric and TAP is to produce measures, which can be connected to just one single geographical area, it is simpler to create a group of countries and apply the measure to that group and not the individual countries.
+Some geographical areas are created to implement specific elements of trade policy, for example to execute the regulations associated with handloomed products.   A group has been set up to accommodate the countries to which a quota applies for such products – the name of the group is “Silk or cotton handloom products”.
 
-This can often be at the expense of making total sense however. For example, to execute the regulations associated with handloomed products, a group has been set up to accommodate the countries to which a quota applies for such products – the name of the group is “Silk or cotton handloom products”.
 
 ![](https://user-images.githubusercontent.com/61055197/92506166-eee10b80-f1fc-11ea-9d9a-ef1157fad306.png)
 
-### Geographical area membership
-Geographical areas that represent country groups (area code 1) are designed to include member countries
+## Geographical area membership
 
-A geographical area group can only contain regions or countries (area codes 0 and 2), not other geographical area groups – any attempt to assign a country group to another country group as a member must not be permitted and cause a business rule failure at HMRC. A geographical area’s membership of a country group is bookended by a start date and potentially and end date, where absolutely required.
+ 
+Geographical areas that represent country groups (area code 1) are designed to include member countries.
+A geographical area group can only contain regions or countries (area codes 0 and 2), not other geographical area groups. A geographical area’s membership of a country group has a start date and where required an end date.
+There are a few  cases where membership of geographical areas change. For example, countries move in and out of Generalised System of Preferences (GSP) tiers from year to year as they progress or decline economically.
+Steel safeguards are assigned to country groups created specifically for the purpose of applying punitive duties against large numbers of countries - these groups tend to change from year to year.
+Country groups could also be created to apply specific regulatory controls.
 
-While geographical areas are absolutely not a volatile area within the application, and the changes are few and far between, there are a number of use cases where membership does change, albeit infrequently. For example, countries move in and out of GSP tiers from year to year as their progress or decline economically.
-
-Steel safeguards work on country groups created specifically for the purpose of applying punitive duties against large numbers of countries; these groups tend to change from year to year, as we learn more about the impact of the punitive duties on trade flows.
-
-The UK may choose to create country groups to apply specific regulatory controls.
 
 ## Relationship of measures to geographical areas
 
