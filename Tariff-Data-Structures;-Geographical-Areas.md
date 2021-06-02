@@ -15,7 +15,7 @@ A quota may be assigned to multiple geographical area entities.  A geographical 
 
 ## Identifying geographical areas
 
-An identifier for a country group geographical_area_id is structured depending on the type of area.
+An identifier for a country group `geographical_area_id` is structured depending on the type of area.
  
 The geographical code field dictates what type of geographical area is involved:
 
@@ -28,7 +28,7 @@ For countries, this is based on the [international standard ISO_3166-1](https://
 
 For regions (unincorporated states) the code is typically a 2-digit string beginning with X, followed by the first letter of the country.  For country groups, the code is an alpha-numeric string of 4-digits.
  
-For country groups set up by the EU, these 4-digit strings are always numeric, for example 1001 = worldwide (Erga Omnes)
+For country groups set up by the EU, these 4-digit strings are always numeric, for example 1001 = Worldwide (Erga Omnes)
  
 Nationally setup groups are alpha-numeric, for example F006 (Phytosanitary certificates)
 
@@ -69,7 +69,7 @@ Country groups could also be created to apply specific regulatory controls.
 
 | ID | Rule | 
 |-|-|
-| GA1 | The combination geographical area id + validity start date must be unique. |  
+| GA1 | The combination geographical area ID plus the validity start date must be unique. |  
 | GA2 | The start date must be less than or equal to the end date. |  
 | GA3 | At least one description record is mandatory. The start date of the first description period must be equal to the start date of the geographical area. Two descriptions may not have the same start date. The start date of the description must be less than or equal to the end date of the geographical area. |  
 | GA4 | The referenced parent geographical area group must be an existing geographical area with area code = 1 (geographical area group). |  
