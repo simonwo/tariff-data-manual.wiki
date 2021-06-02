@@ -43,7 +43,7 @@ Some geographical areas are created to implement specific elements of trade poli
 
 ## Geographical area membership
 
-Geographical areas that represent country groups (area code 1) are designed to include member countries.
+Geographical areas that represent country groups (area code `1`) are designed to include member countries.
 A geographical area group can only contain regions or countries (area codes `0` and `2`), not other geographical area groups. A geographical area’s membership of a country group has a start date and where required an end date.
 There are a few  cases where membership of geographical areas change. For example, countries move in and out of Generalised System of Preferences (GSP) tiers from year to year as they progress or decline economically.
 Steel safeguards are assigned to country groups created specifically for the purpose of applying punitive duties against large numbers of countries - these groups tend to change from year to year.
