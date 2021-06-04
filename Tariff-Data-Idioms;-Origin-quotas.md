@@ -21,7 +21,6 @@ graph g {
 rankdir=LR
 node [shape=box]
 
-Quota [rank=0]
 Quota -- QuotaDefinition
 Measure1 -- Quota
 Measure2 -- Quota
@@ -49,7 +48,7 @@ What is different about an origin quota is that the measures associated with the
 
 The condition code for the measure condition is type Q (import due to a special license). The measure conditions are set up as:
 
-#### Q: Presentation of an endorsed certificate/licence
+**Q: Presentation of an endorsed certificate/licence**
 
 | Document code | Requirement | Action                   |
 |:-:|:-:|:-:|
@@ -74,7 +73,6 @@ graph "EU Tuna Origin quota anatomy" {
 rankdir=LR
 node [shape=box]
 
-Quota [rank=0]
 Quota -- QuotaDefinition
 Measure1 -- Quota
 Measure2 -- Quota
