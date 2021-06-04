@@ -38,4 +38,56 @@ Commodity2 [label="Commodity"]
 }
 ```
 
-An origin quota is composed of a quota associated with a number of commodities via measures. The measures each have measure conditions that require the use of a certificate.
+An origin quota is composed of a quota associated with a number of commodities via measures. The quota is just a normal first-come first-served quota and as usual requires a quota order number beginning 05.
+
+What is different about an origin quota is that the measures associated with the quota each have a measure condition that require the use of a certificate. The certificate should be of type U (Proof of origin) and should contain text that specifies that part of the trade agreement legal text that mentions the origin quota.
+
+The condition code for the measure condition is type Q (import due to a special license). The measure conditions are set up as:
+
+#### Q: Presentation of an endorsed certificate/licence
+
+| Document code | Requirement | Action                   |
+|:-:|:-:|:-:|
+| Uxxx | Proof of origin containing the following statement in English: "Product originating in accordance with Section _x_ of Annex _xxx_" | Apply the mentioned duty |
+|        | No document provided | Measure not applicable  |
+
+### Worked example
+
+In the [trade agreement with the EU](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/948119/EU-UK_Trade_and_Cooperation_Agreement_24.12.2020.pdf), an origin quota is made available for tuna loins:
+
+| Harmonised system classification (2017) | Product description | Alternative product-specific rule | Annual quota for exports from the Union to the United Kingdom (net weight) | Annual quota for exports from the United Kingdom to the Union (net weight)|
+|:-:|:-:|:-:|:-:|:-:|
+| 1604.14 | Prepared   or   preserved   tunas, skipjack and bonito (Sarda spp.), whole or in pieces (excl. minced)| CC | 3,000 tonnes | 3,000 tonnes |
+| 1604.20 | Other prepared or preserved fish | | | |
+|         | Of tuna, skipjack or other fish of the    genus    Euthynnus    (excl. whole or in pieces) | CC | 4,000 tonnes | 4,000 tonnes |
+|         | Of other fish | - | - | - |
+
+This results in the following tariff data objects:
+
+```dot
+graph "EU Tuna Origin quota anatomy" {
+rankdir=LR
+node [shape=box]
+
+Quota [rank=0]
+Quota -- QuotaDefinition
+Measure1 -- Quota
+Measure2 -- Quota
+Measure1 -- Commodity1
+Measure2 -- Commodity2
+Measure1 -- Certificate
+Measure2 -- Certificate
+Measure1 -- GeographicalArea
+Measure2 -- GeographicalArea
+Quota -- GeographicalArea
+
+Quota [label=<Quota<BR/><FONT POINT-SIZE="12.0">059161</FONT>>]
+Certificate [label=<Certificate<BR/><FONT POINT-SIZE="12.0">U178<BR/>Proof of origin containing the following statement in English: "Product originating in accordance with Section 1 of Annex II-A"</FONT>>]
+Measure1 [label=<Measure<BR/><FONT POINT-SIZE="12.0">Type: Pref. quota (143)</FONT>>]
+Measure2 [label=<Measure<BR/><FONT POINT-SIZE="12.0">Type: Pref. quota (143)</FONT>>]
+Commodity1 [label=<Commodity<BR/><FONT POINT-SIZE="12.0">1604 14 00 00</FONT>>]
+Commodity2 [label=<Commodity<BR/><FONT POINT-SIZE="12.0">1604 20 70 00</FONT>>]
+QuotaDefinition [label=<Quota definition<BR/><FONT POINT-SIZE="12.0">Volume: 3000 TNE<BR/>Dates: 1st Jan 2021 – 31st Dec 2022</FONT>>]
+GeographicalArea [label=<Geographical area<BR/><FONT POINT-SIZE="12.0">European Union (1013)</FONT>>]
+}
+```
