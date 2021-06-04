@@ -82,12 +82,14 @@ Measure2 -- GeographicalArea
 Quota -- GeographicalArea
 
 Quota [label=<Quota<BR/><FONT POINT-SIZE="12.0">059161</FONT>>]
-Certificate [label=<Certificate<BR/><FONT POINT-SIZE="12.0">U178<BR/>Proof of origin containing the following statement in English: "Product originating in accordance with Section 1 of Annex II-A"</FONT>>]
+Certificate [label=<Certificate<BR/><FONT POINT-SIZE="12.0">U178<BR/>Proof of origin containing the following statement in English:<BR/>"Product originating in accordance with Section 1 of Annex II-A"</FONT>>]
 Measure1 [label=<Measure<BR/><FONT POINT-SIZE="12.0">Type: Pref. quota (143)</FONT>>]
 Measure2 [label=<Measure<BR/><FONT POINT-SIZE="12.0">Type: Pref. quota (143)</FONT>>]
 Commodity1 [label=<Commodity<BR/><FONT POINT-SIZE="12.0">1604 14 00 00</FONT>>]
 Commodity2 [label=<Commodity<BR/><FONT POINT-SIZE="12.0">1604 20 70 00</FONT>>]
 QuotaDefinition [label=<Quota definition<BR/><FONT POINT-SIZE="12.0">Volume: 3000 TNE<BR/>Dates: 1st Jan 2021 – 31st Dec 2022</FONT>>]
 GeographicalArea [label=<Geographical area<BR/><FONT POINT-SIZE="12.0">European Union (1013)</FONT>>]
+
+{rank=min; Quota; Certificate; GeographicalArea;}
 }
 ```
