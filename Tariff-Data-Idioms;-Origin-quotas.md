@@ -73,26 +73,30 @@ graph "EU Tuna Origin quota anatomy" {
 rankdir=LR
 node [shape=box]
 
-Quota -- QuotaDefinition
-Measure1 -- Quota
-Measure2 -- Quota
+Quota1 -- QuotaDefinition1
+Quota2 -- QuotaDefinition2
+Measure1 -- Quota1
+Measure2 -- Quota2
 Measure1 -- GeographicalArea
 Measure2 -- GeographicalArea
-Quota -- GeographicalArea
+Quota1 -- GeographicalArea
+Quota2 -- GeographicalArea
 Measure1 -- Commodity1
 Measure2 -- Commodity2
 Measure1 -- Certificate
 Measure2 -- Certificate
 
-Quota [label=<Quota<BR/><FONT POINT-SIZE="12.0">059161</FONT>>]
-Certificate [label=<Certificate<BR/><FONT POINT-SIZE="12.0">U178<BR/>Proof of origin containing the following statement in English:<BR/>"Product originating in accordance with Section 1 of Annex II-A"</FONT>>]
+Quota1 [label=<Quota<BR/><FONT POINT-SIZE="12.0"><A HREF="https://www.trade-tariff.service.gov.uk/quota_search?order_number=059161">059161</A></FONT>>]
+Quota2 [label=<Quota<BR/><FONT POINT-SIZE="12.0"><A HREF="https://www.trade-tariff.service.gov.uk/quota_search?order_number=059162">059162</A></FONT>>]
+Certificate [label=<Certificate<BR/><FONT POINT-SIZE="12.0"><A HREF="https://www.trade-tariff.service.gov.uk/certificate_search?type=U&code=178">U178</A><BR/>Proof of origin containing the following statement in English:<BR/>"Product originating in accordance with Section 1 of Annex II-A"</FONT>>]
 Measure1 [label=<Measure<BR/><FONT POINT-SIZE="12.0">Type: Pref. quota (143)</FONT>>]
 Measure2 [label=<Measure<BR/><FONT POINT-SIZE="12.0">Type: Pref. quota (143)</FONT>>]
-Commodity1 [label=<Commodity<BR/><FONT POINT-SIZE="12.0">1604 14 00 00</FONT>>]
-Commodity2 [label=<Commodity<BR/><FONT POINT-SIZE="12.0">1604 20 70 00</FONT>>]
-QuotaDefinition [label=<Quota definition<BR/><FONT POINT-SIZE="12.0">Volume: 3000 TNE<BR/>Dates: 1st Jan 2021 – 31st Dec 2022</FONT>>]
+Commodity1 [label=<Commodity<BR/><FONT POINT-SIZE="12.0"><A HREF="https://www.trade-tariff.service.gov.uk/commodities/1604142610#import">1604 14 00 00</A></FONT>>]
+Commodity2 [label=<Commodity<BR/><FONT POINT-SIZE="12.0"><A HREF="https://www.trade-tariff.service.gov.uk/commodities/1604207030#import">1604 20 70 00</A></FONT>>]
+QuotaDefinition1 [label=<Quota definition<BR/><FONT POINT-SIZE="12.0">Volume: 3000 TNE<BR/>Dates: 1st Jan 2021 – 31st Dec 2021</FONT>>]
+QuotaDefinition2 [label=<Quota definition<BR/><FONT POINT-SIZE="12.0">Volume: 4000 TNE<BR/>Dates: 1st Jan 2021 – 31st Dec 2021</FONT>>]
 GeographicalArea [label=<Geographical area<BR/><FONT POINT-SIZE="12.0">European Union (1013)</FONT>>]
 
-{rank=min; Quota; GeographicalArea; Certificate;}
+{rank=min; GeographicalArea; Certificate;}
 }
 ```
