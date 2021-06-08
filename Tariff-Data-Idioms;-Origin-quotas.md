@@ -86,17 +86,15 @@ Measure2 -- Commodity2
 Measure1 -- Certificate
 Measure2 -- Certificate
 
-Quota1 [href= "https://www.trade-tariff.service.gov.uk/quota_search?order_number=059161", label=<Quota<BR/><FONT POINT-SIZE="12.0">059161</FONT>>]
-Quota2 [href="https://www.trade-tariff.service.gov.uk/quota_search?order_number=059162", label=<Quota<BR/><FONT POINT-SIZE="12.0">059162</FONT>>]
-Certificate [href= "https://www.trade-tariff.service.gov.uk/certificate_search?type=U&code=178", label=<Certificate<BR/><FONT POINT-SIZE="12.0">U178<BR/>Proof of origin containing the following statement in English:<BR/>"Product originating in accordance with Section 1 of Annex II-A"</FONT>>]
+Quota1 [href= "https://www.trade-tariff.service.gov.uk/quota_search?order_number=059161", label=<Quota<BR/><FONT POINT-SIZE="12.0"><U>059161</U></FONT>>]
+Quota2 [href="https://www.trade-tariff.service.gov.uk/quota_search?order_number=059162", label=<Quota<BR/><FONT POINT-SIZE="12.0"><U>059162</U></FONT>>]
+Certificate [href= "https://www.trade-tariff.service.gov.uk/certificate_search?type=U&code=178", label=<Certificate<BR/><FONT POINT-SIZE="12.0"><U>U178</U><BR/>Proof of origin containing the following statement in English:<BR/>"Product originating in accordance with Section 1 of Annex II-A"</FONT>>]
 Measure1 [label=<Measure<BR/><FONT POINT-SIZE="12.0">Type: Pref. quota (143)</FONT>>]
 Measure2 [label=<Measure<BR/><FONT POINT-SIZE="12.0">Type: Pref. quota (143)</FONT>>]
-Commodity1 [href= "https://www.trade-tariff.service.gov.uk/commodities/1604142610#import", label=<Commodity<BR/><FONT POINT-SIZE="12.0">1604 14 00 00</FONT>>]
-Commodity2 [href="https://www.trade-tariff.service.gov.uk/commodities/1604207030#import", label=<Commodity<BR/><FONT POINT-SIZE="12.0">1604 20 70 00</FONT>>]
+Commodity1 [href= "https://www.trade-tariff.service.gov.uk/commodities/1604142610#import", label=<Commodity<BR/><FONT POINT-SIZE="12.0"><U>1604 14 00 00</U></FONT>>]
+Commodity2 [href="https://www.trade-tariff.service.gov.uk/commodities/1604207030#import", label=<Commodity<BR/><FONT POINT-SIZE="12.0"><U>1604 20 70 00</U></FONT>>]
 QuotaDefinition1 [label=<Quota definition<BR/><FONT POINT-SIZE="12.0">Volume: 3000 TNE<BR/>Dates: 1st Jan 2021 – 31st Dec 2021</FONT>>]
 QuotaDefinition2 [label=<Quota definition<BR/><FONT POINT-SIZE="12.0">Volume: 4000 TNE<BR/>Dates: 1st Jan 2021 – 31st Dec 2021</FONT>>]
 GeographicalArea [label=<Geographical area<BR/><FONT POINT-SIZE="12.0">European Union (1013)</FONT>>]
-
-{rank=min; GeographicalArea; Certificate;}
 }
 ```
