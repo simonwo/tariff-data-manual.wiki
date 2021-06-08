@@ -66,6 +66,10 @@ In the [trade agreement with the EU](https://assets.publishing.service.gov.uk/go
 |         | Of tuna, skipjack or other fish of the    genus    Euthynnus    (excl. whole or in pieces) | CC | 4,000 tonnes | 4,000 tonnes |
 |         | Of other fish | - | - | - |
 
+Heading 1604.14 (a.k.a commodity code `1604 14 00 00`) specifies an annual volume of 3,000 tonnes. Heading 1604.20 does not have a quota specified against the code itself, and most importantly nothing is specified against its subdivision "of other fish". The quota therefore only applies to the one child "… of the Euthynnus genus". This corresponds to commodity code `1604 20 70 00` in the current nomenclature.
+
+As the two quotas are independent (trades from one does not remove volume from the other) and because they have different volumes, two different quota order numbers are needed. As the origin quotas are defined in the same table they can use a certificate with the same description.
+
 This results in the following tariff data objects:
 
 ```dot
