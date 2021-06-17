@@ -1,7 +1,3 @@
-Instances where the policy team will need to manually modify the tariff when the quotas are done.
-Policy team might need help.
-Matt has a process for this – Training manual Policy 07 steel safeguards, slide 13.
-
 Steel safeguards aim to prevent dumping of steel-based products by placing a cap on the volume of steel that can be imported. The cap is fine-grained and is controlled on a quarterly basis.
 
 A safeguard set-up is made up of a punitive duty that applies to all imports and then a quota that can override that duty for a set quarterly import volume. Once the quota is exhausted, the punitive duty applies and the import of steel products is strongly abated.
