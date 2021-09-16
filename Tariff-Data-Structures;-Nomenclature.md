@@ -112,7 +112,7 @@ Chapters 98 and 99 are part of the EU's special coding system and are not define
 
 Chapter 98 is for statistical reporting purposes for industrial plant and is never declared directly by traders – no codes in this chapter have measures so it would be impossible to declare on it.
 
-Chapter 99 contains codes for certain specific movements of goods, such as personal effects belonging to a person moving house. These codes are available to traders. It’s also worth noting that chapter 99, despite having extra subheadings like chapter 29, doesn’t have three levels of zero indent.
+Chapter 99 contains codes for certain specific movements of goods, such as personal effects belonging to a person moving house. Chapter 99 was optional for Member States under the EU customs code and the UK did not legislate for its use, so it is currently not available for declarations but remains in the dataset. It’s also worth noting that chapter 99, despite having extra subheadings like chapter 29, doesn’t have three levels of zero indent.
 
 ### Declarability and measure assignment
 
