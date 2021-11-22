@@ -25,19 +25,6 @@ Any changes to measures, additions of new measures will need to be agreed by HMR
 
 ![image](https://user-images.githubusercontent.com/61055197/93358894-ef4f5700-f839-11ea-9d85-75627fd21dd3.png)
 
-## Measure types & responsibilities prior to the IP
-
-* There are c. 260 measure types in existence prior to the end of the implementation period (IP).
-* Some of these have not been used in some time and can be considered as dead, even if they are not formally terminated on the database.
-* c. 80 of these are VAT and excise measures that DIT will never get involved in.
-* There remain about 100 measure types that will crop up over the course of the next year and will need to be understood, even if some of these are going to be omitted from the UK tariff (at least in the first instance).
-* The measures that we need to manage can be broadly broken in to the following groups, with the table below showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
-* These will evolve after the IP (Jan 2021).
-
-|     Responsibility    |     Instrument    |
-|-|-|
-|     The EU    |     Third country (MFN) duties <br>    Tariff preferences in Trade Agreements  <br>   Quotas in Trade Agreements  <br>   WTO quotas  <br>   Autonomous tariff quotas  <br>   Trade Remedies & safeguards   <br>  Duty suspensions <br>    Agricultural safeguards  <br>   Supplementary units     Credibility checks  <br>   Surveillance measures  <br>   Common prohibitions and restrictions    |
-|     The   member states (HMRC for the UK)    |     National   prohibitions and restrictions  <br>   VAT  <br>   Excise    |
 
 ## Measure types & responsibilities post-IP
 
@@ -246,30 +233,11 @@ There is an additional many to many table within the tariff database that determ
 
 ![image](https://user-images.githubusercontent.com/61055197/93374350-7eff0080-f84e-11ea-93cc-10957a58d5bf.png)
 
-## Measure types detail
-
-* Please see the main Tariff Manager training manual for detail on the measure types that will be used in the UK tariff.
-* Bear in mind also that the thinking has changed slightly since that manual was written
- * changes to certain measure type descriptions (trade remedies)
- * mutation of EU suspensions into UK reliefs
 
 ## Data structures
 
 ![image](https://user-images.githubusercontent.com/61055197/93372048-3e51b800-f84b-11ea-94e1-7beaaf87f04c.png)
 
-## Screen designs - footnotes 
-[THIS MIGHT BE MOVED TO A DIFFERENT SECTION SO HAVE NOT INCLUDED IT FOR NOW]
-
-## Key user needs - footnotes
-
-|     UK Tariff Manager    |     to find measure types    |     I can view the measures associated with that measure type, view the   detail of that measure type and act as a gateway to edit the measure type.    |     There will be very little requirement to edit the detail of measure   types, however there are c. 15 descriptions that need to be edited.    |
-|-|-|-|-|
-|     UK   Tariff Manager    |     to   create a new measure type    |     I   can implement UK-specific trade policy    |     This   will be required for the creation of UK-specific relief types    |
-|     UK   Tariff Manager    |     to   modify the description of an existing measure type    |     the   names of measure types, which are visible on the UK Trade Tariff Service and   the Trade with the UK service, can best reflect the needs of the UK   independent trade policy.    |     This   will be required or modifications to certain trade remedy-related measure   types    |
-|     UK   Tariff Manager    |     to   terminate an existing measure type    |     I   can reduce clutter in the tariff management interface    |     This   should be an extremely rare occurrence, probably never happens, therefore   could be left until later / never delivered, due to the number of business   rules that would need to be checked.    |
-|     UK   Tariff Manager    |     to   protect the values of the measure type series tables    |     I   can be sure that there is no undue impact on the safe-running of the border   systems (primarily CDS)    |     Ideally,   measure type series would be viewable but not editable, at least until Trade   Policy requires that we edit it    |
-|     UK   Tariff Manager    |     to   manage the association of measure types with additional code types    |     any   newly created additional codes can be used against existing measure types and   any newly created measure types can be used against existing additional code   types.    |     This   will become a relatively important piece if the work that is being undertaken   in the Northern Ireland Protocol leads to a solution where commodities are   managed via additional codes.          This   function should be managed through the additional code type function, not   through measure types.    |
-|     UK   Tariff Manager    |     to   view the measures that are associated with a measure type    |     I   can perform bulk operations / generate bulk reports or extracts on those   measure types, as required.    |         |
 
 ## Key business rules - footnotes
 
