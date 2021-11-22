@@ -35,7 +35,7 @@ For example, the additional code C233 is constructed of a type (C) and a specifi
 
 Numeric IDs are unique only when they are used with a character code.
 
-## How additional code apply
+## How additional codes apply
 
 Additional codes can only be applied to particular types of measures. Types 8, A, B and C can only be used with trade remedies.
 
@@ -44,13 +44,14 @@ Additional codes can only be applied to particular types of measures. Types 8, A
 
 ![image](https://user-images.githubusercontent.com/61055197/93092034-d22e5300-f696-11ea-8230-d14b200a0016.png)
 
-## Additional codes, additional code types data entities
+## Additional code types data entities
 
 ![image](https://user-images.githubusercontent.com/61055197/93092047-d8243400-f696-11ea-808c-e40c6ce953cd.png)
 
 
 
-## Key business rules – additional codes
+## Business rules 
+
 |     #    |  |  |     Rule    |  |  |     Notes    |
 |-|-|-|-|-|-|-|
 |     Core   additional code type rules    |  |  |  |  |  |  |
