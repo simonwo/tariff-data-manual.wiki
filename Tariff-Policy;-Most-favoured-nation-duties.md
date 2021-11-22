@@ -1,4 +1,4 @@
-# Treating other countries equally: most favoured nation
+# Most favoured nation duties
 
 Most favoured nation (MFN) is a principle of the World Trade Organization (WTO).
 
