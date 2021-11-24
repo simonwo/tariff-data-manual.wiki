@@ -2,9 +2,7 @@
 
 > Certificates are associated to measures through measure conditions. This term refers to the certificates, licences, and non-paper conditions that are stored in certificate tables and are required to bring goods through customs.
 
-## Introduction to certificates
-
-### What are certificates?
+## What certificates are
 
 The certificates tables store all the certificates, licences and other conditions that are referenced through measure conditions to make the import or export of a good conditional on the provision of a document, declaration or exemption.  The ‘certificate’ is usually a physical or digital document (for example a licence or official certificate), but it can also be a non-document condition. A good example of a ‘non-document’ condition is:
 
@@ -14,7 +12,6 @@ Here the condition references a property of the good being imported, and not an 
 
 
 ![image](https://user-images.githubusercontent.com/61055197/93202924-71ad1d80-f74b-11ea-903d-0a4fc11b0b49.png)
-
 
 
 ###  What certificates are not
@@ -74,7 +71,7 @@ Two of the most frequently used code types are `C` (other certificates) and `Y` 
 
 ![image](https://user-images.githubusercontent.com/61055197/93204283-ba65d600-f74d-11ea-8f65-2e344314b41e.png)
 
-## Business rules - Certificate types and Certificates
+## Business rules
 
 ### Certificate types
 
