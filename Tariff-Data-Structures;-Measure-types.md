@@ -11,11 +11,35 @@
 <%= warning_text('It is not enough to create a new measure type and expect it to just work.') %>
 
 * This is even more important when one considers the continuing role that CHIEF will play during the dual running of the two border systems - CHIEF is unable to extend its measure type capability without programming: at least CDS can be configured to extend its measure type list.
+* Any changes to measures, additions of new measures will need to be agreed by HMRC in advance – their function cannot fully be described in Taric: see anomaly of measure type 696 (used in steel safeguards) below.
 
-
-![image](https://user-images.githubusercontent.com/61055197/93358003-df834300-f838-11ea-85ad-6556dfde87ce.png)
-
-Any changes to measures, additions of new measures will need to be agreed by HMRC in advance – their function cannot fully be described in Taric: see anomaly of measure type 696 (used in steel safeguards) below.
+```xml
+ <xs:element name="measure.type" substitutionGroup="abstract.record">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="measure.type.id" type="MeasureTypeId"/>
+        <xs:element name="validity.start.date" type="Date"/>
+        <xs:element name="validity.end.date" type="Date" minOccurs="0"/>
+        <xs:element name="trade.movement.code" type="TradeMovementCode"/>
+        <xs:element name="priority.code" type="PriorityCode"/>
+        <xs:element name="measure.component.applicable.code" type="MeasurementUnitApplicabilityCode"/>
+        <xs:element name="origin.dest.code" type="OriginCode"/>
+        <xs:element name="order.number.capture.code" type="OrderNumberCaptureCode"/>
+        <xs:element name="measure.explosion.level" type="MeasureExplosionLevel"/>
+        <xs:element name="measure.type.series.id" type="MeasureTypeSeriesId"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="measure.type.description" substitutionGroup="abstract.record">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="measure.type.id" type="MeasureTypeId"/>
+        <xs:element name="language.id" type="LanguageId"/>
+        <xs:element name="description" type="ShortDescription" minOccurs="0"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+```
 
 ### Regulation groups, measure types and Box 36 of the SAD form
 
@@ -26,26 +50,34 @@ Any changes to measures, additions of new measures will need to be agreed by HMR
 ![image](https://user-images.githubusercontent.com/61055197/93358894-ef4f5700-f839-11ea-9d85-75627fd21dd3.png)
 
 
-## Measure types & responsibilities post-IP
-
-* After the IP, there will be a great degree of similarity in the applicable trade measures.
-* The major difference in responsibility will see the MTPO team in DIT’s Trade Policy Group replacing the role of the EU in co-ordinating and maintaining the measures that were previously seen as pan-European.
-* There are a number of other changes too, as per the notes column
-* These groups of measure types are detailed in subsequent pages.
-
-![image](https://user-images.githubusercontent.com/61055197/93359429-81eff600-f83a-11ea-8afe-8e3178d3af69.png)
-
 ## Measure type series
 
 * Each measure is associated with a single measure type.
 * Each measure type is in turn associated with a single measure type series, in which additional properties of the measure type and its behaviour are stored, and the application logic for the measure types is sequenced.
 * The measure type series are put in place to permit multiple means of overlaying measure types (and hence duties) via combination and exclusion.
-
-![image](https://user-images.githubusercontent.com/61055197/93359967-135f6800-f83b-11ea-8d8e-c83987212500.png)
-
 * If modifying measure types were considered dangerous, then modifying measure type series is much more dangerous – it is highly recommended that any work that DIT to represent measure types series is to present a read-only view: there should be no capability to manage the measure type series, as the impact is potentially so damaging.
 
-![image](https://user-images.githubusercontent.com/61055197/93359667-c24f7400-f83a-11ea-890f-23de31d1cd8f.png)
+```xml
+  <xs:element name="measure.type.series" substitutionGroup="abstract.record">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="measure.type.series.id" type="MeasureTypeSeriesId"/>
+        <xs:element name="validity.start.date" type="Date"/>
+        <xs:element name="validity.end.date" type="Date" minOccurs="0"/>
+        <xs:element name="measure.type.combination" type="MeasureTypeCombination"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="measure.type.series.description" substitutionGroup="abstract.record">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="measure.type.series.id" type="MeasureTypeSeriesId"/>
+        <xs:element name="language.id" type="LanguageId"/>
+        <xs:element name="description" type="ShortDescription" minOccurs="0"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+```
 
 ## Measure types series - measure type combination field
 
@@ -120,7 +152,7 @@ This table illustrates, per measure series, the measure types that have not been
 * First thing to say – this is a useful term invented by the project team: it is not a Taric term, but is a handy short hand for what it actually means
 * Here is a Taric sentence that helps to explain context: this is taken from Taric Business Processing rule ME1:
 
-![image](https://user-images.githubusercontent.com/61055197/93361328-a77dff00-f83c-11ea-9b72-474e5a45159b.png)
+> The combination of measure type, geographical area, goods nomenclature item id, additional code type, additional code, order number, reduction indicator and start date must be unique.
 
 * No two measures that match on all of these fields can coexist – according to this rule, if just one field differs, then a second measure can be inserted.
 * In fact, the stated rule is not as strict as reality – if there is any crossover of period of application (start & end dates), then the measures will clash.
@@ -239,25 +271,6 @@ There is an additional many to many table within the tariff database that determ
 ![image](https://user-images.githubusercontent.com/61055197/93372048-3e51b800-f84b-11ea-94e1-7beaaf87f04c.png)
 
 
-## Key business rules - footnotes
+## Key business rules
 
-|     #    |     Rule    |  |     Notes    |
-|-|-|-|-|
-|     Measure   type series    |  |  |  |
-|     MTS1    |     The measure type series must be unique.    |     Not required     We should not be building an interface to facilitate the   management of measure type series    |  |
-|     MTS2    |     The measure type series cannot be deleted if it is   associated with a measure type.    |     Not required     We should not be building an interface to facilitate the   management of measure type series    |  |
-|     MTS3    |     The start date must be less than or equal to the end date.    |     Not required     We should not be building an interface to facilitate the   management of measure type series    |  |
-|     Measure   types    |  |  |  |
-|     MT1    |     The  measure type   code must be unique.    |     Required     Should be checked on creation of new measure types    |  |
-|     MT2    |     The start date must be less than or equal to the end date.    |     Required     Business users should be heavily discouraged from   terminating measure types however    |  |
-|     MT3    |     When a measure type is used in a measure then the validity   period of the measure type must span the validity period of the measure.    |     Required     As above, business users should be heavily discouraged   from terminating measure types, making this a largely redundant rule    |  |
-|     MT4    |     The referenced measure type series must exist.    |     Required     Measure type series should be selected from a dropdown;   and no change will be permitted to the values in the measure type series   table    |  |
-|     MT7    |     A measure type can not be deleted if it is used in a   measure.    |     Required     This could probably be pushed into Year x – there should   be no requirement to delete measure types    |  |
-|     MT10    |     The validity period of the measure type series must span   the validity period of the measure type.    |     Not required     All measure type series records are open-ended    |  |
-|     Relationship   of additional code types to measure types    |  |  |  |
-|     AMT1    |     The measure type must exist.    |  |     Required    |
-|     AMT2    |     The additional code type must exist.    |  |     Required    |
-|     AMT3    |     The combination of additional code type and measure type   must be unique.    |  |     Required    |
-|     AMT4    |     The validity period of the measure type and that of the   additional code type must span the validity period of the “measure   type-additional code type” link.    |  |     Required    |
-|     AMT5    |     The start date must be less than or equal to the end date.    |  |     Required    |
-|     AMT7    |     The association between the additional code type and the   measure type cannot be deleted if there is an additional nomenclature measure   which uses this measure type and this additional code type.    |  |     Required    |
+Business rules for measure types can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/measures.html).
