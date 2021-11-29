@@ -1,27 +1,22 @@
----
-weight: 1
----
 # Measures
 
 > Measures are the fundamental building blocks of the tariff, they link everything together, and each piece of trade legislation that impacts the trade of goods must be translated into one or more measures. 
 
-## Introduction to measures
-A measure is the fundamental raison d’être of the tariff – every piece of trade legislation that is intended to impact the trade of goods through a country’s borders must end up in a measure (or usually more than one).
+## About measures
 
-If there is no measure, then the border systems will not react.
+Trade tariffs are made up of measures. Any law that impacts on the trade of goods through a country’s borders becomes one or more measures.
 
-A measure is an atomic unit: according to the Tariff, it is “the application, during a certain period, of an aspect of the Union tariff and commercial legislation to goods imported from a certain origin or exported to a certain destination” which sums it up quite nicely.
+A measure is:
 
-A measure equates to a single line on the “Trade with the UK tool” - [https://www.gov.uk/get-rules-tariffs-trade-with-uk](https://www.gov.uk/get-rules-tariffs-trade-with-uk)
+“the application, during a certain period, of an aspect of the Union tariff and commercial legislation to goods imported from a certain origin or exported to a certain destination”
 
-A measure equates to a single line on the Trade Tariff Service (UKTT) - [https://www.trade-tariff.service.gov.uk/sections](https://www.trade-tariff.service.gov.uk/sections)
+A measure equates to a single line on the [UK Integrated Online Tariff](https://www.trade-tariff.service.gov.uk/find_commodity)
 
-Below is a page from the UKTT for Asses (the animal) – each alternating grey & white line is a single measure. Some commodity codes can have hundreds of measures assigned to them.
+Below is a page from the UK trade tariff for Asses (the animal) – each alternating grey & white line is a single measure. Some commodity codes can have hundreds of measures assigned to them.
 
 ![](https://user-images.githubusercontent.com/61055197/92616091-bbae8300-f2b5-11ea-8997-8fe2a54ffee7.png)
 
-
-## What a measure is not!
+## What is not a measure
 
 The tariff is a sea of intermingled terminologies – terms are used in different senses by different policy areas.
 
@@ -46,41 +41,25 @@ graph "Measures and Regulations" {
 }
 ```
 
-The EU build all of their measures in their Taric application and then export them overnight for common application across all of the 28 member states (including us). This will continue until (at the earliest) Jan 1st 2021.
-
-Meanwhile, all of the other members states are permitted to manage some aspects that influence trade policy, namely:
-
-* VAT
-* Excise
-* National prohibitions and restrictions
-
-![](https://user-images.githubusercontent.com/61055197/92616495-32e41700-f2b6-11ea-93b3-06889de94145.png)
-
-## The Tariff is a big relational database centred around the measure
-
-There are training packs dedicated to each of these areas, so this is just a very brief introduction.
+## Structure of a tariff
 
 ![](https://user-images.githubusercontent.com/61055197/92616842-9d955280-f2b6-11ea-850a-14bb2c5767ef.png)
 
-## Measure types & responsibilities
+## Measure types and responsibilities
 
-* There are c. 260 measure types in existence prior to the end of the Transition Period (TP).
-* Some of these have not been used in some time and can be considered as dead, even if they are not formally terminated on the database.
-* c. 80 of these are VAT and excise measures that DIT will never get involved in
-* There remain about 85 measure types that will crop up over the course of the next year and will need to be understood, even if some of these are going to be omitted from the UK tariff (in the first instance).
-* The measure types can be broadly broken in to the following groups, with the table below showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
+Measure types can be broadly broken in to the following groups, with the table below showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
 
 ![image](https://user-images.githubusercontent.com/61055197/93492809-26d60600-f903-11ea-9e0e-983b4d4db74a.png)
 
-After the Transition Period, there will be a great degree of similarity in the applicable trade measures. The UK is not revolutionising the types of trade measures that are to be imposed.
+The UK has not revolutionised the types of trade measures that are to be imposed.
 
 These groups of measure types are detailed in subsequent pages.
 
 ![image](https://user-images.githubusercontent.com/61055197/93492680-fc844880-f902-11ea-886c-ec0a2e3be277.png)
 
-## National P&R
+## National prohibition and restriction types
 
-There are c. 14 national prohibition and restriction type measures. After the Transition Period, there will be no differentiation between measures formerly provided by the EU and national P&R.
+There are about 14 national prohibition and restriction type measures. There is no differentiation between measures formerly provided by the EU and national prohibition and restriction types.
 
 | ID | Description | Measure count (Jan 20) | UK measure type |
 |-|-|-|-|
@@ -99,22 +78,18 @@ There are c. 14 national prohibition and restriction type measures. After the Tr
 | PRT | Home Office Controlled Drugs (import) | 405 | 362 |
 | QRC | Quarantine Release Certificate | 78 | 363 |
 
-The CVD measure type is a complete duplicate of measure type 410 (Veterinary control) applied in the Taric measures.
+The Common Veterinary Entry Document (CVD) measure type is exactly the same as measure type 410 (Veterinary control) applied in the Taric measures.
 
 ## Measures and geographical areas
 
-The data model allows a single measure to be attached to a single geographical area.
+A single measure can be attached to a single geographical area, which can be:
 
-In this context a geographical area can mean:
+* a single country (or region)
+* a group of countries (including formal trading blocs, like the EU or CARIFORUM)
 
-* a single country (or region1)
-* a group of countries
+If the geographical area is a group of countries, individual countries in that group can also be excluded.
 
-The group of countries may be a formal trading bloc, like the EU or CARIFORUM (Caribbean Trading Nations)
-
-In the geography is a group, then individual countries within that group may also be excluded.
-
-For example, while Haiti is a part of CARIFORUM (both officially and in the Tariff), it is excluded from all preferential measures of the Caribbean EPA (Economic Partnership Agreement), as it has yet to ratify the treaty.
+For example, while Haiti is a part of CARIFORUM, it is excluded from all preferential measures of the Caribbean Economic Partnership Agreement, as it has not yet ratified the treaty.
 
 ![image](https://user-images.githubusercontent.com/61055197/93493651-0fe3e380-f904-11ea-9138-fc330c55aec2.png)
 
@@ -219,7 +194,6 @@ A measure is associated to two sets of regulations, depending on its status. The
 
 * Conditionally-assigned duties are assigned to measures via the measure_condition_components table, via the measure_conditions table.
 * These state that a certain condition needs to be fulfilled for the duty to apply, e.g. a certain entry price or supply of a certificate.
-* These relationships are described in full in the measure components training manual.
 
 ## Measure components and measure condition components
 
@@ -297,18 +271,13 @@ A measure is associated to two sets of regulations, depending on its status. The
 * This has been abandoned since 2013, so the field export_refund_nomenclature_sid should be set to null in all cases.
 
 ## Entering duties
-### Duty sentence deconstructor
 
-* While this offers a decent route to ensure that no business rules are contravened, it is problematic in terms of screen space, especially for complex conditions, where multiple duties are dependent on those conditions.
-* In addition, it uses a lot of JavaScript, which is not great for accessibility.
-* Therefore the approach was taken to prototype something simpler – the nattily named duty sentence deconstructor.
+The duty sentence constructor makes sure that no business rules are contravened.
 
 ![](https://user-images.githubusercontent.com/61055197/92720962-44342e80-f35d-11ea-95a1-8a3cebe7c35c.png)
 
 * This tool is designed to allows you to copy and paste or type any kind of duty string in to a field and have it translated into an actual set of measure components, abided by all the Taric business rules (e.g. only ever using one duty expressions once against a measure).
-* The page is unconnected at the moment, but has tested well, both in terms of its usage by policy team members and in terms of translating strings to components.
-* The tool works via a combination of JavaScript (which is optional) and backend string replacement (in PHP, but easy to replicate in Python).
-* The tool differentiates between supplementary unit measure types and all others – supplementary units expect to receive only a unit and in extremis a measurement unit qualifier [KGM E (per 1,000), KGM C (net of drained weight) and KGM S (of sugar with a yield in white sugar of 92%) are used] very infrequently.
+* The tool differentiates between supplementary unit measure types and all others – supplementary units expect to receive only a unit and in extreme circumstances a measurement unit qualifier [KGM E (per 1,000), KGM C (net of drained weight) and KGM S (of sugar with a yield in white sugar of 92%) are used] very infrequently.
 
 ![](https://user-images.githubusercontent.com/61055197/92721214-a3923e80-f35d-11ea-9693-7d680391751f.png)
 
@@ -320,42 +289,7 @@ A measure is associated to two sets of regulations, depending on its status. The
 * If you copy this into the Duty field, you get a translation of it into the 4 clauses (parts field) and from there into the 4 respective measure components
 * Most important thing to note is that actually clauses 1, 3 and 4 are effectively the same duty expression – the tool has worked out not to repeat an existing duty expression, hence 01 becomes 04, which becomes 19, so as to not repeat and break business rule ME43.
 * The validity column is just a check (adding 1, 2, 4 and 8 to make 15) that the expression is valid according to the criteria noted bottom left.
-* The PHP is rough and ready but should be easily interpretable for translation into Python and componentisation.
 
-## Screens – measures
-
-### Search for measures
-
-![image](https://user-images.githubusercontent.com/61055197/92721601-43e86300-f35e-11ea-972e-74a54987c413.png)
-
-* The search screen is vastly cut down in comparison to the existing TAP measure search screen.
-* This is a) to save on development time and b) because much of the functionality has not proven to be particularly useful – the original project delivered the capability to search on anything.
-* Performance is a challenge on search results, as the data needs to be returned from multiple tables, especially re: duties and conditions, and especially where the SQL contains a LIKE clause.
-* Search should be against at least all of the criteria on the screen to the left.
-* In the case of commodity code and regulation, the operator dropdown should include both “is one of” and “starts with” to allow exact matches, stemmed matches and searches against multiple precise items (by request of the policy team).
-* Use type ahead on measure type, geography and quota order number fields.
-
-## Measures search results
-
-![image](https://user-images.githubusercontent.com/61055197/92721862-a5a8cd00-f35e-11ea-9711-5d2802ac3173.png)
-
-Search results screen is common across most data objects – with measures (and quotas), the most important point to note is that there is no left-hand side filter capability - there is no room, as there is so much data that need to be returned. Search results table must include:
-
-* View of number of results returned (above and below table)
-* Link to export the entire dataset (not just the current page) to CSV
-* Button to work with selected measures (both above and below the table)
-* Table in GDS table style, but with font size shrunk to 12 point to fit the requisite volume of data.
-* Table headers with sort controls, as appropriate (no value in sorting on measure_sid, duties, exclusions, conditions, footnotes, status).
-* Tooltip controls on table headers where appropriate – on this form especially useful on the conditions column, which is complex
-* For the measure SID column, it must be possible to select all measures, for use in the “work with” functions
-* For each measure, click on the measure_sid column value to navigate to the specific measure
-* Click on data in the regulation column to navigate to that regulation.
-* Click on data in the type (measure type) column to navigate to that measure type.
-* Click on data in the additional code column to navigate to that additional code.
-* Click on data in the geography and exclusions column to navigate to that geography.
-* Click on data in the QON (Quota order number) column to navigate to that quota order number.
-* Show status as icon
-* Under table show paging – this screen grab has been doctored to show only 10 results: suggestion is 100 results per page for measures.
 
 ## Display of complex conditions
 
@@ -400,18 +334,7 @@ The image to the above shows the 99 footnotes that currently apply to the import
 
 The import control team should eventually review the complexity of this and reduce, however it is unlikely to happen for day one.
 
-### Key user needs
-|     As a …    |     I want to...     |     So that …    |     Notes    |
-|-|-|-|-|
-|     Tariff   Manager    |     view   a list of existing measures    |     I   can select and decide the next appropriate actions to be performed.    |     Must   Have    |
-|     Tariff   Manager    |     create   a new (single) measure    |     I   can keep both the Tariff Application and the downstream border systems up to   date with the latest trade position.    |     Must   Have    |
-|     Tariff   Manager    |     create   new measures in bulk    |     I   can keep both the Tariff Application and the downstream border systems up to   date with the latest trade position.    |     Must   Have    |
-|     Tariff   Manager    |     edit   the properties of an existing measure      -description     -start   date     -end   date     -duties     -geographical   areas     -etc.    |     I   can update the changes imposed and also be sent to the relevant external   systems.     |     Must   Have    |
-|     Tariff   Manager    |     terminate   an existing measure, either individually or in bulk    |     the   measure will not be imposed on the relevant external systems.    |     Must   Have    |
-|     Tariff   Manager    |     have   a workflow process    |     All   measure changes can be validated and approved before being sent to CDS.     |     Must   Have    |
-|     Tariff   Manager    |     have   a search filter     |     I   can find the measures I need quickly.    |     Must   Have    |
-
-### Key business rules 
+## Business rules 
 
 |     #    |     Rule    |     Notes    |
 |-|-|-|
@@ -428,15 +351,3 @@ The import control team should eventually review the complexity of this and redu
 |     ME115    |     The validity period of the referenced additional code must   span the validity period of the measure    |     Required – medium priority     As with all similar rules, this needs to be checked but   should rarely if ever come up, as Tariff Managers should not be end-dating   additional codes.    |
 |     ME25    |     If the measure’s end date is specified (implicitly or   explicitly) then the start date of the measure must be less than or equal to   the end date.    |     Required – low priority     Should be checked as soon as the dates are entered into   the application. End date will in almost all circumstances by empty (Null)   for measures.    |
 |     ME32    |     There may be no overlap in time with other measure   occurrences with a goods code in the same nomenclature hierarchy which   references the same measure type, geo area, order number, additional code and   reduction indicator. This rule is not applicable for Meursing additional   codes.    |     Required – extremely high priority     This is the mother of all business rules and the one   that is likely to trip DDaT and Tariff Managers up more than any other. This   is an extension of the previously described ME1 to all commodity codes in the   upward hierarchy and all commodity codes in the downward hierarchy.     Therefore it is critical that the development team   works out a way of identifying a commodity’s hierarchy from the available   data. There is no concept of parent / child relationship in the database,   rather a list of sequential numbers and indents which infer the hierarchy.     This business rule is detailed on the next pages and in   the section on import control measures. There are 40+ import control   measures, all of which do broadly one of two things: prohibit goods entirely   from being traded, or require that certain provisions are taken (e.g.   documentation). There are so many measure types precisely to avoid ME32.     See next page for details…    |
-
-**ME32 and Jams, fruit jellies, marmalades**
-
-![image](https://user-images.githubusercontent.com/61055197/92740913-0b548380-f376-11ea-8bb2-de09cf9d80fa.png)
-
-* As a tariff manager, I have been asked to create a new measure for ERGA OMNES of type “Import control” at level 4 “with a sugar content exceeding 30% by weight” – 
-* There is already a measure of type “Import control” at level 8 “Fruit purees obtained by sieving then brought to the boil in a vacuum, the texture and chemical composition of which have not been changed by the heat treatment”
-* ME32 says no
-* I can either rejig the measures in the entire hierarchy to suit to new measure OR …
-* I can invent a new measure type “Import control for sieved fruit puree” … which is what the EU has done, and which we will also need to do in the future.
-
-[have not included 'create new measures' section - pages 60-88 in powerpoint]
