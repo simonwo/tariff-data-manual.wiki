@@ -2,17 +2,17 @@
 
 > Quota suspensions invalidate a quota; during the suspension period the suspended First Come First Serve (FCFS) quotas are unavailable to traders.
 
-**Background to Quotas**
+A quota provides an opportunity for an importer to import goods at a rate that is lower than the prevailing MFN (or preferential rate) until the specified volume of goods has run out (or exhausted).
 
-* A quota provides an opportunity for an importer to import goods at a rate that is lower than the prevailing MFN (or preferential rate) until the specified volume of goods has run out (or exhausted).
-* Once the volume has exhausted, the quota is no longer available and the out-of-quota-rate is then payable.
-* A quota can be managed via two regimes, as follows: First Come First Served (FCFS) and Licensed.
+Once the volume has exhausted, the quota is no longer available and the out-of-quota-rate is then payable.
 
-![image](https://user-images.githubusercontent.com/61055197/94132397-28e61a80-fe57-11ea-9f14-9ab5fd34d051.png)
+A quota can be managed via two regimes, as follows: First Come First Served (FCFS) and Licensed.
 
-> Quota suspensions are applicable only to First Come First Serve quotas
+Quota suspensions are applicable only to First Come First Serve quotas. 
 
-**What are quota suspensions?**
+Learn [more about quotas](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-structures/quotas.html#quotas). 
+
+## What quota suspensions are 
 
 * Quota suspensions are functions that are enabled in legal text to allow for First Come First Serve quotas to be made effectively unavailable to traders for a given period of time, for a number of reasons – these reasons are typically written into the initial legal text, such that there is no requirement to legislate to bring in the suspension.
 * Some typical reasons are as follows:
@@ -29,7 +29,7 @@
 * The MFN is 15.00% all year round, except for the period between Feb 15th and June 15th, where it is 0.00% (tariff free)
 * The EU has chosen to suspend the quota for the period where the MFN is zero, as there is no value in running a quota when there is no material gain to be made for the trader in applying for quota usage during that period.
 
-**When is a quota not a quota?**
+## When is a quota not a quota?
 
 A quota suspension can be thought of as an antidote to a quota; a nullification of its effects; during the period of the suspension, it is as if the quota is not there; a trader cannot request an allocation against that quota and it is invisible on the Trade Tariff Service, as follows:
 
@@ -39,7 +39,7 @@ For 1st July 2019, after the suspension, the quota is visible [https://www.trade
 
 For 1st March, during the suspension, the quota is hidden[https://www.trade-tariff.service.gov.uk/commodities/0303510010?currency=EUR&day=1&month=7&year=2019#import](https://www.trade-tariff.service.gov.uk/commodities/0303510010?currency=EUR&day=1&month=7&year=2019#import)
 
-It is important to note however that there a many ways to skin a cat: in this example, the EU has also made the quota measures last from 16th June to 14th Feb and not all year long.
+It is important to note however that there is more than one way to implement quota suspensions. In this example, the EU has also made the quota measures last from 16th June to 14th Feb and not all year long.
 
 **Simplified quotas data model (as applies to suspension periods)**
 
@@ -88,24 +88,7 @@ The critical point is that a quota suspension is defined against a quota definit
    * therefore, if the start and end dates of a given object are identical, this equates to a whole 24 hours and not to 0 hours
    * THIS CANNOT BE STRESSED ENOUGH, and is critical to the use of suspension periods.
 
-### Managing suspension periods on TAP
-[Not yet sure if this will go in a different section so I have omitted this from this page for now - This section is covered in pages 13-19 in the powerpoint]
-
-### Key user needs 
-
-|    <br>As a …               |    <br>I want to...                                                      |    <br>So that …                                                                                  |    <br>MoSCoW         |
-|-----------------------------|--------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-----------------------|
-|    <br>UK Tariff Manager    |    <br>view a list of all active quota   suspension periods              |    <br>I can select and decide the next   appropriate actions to be performed.                    |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>create a new quota suspension period                              |    <br>I can present it on the system for   future suspension purposes.                           |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>select a quota definition period                                  |    <br>I can assign it to the correct   suspension period.                                        |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>view & select active quota   definition period                    |    <br>the system won’t fail business rules.                                                      |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>view & edit quota definition period   that has not ended          |    <br>the system won’t fail business rules.                                                      |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>edit a quota suspension period that has   not finished            |    <br>I can reassign the suspension period   accurately.                                         |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>delete a quota suspension period that   has not started           |    <br>the system will not suspend a quota   incorrectly.                                         |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>have a workflow process                                           |    <br>All quota suspension changes can be   validated and approved before being sent to CDS.     |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>have the system validate relevant   business rules accordingly    |    <br>It won’t cause errors when validated in   CDS.                                             |    <br>Should Have    |
-
-### Key business rules 
+## Business rules 
 
 |    <br>#                            |    <br>Rule                                                                                                |    <br>Notes           |    <br>MoSCoW                                                                                                              |
 |-------------------------------------|------------------------------------------------------------------------------------------------------------|------------------------|----------------------------------------------------------------------------------------------------------------------------|
