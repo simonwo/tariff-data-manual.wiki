@@ -2,16 +2,12 @@
 
 > Unlike suspensions, blocks don’t prevent declarations being made against a quota, instead they temporarily block quota allocations from being taken, so demand for a quota can be assessed. Quota blocking periods are applicable only to First Come First Serve quotas.
 
-> Please read the discussion on blocking quotas before reading this - the introduction to quotas is useful and the concepts are very similar.
-
-## Why are quotas blocked?
+## Why quotas are blocked
 
 * Quota blocks are placed on quotas for a limited period of time to prevent allocations from being taken.
 * Unlike suspensions, which effectively invalidate a quota (as if it does not exist and is suspended in law), all a blocking period does is to prevent allocations from being made: it does not prevent declarations from being made against a quota: it just postpones any allocation decision.
 * A quota blocking period usually coincides with the start of a definition period, though not always; for instance, a common blocking reason is to protect the re-opening of a quota after significant returns
-* This effect of a quota blocking period is to give HMRC an opportunity to assess the demand for a quota and potentially give an opportunity for them to make subjective decisions on allocations, e.g. to prevent a single large business from using up an entire allocation before smaller players have got their act together.
-* 277 of the 455 blocking periods created in 2019 coincided with the start of definition period.
-* In these cases, it is most likely that the block will last c. 2 or 3 weeks
+* This effect of a quota blocking period is to give HMRC an opportunity to assess the demand for a quota and potentially give an opportunity for them to make subjective decisions on allocations, e.g. to prevent a single large business from using up an entire allocation 
 
 ![image](https://user-images.githubusercontent.com/61055197/94176716-687d2880-fe90-11ea-9828-4bb36fe20c4e.png)
 
@@ -68,24 +64,8 @@ The critical point is that a quota blocking period is defined against a quota de
 
 ![image](https://user-images.githubusercontent.com/61055197/94177179-12f54b80-fe91-11ea-9a95-59fd7fdaac68.png)
 
-### Managing blocking periods on TAP
 
-[Not yet sure if this will go in a different section so I have omitted this from this page for now - This section is covered in pages 11-19 in the powerpoint]
-
-### Key user needs 
-
-|    <br>As a …               |    <br>I want to...                                                      |    <br>So that …                                                                                |    <br>MoSCoW         |
-|-----------------------------|--------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|-----------------------|
-|    <br>UK Tariff Manager    |    <br>view a list of all active quota   blocking periods                |    <br>I can select and decide the next   appropriate actions to be performed.                  |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>create a new quota blocking period                                |    <br>I can present it on the system for   future blocking purposes.                           |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>select a quota definition period                                  |    <br>I can assign it to the correct blocking   period.                                        |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>only view & select future quota   definition period               |    <br>the system won’t fail business rules.                                                    |    <br>Should Have    |
-|    <br>UK Tariff Manager    |    <br>edit an active quota blocking period                              |    <br>I can reassign the blocking period   accurately.                                         |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>delete an active quota blocking period                            |    <br>the system will not block a quota   incorrectly.                                         |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>have a workflow process                                           |    <br>All quota blocking changes   can be validated and approved before being sent to CDS.     |    <br>Must Have      |
-|    <br>UK Tariff Manager    |    <br>have the system validate relevant   business rules accordingly    |    <br>It won’t cause errors when validated in   CDS.                                           |    <br>Should Have    |
-
-### Key business rules 
+## Business rules 
 
 |    <br>#                          |    <br>Rule                                                                                                                           |    <br>Notes           |    <br>MoSCoW                                                                                              |
 |-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|------------------------|------------------------------------------------------------------------------------------------------------|
@@ -96,9 +76,3 @@ The critical point is that a quota blocking period is defined against a quota de
 |    <br> Quota unblocking event    |                                                                                                                                       |                        |    <br>                                                                                                    |
 |    <br>QUBLE1                     |    <br>The quota definition SID must   exist.                                                                                         |    <br>Required        |    <br>Must   Have                                                                                         |
 |    <br>QUBLE2                     |    <br>There may be only one unblocking   event with the same occurrence timestamp for a given quota.                                 |    <br>Not Required    |    <br>Wont Have<br>     - User can put an earlier end date   to the initial quota blocking period.        |
-
-
-
-
-
-
