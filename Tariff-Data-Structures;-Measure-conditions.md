@@ -2,16 +2,10 @@
 
 > Measure conditions specify when there are conditions that must be met, for example when documentation such as veterinary documents are required. 
 
-### Introduction to measure conditions
-
-* Not all measures apply in all circumstances – approximately half of all the measures on the EU database are usable by traders only under certain conditions – for example, the presentation of a document.
-* The screen grab below show ‘bison carcasses’ on the UK Trade Tariff Service.
+* Not all measures apply in all circumstances – approximately half of all measures are usable by traders only under certain conditions – for example, the presentation of a document.
+* The image below show ‘bison carcasses’ on the UK Trade Tariff Service.
 * The highlighted column indicates all the conditions that apply to the import of the good under certain circumstances.
-* Below shows the detail of the condition for veterinary control – an EU wide measure that ensures that animal product is checked by the relevant professionals before ingress to the EU to protect against lower standards.
-* The pages below identify
-  * the nature of conditions (what data they require)
-  * the types of conditions
-  * etc ...
+* Below shows the detail of the condition for veterinary control – a measure that ensures that animal product is checked by the relevant professionals before it is imported, to protect against lower standards.
 
 ![image](https://user-images.githubusercontent.com/61055197/93779091-83486680-fc1e-11ea-8e12-695e654b9516.png)
 
@@ -58,11 +52,11 @@ The diagram to above illustrates the primary data fields associated with a measu
 * Of the tables noted here, pay special attention to measure_conditions, measures and measure_condition_components, as the rest are just foreign key tables.
 * It is key to understand the apparent duality of some of the fields in the measure_conditions and measure_condition_components tables (as highlighted by the marquees on the diagram).
 
-### Condition codes
+## Condition codes
 
-## Condition codes currently in use
+A condition code identifies what sort of condition is to be fulfilled in order for the action to be carried out.
 
-A condition code identifies what sort of condition is to be fulfilled in order for the action to be carried out. The table below identifies the condition codes that are currently in use (12.01.20) in the EU Tariff. This is not all possible condition codes – there are a number that have been used in the past that are no longer in use. The highlighted rows are those that are in use most frequently, and, importantly are likely to be used most frequently in the UK tariff.
+The highlighted rows in the table are those that are likely to be used most frequently in the UK tariff.
 
 ![image](https://user-images.githubusercontent.com/61055197/93781194-066abc00-fc21-11ea-9aad-4691067d9f91.png)
 
@@ -71,12 +65,12 @@ A condition code identifies what sort of condition is to be fulfilled in order f
 ![image](https://user-images.githubusercontent.com/61055197/93781575-6cefda00-fc21-11ea-859e-6d27c3c1cd0e.png)
 
 * Going back to the list of condition codes, there are a number of condition codes which make reference to a minimum or maximum import price, otherwise known as a reference price (or trigger price). These are highlighted in blue above.
-* The most frequent & volatile example of this in the EU tariff is condition type V – this is used to manage the Entry Price System (detailed later).
+* The most frequent example of this is condition type V. This is used to manage [the entry price system](https://uktrade.github.io/tariff-data-manual/documentation/tariff-policy/agricultural-instruments.html#standard-import-values).
 
 ![image](https://user-images.githubusercontent.com/61055197/93781509-5b0e3700-fc21-11ea-9229-629cd227fe9b.png)
 
 * In this case, and the other condition codes that follow the same pattern, the fields in the measure condition code table (that start condition_) represent the trigger price: the fields in the measure_condition_components table represent the duties that will be payable a a result of the trigger condition having been met.
-* Example overleaf …
+
 
 ## Conditions and condition components – cherry tomatoes
 
@@ -87,8 +81,6 @@ If there is a complex mechanism to be demonstrated, it is a fair bet that it can
 In the diagram above (taken from the Trade Tariff Service), the measure condition trigger fields are highlighted in the red marquee.
 
 The payable duty amounts are highlighted in blue – if the trigger condition is met (in this case if a consignment of tomatoes comes into the country at a price lower than or equal to a given threshold (trigger price), then the duty charged will be increased.
-
-## Boiling it down, there are only really 2 condition mechanics
 
 |    Does the trader have the right documentation?    |                                                                     |
 |---------------------------------------------------------|---------------------------------------------------------------------|
@@ -210,13 +202,12 @@ The following pairs of action codes always go together:
 * In this case, the conditions are aligned against 2 condition codes:
   * within condition code B and E respectively, any of the positive conditions will result in an acceptance of the trade.
   * at least one condition needs to be fulfilled within each of the two condition code groups.
-* The intellectual knowledge of certification is a huge challenge in DIT, Defra and HMG as a whole - over the implementation period, significant effort in DIT and Defra should be expended in looking to understand certification.
 
 ![image](https://user-images.githubusercontent.com/61055197/93791467-2d7abb00-fc2c-11ea-82af-8f6faa45858a.png)
 
-### Detailed overview of condition codes
+## Detailed overview of condition codes
 
-## Condition code A
+### Condition code A
 
 ![image](https://user-images.githubusercontent.com/61055197/93797165-c6f99b00-fc33-11ea-95e9-0c8e087d419b.png)
 
@@ -268,7 +259,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 > C and H are used when multiple condition sets using the same mechanic need to be applied to the same measure.
 
-## Condition codes B, C & H
+### Condition codes B, C & H
 
 ![image](https://user-images.githubusercontent.com/61055197/93797576-530bc280-fc34-11ea-8075-759993263d62.png)
 
@@ -281,7 +272,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 ![image](https://user-images.githubusercontent.com/61055197/93797534-45eed380-fc34-11ea-8123-3dd56caaba5b.png)
 
-## Condition code E
+### Condition code E
 
 ![image](https://user-images.githubusercontent.com/61055197/93797650-6c147380-fc34-11ea-9127-79c54dfd1288.png)
 
@@ -290,7 +281,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 ![image](https://user-images.githubusercontent.com/61055197/93797793-9b2ae500-fc34-11ea-9fd0-7d12b8d3f17e.png)
 
-## Condition code I
+### Condition code I
 
 ![image](https://user-images.githubusercontent.com/61055197/93797859-aed64b80-fc34-11ea-9716-a0c6df520ece.png)
 
@@ -300,7 +291,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 ![image](https://user-images.githubusercontent.com/61055197/93797871-b269d280-fc34-11ea-90fd-3bc10f0322e0.png)
 
-## Condition code F
+### Condition code F
 
 ![image](https://user-images.githubusercontent.com/61055197/93797962-cf9ea100-fc34-11ea-9f04-8637fdf12c11.png)
 
@@ -314,7 +305,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 ![image](https://user-images.githubusercontent.com/61055197/93797978-d75e4580-fc34-11ea-8b9e-1f889fbadd51.png)
 
-## Condition code L
+### Condition code L
 
 ![image](https://user-images.githubusercontent.com/61055197/93821295-48622500-fc56-11ea-9b0b-ef497953d502.png)
 
@@ -323,7 +314,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 * The UK is not going to be taking on this policy, unless plans change between now and the end of 2020.
 * The policy is far too complex to describe here, but is described in detail in the general training manual.
 
-## Condition code M
+### Condition code M
 
 ![image](https://user-images.githubusercontent.com/61055197/93821499-852e1c00-fc56-11ea-9f43-33ec45d62b84.png)
 
@@ -333,8 +324,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
   * 483 Declaration of subheading submitted to restrictions (value)
 * A credibility check is a mechanism that is employed in a border system to attempt to reduce errors in declarations by enforcing a check on (for example) the weight versus item count ratio of a declaration.
 * 430 and 483 are measures (along with 431) that are used by the EU to ensure that discrepancies are avoided.
-* The EU provides these across the whole of the EU because they are trying to ensure consistency and reduce errors (that they have to fix for all 28 member states).
-* After EU Exit, the UK will provide its own credibility checks – the EU’s measures will be terminated
+
 * In reality, the EU’s credibility checks are a small subset of the overall number of checks that are carried out. CHIEF and CDS are replete with many UK-specific credibility checks as well. In the future, these will all be managed by HMRC, not by DIT MTPO, therefore are out of scope for DIT (albeit there is nothing to prevent TAP from creating these).
 * The second circumstance will continue after EU Exit, as it deals with Trade Remedies. The existing conditions of this type are against measure type ID 552 Definitive anti-dumping duty, but there is no reason why this would not also be assigned to measure types 551, 553 and 554.
 * This follows a similar pattern to other threshold-based commodities previously noted
@@ -343,7 +333,7 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 ![image](https://user-images.githubusercontent.com/61055197/93821534-970fbf00-fc56-11ea-9ded-0909e536e23d.png)
 
-## Condition code Q
+### Condition code Q
 
 ![image](https://user-images.githubusercontent.com/61055197/93822545-48632480-fc58-11ea-9248-e7d404094fdd.png)
 
@@ -356,14 +346,14 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 
 ![image](https://user-images.githubusercontent.com/61055197/93822572-5618aa00-fc58-11ea-9b8d-4556b8066802.png)
 
-## Condition code R
+### Condition code R
 
 ![image](https://user-images.githubusercontent.com/61055197/93822667-75afd280-fc58-11ea-9afb-28fda63aca2e.png)
 
 * As per scenario 1 for condition code M, this is used to apply conditions to credibility checks to ensure that the weight ‘looks right’ against the number of declared goods. The supplementary unit identifies what additional unit beyond the KGM weight must be supplied by the trader on declaring their import.
 * Again, as per condition code M, the UK will be abandoning the practise of managing credibility checks in the Taric file after EU Exit.
 
-## Condition code U
+### Condition code U
 
 ![image](https://user-images.githubusercontent.com/61055197/93822928-ddfeb400-fc58-11ea-843a-dd13f7ca6416.png)
 
@@ -371,12 +361,12 @@ _Scenario 3 – determining applicability of exemption/reduction of the anti-dum
 * The supplementary unit identifies what additional unit beyond the KGM weight must be supplied by the trader on declaring their import.
 * As per condition codes M & R, the UK will be abandoning the practise of managing credibility checks in the Taric file after EU Exit.
 
-## Condition code V – The Entry price System
+### Condition code V – The Entry price System
 
 ![image](https://user-images.githubusercontent.com/61055197/93823300-7eed6f00-fc59-11ea-9028-2e0929b5b66a.png)
 
 * The Entry Price System (EPS) is a complex mechanism to apply tiered duties to 31 agricultural products, primarily fruit.
-* The EPS is described in detail elsewhere, so this page will not go into that much detail, especially as the UK will be abandoning the Entry Price System. It supports growers of (primarily) citrus fruits in Southern Europe: the UK’s less sunny climes do not lend themselves to industrial-scale citriculture.
+* The UK has abandoned the entry price system.
 
 ![image](https://user-images.githubusercontent.com/61055197/93823127-359d1f80-fc59-11ea-91c2-5c72639d322e.png)
 
@@ -405,7 +395,7 @@ For example:
 
 None of the conditions linked to via the condition code ‘Y’ utilise the price threshold fields.
 
-Condition code Z
+### Condition code Z
 
 ![image](https://user-images.githubusercontent.com/61055197/93824173-e6f08500-fc5a-11ea-966a-dd3ecf50b2ad.png)
 
@@ -426,7 +416,7 @@ There is no reason why this condition code should be used in preference to B, C 
 
 The advice to tariff managers would be to always use condition code B, then C then H before resorting to Z.
 
-### Key business processing rules 
+## Business rules 
 
 |    #        |    Rule                                                                                                                                                                                                                            |    Notes                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
