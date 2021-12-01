@@ -81,24 +81,5 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
 
 
 ### Key business rules - footnotes
-|     Number    |  |     Rule    |    
-|-|-|-|
-|     FOT1    |  |     The type of the footnote must be unique.    |    
-|     FOT2    |  |     The footnote type cannot be deleted if it is used in a   footnote.    |      
-|     FOT3    |  |     The start date must be less than or equal to the end date.    |   
-|     FO1    |  |     The referenced footnote type must exist.    |   
-|     FO2    |  |     The combination footnote type and code must be unique.    
-|     FO3    |  |     The start date must be less than or equal to the end date.    |     
-|     FO4    |  |     At least one description record is mandatory. The start   date of the first description period must be equal to the start date of the   footnote. No two associated description periods may have the same start date.   The start date must be less than or equal to the end date of the footnote.    |    
-|     FO5    |  |     When a footnote is used in a measure the validity period   of the footnote must span the validity period of the measure.    | 
-|     FO6    |  |     When a footnote is used in a goods nomenclature the   validity period of the footnote must span the validity period of the   association with the goods nomenclature.    |     
-|     FO7    |  |     When a footnote is used in an Export refund nomenclature   code the validity period of the footnote must span the validity period of the   association with the Export refund code.    |    
-|     FO9    |  |     When a footnote is used in an Additional code the validity   period of the footnote must span the validity period of the association with   the Additional code.    |    
-|     FO10    |  |     When a footnote is used in a Meursing Table heading the   validity period of the footnote must span the validity period of the   association with the Meursing heading.    |    
-|     FO17    |  |     The validity period of the footnote type must span the   validity period of the footnote.    |    
-|      Delete   a footnote    |  |  |  
-|     FO11    |     When a footnote is used in a measure then the footnote may   not be deleted.    | 
-|     FO12    |     When a footnote is used in a goods nomenclature then the   footnote may not be deleted.    |    
-|     FO13    |     When a footnote is used in an Export Refund code then the   footnote may not be deleted.    |  
-|     FO15    |     When a footnote is used in an additional code then the   footnote may not be deleted.    |
-|     FO16    |     When a footnote is used in a Meursing Table heading then   the footnote may not be deleted.    | 
+
+Business rules for footnotes can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/footnotes.html).
