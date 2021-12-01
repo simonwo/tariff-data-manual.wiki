@@ -34,11 +34,3 @@ Supplementary units are non-volatile, unique and simple. Such a measure, of any 
 * The measure type ID in the measures table identifies that this is a supplementary unit: it will nearly always be of type 109.
 * The measurement_unit_code field in the measure_components table will identify the unit that the trader has to submit on their declaration form – here, NAR means “Number of items”, which also applies to other ‘semantically’ similar units, such as number of head for cattle.
 * The measurement_unit_qualifier_code field is almost always null, but may be used to qualify the primary unit (e.g. KGM E)
-
-## Credibility checks
-
-* The EU Commission was not satisfied that the Member States were applying the right quality of checks on the declarations coming into their countries, so they centrally imposed measures to help assure quality – and imposed measures to check on the member states. These are called credibility checks.
-* These checks are ‘blocking’ checks, inasmuch as they cause the declaration to be rejected if the check is failed.
-* An example of a credibility check measure is measure type 482, which requests that a country’s border system compares the weight of a good against the submitted ‘supplementary unit’, for example number of head of cattle.
-* The credibility checks that were created by the European Commission are a tiny subset of what HMRC have created on CHIEF, which performs a large number of checks on data quality within declarations.
-* CDS features a large number of data quality rules which have superseded these credibility checks.
