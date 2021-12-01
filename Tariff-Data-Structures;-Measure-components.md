@@ -42,6 +42,7 @@ The following shows how this is broken into multiple measure components.
 
 ![image](https://user-images.githubusercontent.com/61055197/93507782-17ac8380-f916-11ea-8474-b70e2f2d96c0.png)
 
+```dot
 graph "Measures" {
   rankdir=LR
   node [shape=box]
@@ -56,6 +57,7 @@ graph "Measures" {
   "Measure" -- measure3
   "Measure" -- measure4
 }
+```
 
 ## Duty expressions
 
@@ -159,16 +161,6 @@ The trader is asked to complete Box 41 on the SAD form (shown below) – the tra
 
 ![image](https://user-images.githubusercontent.com/61055197/93506235-e763e580-f913-11ea-9fe2-3313da065e65.png)
 
-## How to create supplementary units in the tariff 
-
-Create a measure of type 109 (for imports and exports) or 110 (used for imports only).
-
-Use 109 typically as this is a x-purpose measure type used for both imports and exports.
-
-Type 110 is used solely for imports.
-
-Create a measure component, using 99 as the duty expression ID and set the measurement unit and a measurement qualifier unit if needed.
-
 ## Measure component data structures
 
 ![image](https://user-images.githubusercontent.com/61055197/93506190-d4511580-f913-11ea-878a-924132f86482.png)
@@ -185,31 +177,4 @@ Measure condition components differ from measure components only in that they ar
 
 ## Business rules
 
-|     #    |     Description    |     Notes    |
-|-|-|-|
-|     ME40    |     If the flag "duty expression" on measure type is   "mandatory" then at least one measure component or measure   condition component record must be specified.    If the flag is set "not permitted" then no measure component or   measure condition component must exist.    Measure components and measure condition components are mutually exclusive. A   measure can have either components or condition components (if the ‘duty   expression’ flag is ‘mandatory’ or ‘optional’) but not both.    |     Required     This describes the fact that measures of certain types   MUST have components (duties) assigned to them, whereas others must not.     Please note the sub-clause also – if the value of the   field “Component applicable” is set to 1 (Mandatory) on a measure type, then   when the measure is created, there must be either measure components or   measure condition components assigned to the measure, but not both. CDS will   generate errors if either of these conditions are not met.    |
-|     ME41    |     The referenced duty expression must exist.    |     Required     There is a specified list of duty expressions that can be   used in TAP / CDS. We must not use any duty expressions that are not valid.    |
-|     ME42    |     The validity period of the duty expression must span the   validity period of the measure.    |     Required     There are a number of duty expressions that are no longer   valid – they have been end dated (in 1996 and 2016 primarily). We must not   use these.    |
-|     ME43    |     The same duty expression can only be used once with the   same measure.    |     Required     Even if an expression that (in English) reads the same needs   to be used more than once in a measure, we must use a different expression   ID, never the same one twice.    |
-|     ME45    |     If the flag "amount" on duty expression is   "mandatory" then an amount must be specified. If the flag is set   "not permitted" then no amount may be entered.    |     Required     The three possible values for this field on the   duty_expressions table are:     0 - Permitted     1 - Mandatory     2 - Not permitted     These values must be observed – By the way, we should not   allows users to modify the data associated with duty expressions, as the   knock on impact will be too significant.    |
-|     #    |     Description    |     Notes    |
-|     ME46    |     If the flag "monetary unit" on duty expression   is "mandatory" then a monetary unit must be specified. If the flag   is set "not permitted" then no monetary unit may be entered.    |     Required     The three possible values for this field on the   duty_expressions table are:     0 - Permitted     1 - Mandatory     2 - Not permitted     These values must be observed – As above, we should not   allows users to modify the data associated with duty expressions.    |
-|     ME47    |     If the flag "measurement unit" on duty   expression is "mandatory" then a measurement unit must be   specified. If the flag is set "not permitted" then no measurement   unit may be entered.    |     Required     The three possible values for this field on the   duty_expressions table are:     0 - Permitted     1 - Mandatory     2 - Not permitted     These values must be observed – As above, we should not   allows users to modify the data associated with duty expressions.    |
-|     ME48    |     The referenced monetary unit must exist.    |     Debatable     Although this is a required rule, we will use GBP or   EUR as the currency unit – likely GBP – it will simply be a matter of setting   up the currency unit once only; the validation check may be unnecessary    |
-|     ME49    |     The validity period of the referenced monetary unit must   span the validity period of the measure.    |     Debatable     As above    |
-|     ME50    |     The combination measurement unit + measurement unit   qualifier must exist.    |     Required     The relationship between a measurement_unit and any   qualifer that can be used against that measurement unit is defined in the   table “measurements” – this needs to be observed fully or CDS will generate   an error. Measurements have start and end dates against them, and these also   need to be observed.    |
-|     ME51    |     The validity period of the measurement unit must span the   validity period of the measure.    |     Required     Measurement units have start dates end dates – we need   to observe these start and end dates in the creation of measures. We are not   offering a tool to manage measurement units in the first instance.    |
-|     ME52    |     The validity period of the measurement unit qualifier must   span the validity period of the measure.    |     Required     Measurement unit qualifiers have start dates end dates   – we need to observe these start and end dates in the creation of measures.   We are not offering a tool to manage qualifiers in the first instance.    |
-|     #    |     Description    |     Notes    |
-|     ME53    |     The referenced measure condition must exist.    |     Required     All measure condition components are referenced back to   the measure_condition that engenders them and not the measure itself.    |
-|     ME54    |     The validity period of the referenced measure condition   must span the validity period of the measure.    |     Not required - disregard     As far as we can see, this is an erroneous business   rule: the measure condition table does not have a start and end date field.   The condition adopts the start and end dates of the parent measure.   Similarly, there are no start and end dates associated with a measure   condition component (or for that matter a measure component). They all adopt   the date constraints of the parent measure.    |
-|     ME55    |     A measure condition refers to a measure condition or to a   condition + certificate or to a condition + amount specifications.    |     Disregard     This has been written so vaguely that there are no   rules to be gleaned from it    |
-|     ME60    |     The referenced monetary unit must exist.    |     Required      Conditions are put in place to respond either to the   provision of some sort of document / license or to respond to a minimum   threshold import price – if the latter then there is a requirement to specify   a valid monetary unit, which is always likely to be GBP.    |
-|     ME61    |     The validity period of the referenced monetary unit must   span the validity period of the measure.    |     Required - debatable     The unit will always be GBP or EUR – all we need to do   is to ensure that the units are not end-dated    |
-|     #    |     Description    |     Notes    |
-|     ME105    |     The referenced duty expression must exist.    |     Required     Notes as per measure components    |
-|     ME106    |     The VP of the duty expression must span the VP of the   measure.    |     Required     Notes as per measure components    |
-|     ME108    |     The same duty expression can only be used once within   condition components of the same condition of the same measure. (i.e. it can   be re-used in other conditions, no matter what condition type, of the same   measure)    |     Required     Notes as per measure components    |
-|     ME109    |     If the flag 'amount' on duty expression is 'mandatory'   then an amount must be specified. If the flag is set to 'not permitted' then   no amount may be entered.    |     Required     Notes as per measure components    |
-|     ME110    |     If the flag 'monetary unit' on duty expression is   'mandatory' then a monetary unit must be specified. If the flag is set to   'not permitted' then no monetary unit may be entered.    |     Required     Notes as per measure components    |
-|     ME111    |     If the flag 'measurement unit' on duty expression is   'mandatory' then a measurement unit must be specified. If the flag is set to   'not permitted' then no measurement unit may be entered.    |     Required     Notes as per measure components    |
+Business rules for measure components can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/measures.html).
