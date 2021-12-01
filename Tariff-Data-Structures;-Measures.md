@@ -8,7 +8,7 @@ Trade tariffs are made up of measures. Any law that impacts on the trade of good
 
 A measure is:
 
-“the application, during a certain period, of an aspect of the Union tariff and commercial legislation to goods imported from a certain origin or exported to a certain destination”
+“the application, during a certain period, of an aspect of the tariff and commercial legislation to goods imported from a certain origin or exported to a certain destination”
 
 A measure equates to a single line on the [UK Integrated Online Tariff](https://www.trade-tariff.service.gov.uk/find_commodity)
 
@@ -45,38 +45,26 @@ graph "Measures and Regulations" {
 
 ![](https://user-images.githubusercontent.com/61055197/92616842-9d955280-f2b6-11ea-850a-14bb2c5767ef.png)
 
-## Measure types and responsibilities
-
-Measure types can be broadly broken in to the following groups, with the table below showing the division of responsibility between the EU and the member states, represented for the UK by HMRC.
-
-![image](https://user-images.githubusercontent.com/61055197/93492809-26d60600-f903-11ea-9e0e-983b4d4db74a.png)
-
-The UK has not revolutionised the types of trade measures that are to be imposed.
-
-These groups of measure types are detailed in subsequent pages.
-
-![image](https://user-images.githubusercontent.com/61055197/93492680-fc844880-f902-11ea-886c-ec0a2e3be277.png)
-
 ## National prohibition and restriction types
 
 There are about 14 national prohibition and restriction type measures. There is no differentiation between measures formerly provided by the EU and national prohibition and restriction types.
 
-| ID | Description | Measure count (Jan 20) | UK measure type |
+| ID | Description |  UK measure type |
 |-|-|-|-|
-| AHC | Animal Health Certificate | 2433 | 350 |
-| AIL | Health and Safety Executive Import Licensing Firearms and Ammunition | 55 | 351 |
-| ATT | Attestation Document (horticulture and potatoes) | 12 | 352 |
-| CEX | DCMS Open General Export Licence | 7 | 353 |
-| COE | Home Office Controlled Drugs (export) | 46 | 354 |
-| COI | HMI Conformity Certificate (fruit and veg) issued in UK | 30 | 355 |
-| CVD | Common Veterinary Entry Document (CVED) | 2176 | 356 |
-| EQC | Certificate of Conformity | 34 | 357 |
-| HOP | Home Office pre-cursor chemical authorisation | 12 | 358 |
-| HSE | Health and Safety Executive (imports) | 12 | 359 |
-| PHC | Phytosanitary Certificate (import) | 174 | 360 |
-| PRE | Home Office Pre-cursor chemicals | 86 | 361 |
-| PRT | Home Office Controlled Drugs (import) | 405 | 362 |
-| QRC | Quarantine Release Certificate | 78 | 363 |
+| AHC | Animal Health Certificate |  350 |
+| AIL | Health and Safety Executive Import Licensing Firearms and Ammunition |  351 |
+| ATT | Attestation Document (horticulture and potatoes) |  352 |
+| CEX | DCMS Open General Export Licence |  353 |
+| COE | Home Office Controlled Drugs (export) |  354 |
+| COI | HMI Conformity Certificate (fruit and veg) issued in UK |  355 |
+| CVD | Common Veterinary Entry Document (CVED) |  356 |
+| EQC | Certificate of Conformity |  357 |
+| HOP | Home Office pre-cursor chemical authorisation | 358 |
+| HSE | Health and Safety Executive (imports) |  359 |
+| PHC | Phytosanitary Certificate (import) |  360 |
+| PRE | Home Office Pre-cursor chemicals |  361 |
+| PRT | Home Office Controlled Drugs (import) |  362 |
+| QRC | Quarantine Release Certificate |  363 |
 
 The Common Veterinary Entry Document (CVD) measure type is exactly the same as measure type 410 (Veterinary control) applied in the Taric measures.
 
@@ -89,21 +77,18 @@ A single measure can be attached to a single geographical area, which can be:
 
 If the geographical area is a group of countries, individual countries in that group can also be excluded.
 
-For example, while Haiti is a part of CARIFORUM, it is excluded from all preferential measures of the Caribbean Economic Partnership Agreement, as it has not yet ratified the treaty.
-
 ![image](https://user-images.githubusercontent.com/61055197/93493651-0fe3e380-f904-11ea-9138-fc330c55aec2.png)
 
 ## Measures and commodity codes
 
 * A measure is applied to a single commodity code only
 * While a trade instrument (FTA, import restriction etc.) may and is likely to cover multiple commodity codes, this results in the creation of many individual measures.
-* The Tariff database employs inheritance to apply measures – there are up to 13 tiers in the commodity code hierarchy.
+* The Tariff database employs inheritance to apply measures – there are 13+ tiers in the commodity code hierarchy.
 * In theory, a measure can be applied at any tier in that hierarchy and inherited down. In practice, measures are very rarely assigned at HS chapter (the first tier in the hierarchy).
 * While this inheritance is great for accelerating the creation of measures, it brings complexity in terms of business rule adherence.
 * A measure cannot exist in a hierarchy in the same context (i.e. same measure type, same comm code tree, same date period, same measure type etc.) more than once.
 * So there is no concept of applying a measure at a higher tier in the database and then having it superseded by a more granular exception in a lower tier – you need to be explicit when assigning measures.
 * Thus, if  commodity X has 10 children, 9 of which require a 0% duty and 1 of which requires a 50% duty, then you must assign the duties explicitly to all 10 commodities
-* See the commodity code training manual for more information, especially re: business processing rule ME32.
 * A commodity code or goods nomenclature item is assigned to a measure via two fields, both of which point to the same data item (goods_nomenclature_item_id and goods_nomenclature_sid).
 * While a commodity code is fully characterised also by its productline_suffix (in places misspelled as producline_suffix), all measures must be assigned to commodity codes with a productline_suffix of 80, therefore this data would be superfluous on the the measure table.
 
@@ -127,24 +112,20 @@ An additional code is assigned to a measure for multiple reasons, which could po
 * to reference goods pillaged from Syria & Iraq
 * to reference the %age content of sugar, flour or milk fats/solids.
 
-See the additional codes training manual for more information on why additional codes are used.
-
 ## Measures and time periods
 
 * Like most (but not all) objects on the tariff database, measures come with validity_start_date and validity_end_date fields.
-* For measures, validity start dates are mandatory, whereas validity end dates are optional and usually left blank.
+* For measures, validity start dates are mandatory, whereas validity end dates are optional.
 * Measure start dates usually coincide with the start dates of the regulations that engender them, though that is not always the case: the regulation also usually has no end date.
 * A measure will have and end date when it is intended to be explicitly end-dated, e.g. a measure related to a quota, where a limited balance is available for a specific period of time, or agri measures which are intended to be updated on a metronomic basis, e.g. unit prices, if we choose to adopt these.
 * Even though the Taric business processing rules document states that the measure start date under certain circumstances is optional, it is wrong.
 * The schema requires a measure start date in the format yyyy-mm-dd
 
-*Validity start dates and end dates are treated differently in the Tariff.*
+### Validity start dates and end dates are treated differently in the Tariff.
 
 * Validity start date means 00:00 at the start of the day
 * Validity end date means 00:00 at the end of the day.
 * Therefore a measure that starts on Jan 1st and also ends on Jan 1st lasts for a full 24 hours and not zero hours.
-* There is no concept of time in the tariff for ‘Taric’ measures, i.e. those that fit into the normal EU schema, which we are adopting.
-* However, for VAT and excise, the concept of time has been introduced, as this is required to time changes with budget speeches.
 
 ## Measures and regulations
 
@@ -160,12 +141,12 @@ A measure is associated to two sets of regulations, depending on its status. The
 
 <ins>Justification regulations:</ins>
 
-* The term “justification” regulation is short-hand for “justification for closing” – it is used to identify the legal base that causes the regulation to be terminated in the EU. The UK does not have a similar kind of legislative function – we will not be using the justification regulation as a way of formally auditing the closure of regulations. But there are business rules that make this piece of data critical.
+* The term “justification” regulation is short-hand for “justification for closing” – it is used to identify the legal base that causes the regulation to be terminated. The UK does not have a this kind of legislative function so the justification regulation is not used as a way of formally auditing the closure of regulations. But there are business rules that make this piece of data critical.
 * A justification regulation is not created when a measure is started unless an end-date is also supplied – however, if an end date is supplied, then the justification regulation is mandatory. If the end-date is not entered, then the justification regulation must not be supplied.
 * The justification regulation must be either:
  - the measure’s measure-generating regulation, or
  - a measure-generating regulation, valid on the day after the measure’s (explicit) end date.
-* When we end-date measures in TAP, we always use the measure-generating regulation as the justification regulation.
+* When measures are end-dated in the UK Tariff, we always use the measure-generating regulation as the justification regulation.
 
 ## Measures and footnotes
 
@@ -211,34 +192,33 @@ A measure is associated to two sets of regulations, depending on its status. The
 
 ## Relationship between measures and quotas
 
-* While First Come, First Served (FCFS) quotas are entirely separate objects on the database, it is not possible to allow traders to declare against quotas unless there is a quota measure exposing its presence to the trader – all trade instruments that are to be executed in CHIEF or CDS need measures to make them work.
+* While First Come, First Served (FCFS) quotas are entirely separate objects on the database, it is not possible to allow traders to declare against quotas unless there is a quota measure exposing its presence to the trader.
 * Similarly, licensed quotas are operated via measures, though they do not have the additional quota data structures associated with them that are used by FCFS quotas.
 
 ![image](https://user-images.githubusercontent.com/61055197/93494596-1c1c7080-f905-11ea-9aa7-b11dd6767b1d.png)
 
 * The quota structures are linked to the measures via the use of the ordernumber field. This field takes a 6-digit quota order number and is the same data that is managed in the quota_order_number_id field of the quota_order_number table and similar.
-* For licensed quotas, the data is also entered into this field as a 6-digit code, but always starts ”094”.
+* For licensed quotas, the data is also entered into this field as a 6-digit code, but always starts ”054”.
 
 ## Modifying measures
 
 * In most cases, making a change to a measure is not actually a case of actually modifying that measure entity, nor the ancillary objects (such as conditions and components).
 * Most fundamental changes to a measure are achieved by terminating the measure and replacing with an alternative from the date on which the change is scheduled to happen – otherwise, you run the risk of making changes to measures which have already been active and possibly declared against by traders: to change already live data, e.g. the commodity code or the applicable duties is simply not done.
-* Let’s say the action were to change the measure type of a given measure such that it evolves from being a 551 (provisional anti-dumping duty) to being a 552, a final anti-dumping duty (known as definitive anti-dumping on the EU tariff). Though this is a required use case, it would never be a case of just updating the measure type of the existing measure.
+* Let’s say the action were to change the measure type of a given measure such that it evolves from being a 551 (provisional anti-dumping duty) to being a 552, a final anti-dumping duty (known as definitive anti-dumping on the tariff). Though this is a required use case, it would never be a case of just updating the measure type of the existing measure.
 
 * Instead:
-  - the tariff manager would need to provide a date on which to make the change, which should be no earlier than tomorrow
   - the existing measure is terminated on the date before the supplied change date
   - a new measure, effectively a clone, is created starting on the change date, with the old measure type replaced with the new.
 * This applies equally to the measure-generating regulation, the geography to which the measure applies, the applicable duties and conditions.
 * In addition, changing fundamental details of the measure, such as the quota order number or the reduction indicator are to be achieved via replacing the measure.
-* If the user is wanting to modify the assigned footnotes, then there is no need to clone the measure: adding a footnote to the existing measure is fine.
+* Adding a footnote to the existing measure is fine.
 
 ## The stopped flag
 
-* The stopped flag is set to ‘true’ when a regulation ends a measure using a specific function called ‘abrogation’.
+* The stopped flag is set to `true` when a regulation ends a measure using a specific function called ‘abrogation’.
 * This both sets the effective end date in the regulation and the stopped flag in the measures table.
 * In the UK we are not using this, however be aware that the stopped flag is mandatory.
-* Please always set the stopped flag to false in all cases.
+* Please always set the stopped flag to `false` in all cases.
 
 ![](https://user-images.githubusercontent.com/61055197/92634413-2ff42100-f2cc-11ea-81d0-3d589cc452e0.png)
 
@@ -261,93 +241,14 @@ A measure is associated to two sets of regulations, depending on its status. The
 * This field is used to apply preferential Meursing tables to measures.
 * The field is not mandatory and in most countries is set to null.
 * Alternative values are 1 to 6, which specify the reduction level to be applied to Meursing placeholders. 
-* This is discussed in the agricultural duties training manual.
+
 ![](https://user-images.githubusercontent.com/61055197/92635079-2cad6500-f2cd-11ea-9d4b-713b85d04f59.png)
 
 ## Export refunds
 
 * The export refund nomenclature was a specific nomenclature used for the refund on the export of some agricultural products. This nomenclature is composed of a CN code linked to a 4-digit code called "Export refund additional code".
-
 * This has been abandoned since 2013, so the field export_refund_nomenclature_sid should be set to null in all cases.
 
-## Entering duties
+## Business rules
 
-The duty sentence constructor makes sure that no business rules are contravened.
-
-![](https://user-images.githubusercontent.com/61055197/92720962-44342e80-f35d-11ea-95a1-8a3cebe7c35c.png)
-
-* This tool is designed to allows you to copy and paste or type any kind of duty string in to a field and have it translated into an actual set of measure components, abided by all the Taric business rules (e.g. only ever using one duty expressions once against a measure).
-* The tool differentiates between supplementary unit measure types and all others – supplementary units expect to receive only a unit and in extreme circumstances a measurement unit qualifier [KGM E (per 1,000), KGM C (net of drained weight) and KGM S (of sugar with a yield in white sugar of 92%) are used] very infrequently.
-
-![](https://user-images.githubusercontent.com/61055197/92721214-a3923e80-f35d-11ea-9693-7d680391751f.png)
-
-![](https://user-images.githubusercontent.com/61055197/92721309-c9b7de80-f35d-11ea-82e5-eff212d4946f.png)
-
-* The MFN measure for white chocolate is on of the more complex duties on the EU tariff. The UK is unlikely to use anything so complex, but must be able to handle similar duties, in case we revert to this level of complexity. The duty is as follows:
-  - 9.10 % + 45.10 EUR / 100 kg
-  - MAX 18.90 % + 16.50 EUR / 100 kg
-* If you copy this into the Duty field, you get a translation of it into the 4 clauses (parts field) and from there into the 4 respective measure components
-* Most important thing to note is that actually clauses 1, 3 and 4 are effectively the same duty expression – the tool has worked out not to repeat an existing duty expression, hence 01 becomes 04, which becomes 19, so as to not repeat and break business rule ME43.
-* The validity column is just a check (adding 1, 2, 4 and 8 to make 15) that the expression is valid according to the criteria noted bottom left.
-
-
-## Display of complex conditions
-
-![image](https://user-images.githubusercontent.com/61055197/92722197-21a31500-f35f-11ea-995f-b4d6bf4cd03c.png)
-
-The data in the conditions column is potentially very complicated and needs to be represented on the search results form – especially with Trade Remedies, the duties may be held in the conditions and this is perhaps the critical piece of information being sought.
-
-The colour coding is helpful in separating out the components of a condition, all of which are important to the processing of the data in CDS, Gems and Caesar
-
-For each line in the conditions column, this is what is meant:
-
-* blue – the condition code and sequence number
-* purple – the reference price (import price greater than …)
-* red – the required certificate
-* green – the action code
-* black – the applicable duties
-
-Not all elements are likely to occur together – in fact the nature of conditions is such that there will either be a reference price or there will be a requirement for a certificate, not both, as per the example above. Taking the first row, against commodity 85 41 40 90 41 and additional code B845, the following data applies:
-
-* Condition 1 of type A, which requires certificate D018, in which case the declared subheading is allowed
-* Condition 2 of type A, which states that if no certificate is provided, then the declared subheading is not allowed (i.e. the counterpoint to condition 1)
-* Condition 1 of type F, which states that if the net free at frontier price (import price) > 0.35 EUR WAT, then apply the duty 0.000%
-* Condition 2 of type F, which states that if the net free at frontier price (import price) > 0.248 EUR WAT, then apply the difference between import price and duty up to 0.350%
-* Condition 3 of type F, which states that if the net free at frontier price (import price) > 0.0 EUR WAT, then apply the duty 31.300%
-
-## Extreme conditions
-
-![image](https://user-images.githubusercontent.com/61055197/92722598-bc035880-f35f-11ea-9072-e088585b422a.png)
-
-**View of tooltips for columns that need explaining**
-
-* Two examples of tooltips where the column data benefits from more explanation – the most important one here is the conditions tooltip, where there is potentially a lot of complex data (as per previous slide).
-* Yes, this uses colour to indicate meaning, therefore running into some challenge for colour-blind users, however it is not the only indicator of meaning.
-
-![image](https://user-images.githubusercontent.com/61055197/92722702-e2c18f00-f35f-11ea-818f-a33219791454.png)
-
-**Footnotes column – can also get very busy**
-
-![image](https://user-images.githubusercontent.com/61055197/92722796-07b60200-f360-11ea-893d-81cdfcffa2be.png)
-
-The image to the above shows the 99 footnotes that currently apply to the import of various dual use goods into the EU.
-
-The import control team should eventually review the complexity of this and reduce, however it is unlikely to happen for day one.
-
-## Business rules 
-
-|     #    |     Rule    |     Notes    |
-|-|-|-|
-|     ME1    |     The combination of measure type + geographical area +   goods nomenclature item id + additional code type + additional code + order   number + reduction indicator + start date must be unique.    |     Required – extremely high priority     This is actually an understatement of the business rule.   There must be no crossover in dates (start or end date) of measures that shar   the same context (as described by the fields to the left). It is more than   just the start date. This and ME32 can be handled together: develop ME32 and   ME1 falls into place.    |
-|     ME2    |     The measure type must exist.    |     Required – low priority     Measure types will need to be selected from a dropdown   (typeahead), but this should be checked nonetheless    |
-|     ME3    |     The validity period of the measure type must span the   validity period of the measure.    |     Required – low priority     Any date related business rule should be avoided by the   Tariff managers simply not end-dating things – there is no real need to   end-date a measure type, and this should be reasserted.    |
-|     ME4    |     The geographical area must exist.    |     Required – low priority     As per the measure type, this should be avoided by   selecting from a list, however this should be checked.    |
-|     ME5    |     The validity period of the geographical area must span the   validity period of the measure.    |     Required – low priority     As per the measure type check, this is required, but can   be avoided by not end-dating geographical areas (which is unnecessary).    |
-|     ME6    |     The goods code must exist.    |     Required – high priority     Required – this should be checked on first entering the   commodity codes (goods code, commodity code, good nomenclature item id are   all synonymous)    |
-|     ME7    |     The goods nomenclature code must be a product code; that   is, it may not be an intermediate line.    |     Required – high priority     This means that the commodity code must exist with a product   line suffix of “80” and not any other value which would reflect the fact that   the commodity is an intermediate heading and nothing more.    |
-|     ME8    |     The validity period of the goods code must span the   validity period of the measure.    |     Required – high priority     This is one of the more critical rules – commodity   codes do start and end on a regular basis and there must be no commodity   codes that terminate before the end date of the assigned measure(s).     This applies equally to open-ended measures on   commodity codes that are end-dated. If a commodity code is being end-dated,   and there will be a requirement to do so, then any measures against that   commodity code must also be terminated.    |
-|     ME88    |     The level of the goods code, if present, cannot exceed the   explosion level of the measure type.    |     Required – medium priority     This is primarily aimed at export control measures,   which are set at 8-digits rather than at the 10-digits that are reserved for   import measure types. Explosion level is set against the measure type, and   not the measure itself. If the user attempts to assign a measure to a   10-digit commodity when the explosion level is set to 8, then ME88 will be   triggered (see page earlier in deck re: explosion level).    |
-|     ME16    |     Integrating a measure with an additional code when an   equivalent or overlapping measures without additional code already exists and   vice-versa, should be forbidden.    |     Required – high priority     This mostly impacts trade remedies, but also EU   additional code types (most of which will not carry forward), such as route   of ingress additional codes (see separate guide). What this means is that, if   there are measures set up against a combination of a commodity code and an   additional code, then it is not permitted to set up a measure against just   that commodity code (without the additional code).     For instance – a Trade Remedy is in place, where this   has involved creating an anti-dumping measure against a commodity code   (0102030405) and an additional code (C233 – Shanghai Industries). The duty   has been set to 25% (punitive specifically against Shanghai Industries).     It must not be possible to set up a measure for the   same time period, of the same type against just comm code 0102030405 with no   additional code. Border systems do not like ambiguity. Instead, the   additional codes presented for that context must cover the full universe of   options – e.g. residual (All other companies A999, B999, C999) codes are set   up for Trade Remedies.    |
-|     ME115    |     The validity period of the referenced additional code must   span the validity period of the measure    |     Required – medium priority     As with all similar rules, this needs to be checked but   should rarely if ever come up, as Tariff Managers should not be end-dating   additional codes.    |
-|     ME25    |     If the measure’s end date is specified (implicitly or   explicitly) then the start date of the measure must be less than or equal to   the end date.    |     Required – low priority     Should be checked as soon as the dates are entered into   the application. End date will in almost all circumstances by empty (Null)   for measures.    |
-|     ME32    |     There may be no overlap in time with other measure   occurrences with a goods code in the same nomenclature hierarchy which   references the same measure type, geo area, order number, additional code and   reduction indicator. This rule is not applicable for Meursing additional   codes.    |     Required – extremely high priority     This is the mother of all business rules and the one   that is likely to trip DDaT and Tariff Managers up more than any other. This   is an extension of the previously described ME1 to all commodity codes in the   upward hierarchy and all commodity codes in the downward hierarchy.     Therefore it is critical that the development team   works out a way of identifying a commodity’s hierarchy from the available   data. There is no concept of parent / child relationship in the database,   rather a list of sequential numbers and indents which infer the hierarchy.     This business rule is detailed on the next pages and in   the section on import control measures. There are 40+ import control   measures, all of which do broadly one of two things: prohibit goods entirely   from being traded, or require that certain provisions are taken (e.g.   documentation). There are so many measure types precisely to avoid ME32.     See next page for details…    |
+Business rules for measures can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/measures.html).
