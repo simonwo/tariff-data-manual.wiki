@@ -7,54 +7,47 @@
 All measures must be assigned to a single geographical area entity. This entity, derived from the `geographical_areas` view may itself be:
 
 * a single country (like Namibia)
-* a group of countries (like Cariforum, a Caribbean trading bloc)
+* a group of countries (like [Cariforum](https://www.trade-tariff.service.gov.uk/geographical_areas/1033), a Caribbean trading bloc)
 * a region – a country that has yet to be fully incorporated, like Kosovo, which remains partially recognised.
  
-A quota may be assigned to multiple geographical area entities.  A geographical area that is defined as being a country group will have one or more countries (or regions) designated as members of that country group.
-
+A quota may be assigned to multiple geographical area entities. A geographical area that is defined as being a country group will have one or more countries (or regions) designated as members of that country group.
 
 ## Identifying geographical areas
 
 An identifier for a country group `geographical_area_id` is structured depending on the type of area.
  
-The geographical code field dictates what type of geographical area is involved:
+The geographical `area_code` field dictates what type of geographical area is involved:
 
-* 0 Country
-* 1 Country group
-* 2 Region
+| Type          | Area code | 
+|:-------------:|:---------:|
+| Country       | 0         |
+| Country group | 1         |
+| Region        | 2         |
 
-For all countries and regions, the code is a 2-digit upper-case alphabetical string.
-For countries, this is based on the [international standard ISO_3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
+For all countries and regions, the code is a 2-digit upper-case alphabetical string. For countries, this is based on the [international standard ISO 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 
-For regions (unincorporated states) the code is typically a 2-digit string beginning with `X`, followed by the first letter of the country.  For country groups, the code is an alpha-numeric string of 4-digits.
- 
-For country groups set up by the EU, these 4-digit strings are always numeric, for example `1001` = Worldwide (Erga Omnes)
- 
-Nationally setup groups are alpha-numeric, for example `F006` (Phytosanitary certificates)
+For regions (unincorporated states) the code is typically a 2-digit string beginning with `X`, followed by the first letter of the country. 
+
+For country groups, the code is an alpha-numeric string of 4-digits. These 4-digit strings are almost always numeric. For example `1011` is for [all countries](https://www.trade-tariff.service.gov.uk/geographical_areas/1011). Some legacy groups do contain letters; for example `F006` is for [countries subject to phytosanitary certificates](https://www.trade-tariff.service.gov.uk/geographical_areas/F006).
 
 ## Country groups
 
 The previous example (F006 Phytosanitary certificates) shows that the country groups do not have to align to a globally understood trading entity like EU (1011), CARIFORUM (1033) or GSP LDC (2005).
-The fundamental  operation of Taric and TAP is to produce measures, which can be connected to just one single geographical area, it is simpler to create a group of countries and apply the measure to that group and not the individual countries.
-Some geographical areas are created to implement specific elements of trade policy, for example to execute the regulations associated with handloomed products.   A group has been set up to accommodate the countries to which a quota applies for such products – the name of the group is “Silk or cotton handloom products”.
 
-![](https://user-images.githubusercontent.com/61055197/92506166-eee10b80-f1fc-11ea-9d9a-ef1157fad306.png)
-
+It is sometimes simpler to create a group of countries and apply a trade measure to that group and not the individual countries. Some geographical areas are created to implement specific elements of trade policy. For example, to execute the regulations associated with handloomed products, a group called ["Silk or cotton handloom products"](https://www.trade-tariff.service.gov.uk/geographical_areas/2300) has been set up to accommodate the countries to which a quota applies for such products.
 
 ## Geographical area membership
 
-Geographical areas that represent country groups (area code `1`) are designed to include member countries.
-A geographical area group can only contain regions or countries (area codes `0` and `2`), not other geographical area groups. A geographical area’s membership of a country group has a start date and where required an end date.
-There are a few  cases where membership of geographical areas change. For example, countries move in and out of Generalised System of Preferences (GSP) tiers from year to year as they progress or decline economically.
+Geographical areas that represent country groups (area code `1`) are designed to include member countries. A geographical area group can only contain regions or countries (area codes `0` and `2`), not other geographical area groups. A geographical area’s membership of a country group has a start date and where required an end date.
+
+There are a few cases where membership of geographical areas change. For example, countries move in and out of Generalised System of Preferences (GSP) tiers from year to year as they progress or decline economically.
+
 Steel safeguards are assigned to country groups created specifically for the purpose of applying punitive duties against large numbers of countries - these groups tend to change from year to year.
-Country groups could also be created to apply specific regulatory controls.
 
-
-## Relationship of measures to geographical areas
+## Exclusions
 
 * All measures are assigned to precisely one geographical area.
-* That area may be a country, region (non-incorporated country) or a group of countries.
-* If the geographical area is a country group, then it is possible to exclude (one or more) members of that country group from the measure via inclusion in the `measure_excluded_geographical_areas` table.
+* If the geographical area is a country group, then it is possible to exclude one or more members of that country group from the measure via inclusion in the `measure_excluded_geographical_areas` table.
 * The excluded country must be a member of that group.
 * Note: both the `excluded_geographical_area` and `geographical_area_id` fields refer to the excluded country, not the group.
 
@@ -65,32 +58,6 @@ Country groups could also be created to apply specific regulatory controls.
 * The relationship of geographical areas to quotas needs to be reflected in both the measures and quotas structures (except for licensed quotas).
 * Therefore both the relationship of quotas to their origins and measures to the related geographical areas needs to be managed and synchronised in the data creation.
 
-### Key business processing rules – geographical areas
+### Key business rules
 
-| ID | Rule | 
-|-|-|
-| GA1 | The combination geographical area ID plus the validity start date must be unique. |  
-| GA2 | The start date must be less than or equal to the end date. |  
-| GA3 | At least one description record is mandatory. The start date of the first description period must be equal to the start date of the geographical area. Two descriptions may not have the same start date. The start date of the description must be less than or equal to the end date of the geographical area. |  
-| GA4 | The referenced parent geographical area group must be an existing geographical area with area code = 1 (geographical area group). |  
-| GA5 | If a geographical area has a parent geographical area group then the validity period of the parent geographical area group must span the validity period of the geographical area. |  
-| Relationship with measures |  | 
-| GA6 | Loops in the parent relation between geographical areas and parent geographical area groups are not allowed. If a geographical area A is a parent geographical area group of B then B cannot be a parent geographical area group of A (loops can also exist on more than two levels, e.g. level 3; If A is a parent of B and B is a parent of C then C cannot be a parent of A). |  
-| GA7 | The validity period of geographical area must not overlap any other geographical area with the same geographical area id. |  
-| GA10 | When a geographical area is referenced in a measure then the validity period of the geographical area must span the validity period of the measure. |  
-| GA11 | If a geographical area is referenced as an excluded geographical area in a measure then the membership period of the (excluded) geographical area must span the validity period of the measure. | 
-| Relation with geographical area membership |  | 
-| GA12 | The referenced geographical area id (member) must exist. |  
-| GA13 | The referenced geographical area id (member) can only be linked to a country or region (area code = 0 or 2). | 
-| GA14 | The referenced geographical area group id must exist. |  
-| GA15 | The membership start date must be less than or equal to the membership end date. |  
-| GA16 | The validity period of the geographical area group must span all membership periods of its members. |  
-| GA17 | The membership period of a geographical area (member) must be within (inclusive) the validity period of the geographical area group (geographical area’s start and end date). | 
-| GA18 | When a geographical area is more than once member of the same group then there may be no overlap in their membership periods. | 
-| GA19 | If the associated geographical area group has a parent geographical area group then all the members of the geographical area group must also be members of the parent geographical area group. | 
-| GA20 | If the associated geographical area group has a parent geographical area group then the membership period of each member of the parent group must span the membership period of the same geographical area in the geographical area group. | 
-| Delete a geographical area |  |  
-| GA21 | If a geographical area is referenced in a measure then it may not be deleted. | 
-| GA22 | A geographical area cannot be deleted if it is referenced as a parent geographical area group. | 
-|  Delete a geographical area membership |  |  
-| GA23 | If a geographical area is referenced as an excluded geographical area in a measure, the membership association with the measure geographical area group cannot be deleted. | 
+Business rules that apply to geographical areas can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/geographical_areas.html).
