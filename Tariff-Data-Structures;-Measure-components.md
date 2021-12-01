@@ -42,23 +42,6 @@ The following shows how this is broken into multiple measure components.
 
 ![image](https://user-images.githubusercontent.com/61055197/93507782-17ac8380-f916-11ea-8474-b70e2f2d96c0.png)
 
-```dot
-graph "Measures" {
-  rankdir=LR
-  node [shape=box]
-
-  measure1 [label=Measure component]
-  measure2 [label=Measure component]
-  measure3 [label=Measure component]
-  measure4 [label=Measure component]
-  
-  "Measure" -- measure1
-  "Measure" -- measure2
-  "Measure" -- measure3
-  "Measure" -- measure4
-}
-```
-
 ## Duty expressions
 
 ![image](https://user-images.githubusercontent.com/61055197/93519105-b391bb80-f925-11ea-8ce6-31761d89017c.png)
