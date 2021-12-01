@@ -1,6 +1,7 @@
 Steel safeguards aim to prevent dumping of steel-based products by placing a cap on the volume of steel that can be imported. The cap is fine-grained and is controlled on a quarterly basis.
 
 A safeguard set-up is made up of:
+
 * a punitive duty that applies to all imports, 
 * a quota that can override that duty for a set quarterly import volume.
 
