@@ -53,19 +53,3 @@ The following measure types, which behave as prohibitions, are set up with measu
 This shows a pair of conditions: at the top the success condition and beneath it the failure condition. In this case, success if a specific “document code” is fulfilled.
 
 This is actually not a document at all, rather an indication as to which types of pelt are included in the restriction.
-
-## Why there are so many import control measures: ME32
-
-"There may be no overlap in time with other measure occurrences with a goods code in the same nomenclature hierarchy which references the same measure type, geo area, order number, additional code and reduction indicator. This rule is not applicable for Meursing additional codes."
-
-### Jams, fruit jellies, marmalades
-
-![image](https://user-images.githubusercontent.com/61055197/94949767-5f680900-04d9-11eb-98f6-75cea2bf4c05.png)
-
-* As a tariff manager, I have been asked to create a new measure for ERGA OMNES of type “Import control” at level 4 “with a sugar content exceeding 30% by weight” – 
-* There is already a measure of type “Import control” at level 8 “Fruit purees obtained by sieving then brought to the boil in a vacuum, the texture and chemical composition of which have not been changed by the heat treatment”
-* ME32 says no
-* I can either rejig the measures in the entire hierarchy to suit to new measure OR …
-* I can invent a new measure type “Import control for sieved fruit puree” … which is what the EU has done, and which we will also need to do in the future.
-
-![image](https://user-images.githubusercontent.com/61055197/94949810-7575c980-04d9-11eb-984a-d3e930331ba6.png)
