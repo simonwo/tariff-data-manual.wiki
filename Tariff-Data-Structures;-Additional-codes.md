@@ -1,39 +1,34 @@
 # Additional codes
 
-Additional codes are used when a 10-digit commodity code is not enough to identify a traded product, for example for trade remedy purposes, most additional codes identify the companies that the trade is coming from.
+## What additional codes are
+ 
+Goods are usually identified by their 10-digit [commodity code](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-structures/nomenclature.html#commodity-codes). 
+ 
+Sometimes a commodity code is not enough to identify the product being traded. When this happens, extra digits are needed. These extra digits are called additional codes.
+ 
+Additional codes can be applied to more than one commodity code.
+ 
+## What additional codes show
+ 
+Additional codes identify:
 
-## Introduction to additional codes
-
-Usually, the 10-digits of the commodity code hierarchy are sufficient to identify the product being traded.
-
-Sometimes 10-digits are not enough and an extra 4 or 8-characters needed to communicate sufficient information to describe the trade.  These extra digits are known as additional codes.
-
-![image](images/additional-codes-diagram.svg)
-
-Commodity codes are only ever 10-digits. Additional codes are managed separately and could be applied to multiple commodity codes.
-
-## How additional codes are used
-
-Additional codes show:
-
-* anti-dumping and anti-subsidy duties – a code that identifies a company that is subject to punitive measures
-* pharmaceutical products – a code that identifies an imported good has a reduced duty because it is for pharmaceutical use
-* the route goods take into the UK and how different tariff or regulatory treatment apply
-* works of art – to identify items stolen, for example from Syria and Iraq as a result of military conflict
-
-Additional codes are made up of 4-digits, which are split into 2 parts: 
-
-![image](https://user-images.githubusercontent.com/61055197/93085607-b6727f00-f68d-11ea-8e91-6da831303f6e.png)
+* whether a company is subject to punitive measures, such as anti-dumping duties
+* products which have reduced duties because they are for pharmaceutical use
+* the route goods take into the UK and how different tariff or regulatory treatments apply
+* stolen works of art, for example from Syria or Iraq as a result of military conflict
 
 ## How additional codes work
+ 
+Additional codes are 4 digits combining the following 2 elements:
 
-Additional codes are made up of a code type and a 3-digit ID (which can also include letters) when joined together form the unique ID of the additional code. 
+* a code type
+* a 3-character ID (which can also include letters)
 
-Numeric IDs from 001 to 999 can be reused across multiple additional code type IDs.
-
-For example, the additional code C233 is constructed of a type (C) and a specific ID (233) – the entire additional code is known as C233.
-
-Numeric IDs are unique only when they are used with a character code.
+The additional code type defines the additional code that is being addressed. 
+ 
+For example, the additional code C233 is made up of type C and specific ID 233.
+ 
+Numeric IDs from 001 to 999 can be reused across multiple additional code type IDs. Numeric IDs are unique only when they are used with a character code.
 
 ## How additional codes apply
 
@@ -44,12 +39,11 @@ Additional codes can only be applied to particular types of measures. Types 8, A
 
 ![image](https://user-images.githubusercontent.com/61055197/93092034-d22e5300-f696-11ea-8230-d14b200a0016.png)
 
-## Additional code types data entities
+### Additional code types data entities
 
 ![image](https://user-images.githubusercontent.com/61055197/93092047-d8243400-f696-11ea-808c-e40c6ce953cd.png)
 
 
-
 ## Business rules 
 
-Business rules for additional codes can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/additional_codes.html).
+Read the business rules for additional codes in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/additional_codes.html).
