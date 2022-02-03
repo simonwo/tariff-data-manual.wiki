@@ -82,6 +82,6 @@ The following is a list of all of the tables that are used to link footnotes to 
 ![image](https://user-images.githubusercontent.com/61055197/93206655-a91ec880-f751-11ea-9693-5c2a66642bc2.png)
 
 
-### Business rules
+## Business rules
 
 Read the footnotes for business rules in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/footnotes.html).
