@@ -28,7 +28,7 @@ Tariff rate quotas (TRQs) are a form of preferential tariff.
 
 They allow traders to import limited amounts of certain goods at lower or no rates of duty during a set period.
 
-## How traders choose between a preferential tariff rate and a tariff rate quota
+### How traders choose between a preferential tariff rate and a tariff rate quota
 
 Preferential tariffs and TRQs may exist on the same commodity code.
 
