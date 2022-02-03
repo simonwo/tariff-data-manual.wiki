@@ -2,16 +2,18 @@
 
 > Footnotes are used to give more information about measures. 
 
-## Introduction to footnotes
+## How footnotes are structured
+ 
+Each footnote has a unique ID. The ID consists of a type and a specific footnote ID.
+ 
+Footnote types are either 2 letters (that were set by the EU) or 2 numbers set by the UK.
+ 
+Specific footnote IDs may be either 3 or 5 digits long. 
+ 
+For example, footnote CD491 consists of type - CD, and specific footnote ID - 491. 
 
-### Structure of footnotes and footnote types
 
-Similar to certificates and additional codes, footnotes consist of a type and a specific ID that make up the unique ID of the footnote.
-For example, the footnote `CD491` is constructed of a type `CD` and a specific footnote ID `491` - the entire footnote is known as `CD491`.
-The numeric IDs from `001` to `999` can be reused across multiple footnote type IDs.  Footnote IDs may be either 3 or 5-digits long. 
-Footnote type IDs are either two alphabetical characters (that were set by EU) or two numeric characters set by the UK.
-
-#### XML Structure
+### XML Structure
 
 ```
 <xs:simpleType name="FootnoteId">
@@ -26,7 +28,7 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
 </xs:simpleType>
 ```
 
-### Overview of existing footnote types
+## Existing footnote types
 
 |     ID    |     Description    |
 |-|-|
@@ -43,7 +45,7 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
 |     MH    |     Meursing   table    |
 |     MX    |     Export   refund measure    |
 |     NC    |     Combined   Nomenclature    |
-|     NM    |     CN   measure    |
+|     NM    |     Combined Nomenclature   measure    |
 |     NX    |     Export   Refund Nomenclature    |
 |     OZ    |     Ozone-depleting   substances    |
 |     PB    |     Publication    |
@@ -59,7 +61,7 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
 
 |     Application code    |     Description    |     Applies to     |     Notes    |
 |-|-|-|-|
-|     1    |     CN   nomenclature    |     Commodity   codes    | These two application codes are used for footnote types that are to be linked to commodity codes (goods nomenclatures). The difference is that application code 1 limits the use of the footnote such that it can only be applied to commodity codes where the first 8 digits are significant (they end in “00”). The footnote types associated with application code 2 can be assigned to any commodity code (the Taric nomenclature label references the full use of all 10-digits in Taric). There is no reason to create a footnote that can only be applied to commodity codes with 8 significant digits. |
+|     1    |     Combined   nomenclature    |     Commodity   codes    | These two application codes are used for footnote types that are to be linked to commodity codes (goods nomenclatures). The difference is that application code 1 limits the use of the footnote such that it can only be applied to commodity codes where the first 8 digits are significant (they end in “00”). The footnote types associated with application code 2 can be assigned to any commodity code (the TARIC nomenclature label references the full use of all 10-digits in TARIC). There is no reason to create a footnote that can only be applied to commodity codes with 8 significant digits. |
 |     2    |     TARIC   nomenclature    |     Commodity   codes    |  |
 |     3    |     Export   refund nomenclature    |     ERNs    | ERNs are historical and can be ignored.    |
 |     4    |     Wine   reference nomenclature    |     N/A    | Wine references are historical and can be ignored. |
@@ -69,17 +71,17 @@ Footnote type IDs are either two alphabetical characters (that were set by EU) o
 
 ## Linking tables for footnotes
 
-* The following is a list of all of the tables that are used to link footnotes to other entities in the Tariff database:
-  * footnote_association_additional_codes_oplog
-  * footnote_association_erns_oplog
-  * footnote_association_goods_nomenclatures_oplog
-  * footnote_association_measures_oplog
-  * footnote_association_meursing_headings_oplog
- 
+The following is a list of all of the tables that are used to link footnotes to other entities in the Tariff database:
 
+* footnote_association_additional_codes_oplog
+* footnote_association_erns_oplog
+* footnote_association_goods_nomenclatures_oplog
+* footnote_association_measures_oplog
+* footnote_association_meursing_headings_oplog
+ 
 ![image](https://user-images.githubusercontent.com/61055197/93206655-a91ec880-f751-11ea-9693-5c2a66642bc2.png)
 
 
-### Key business rules - footnotes
+### Business rules
 
-Business rules for footnotes can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/footnotes.html).
+Read the footnotes for business rules in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/footnotes.html).
