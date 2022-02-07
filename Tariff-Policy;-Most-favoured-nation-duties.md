@@ -86,6 +86,6 @@ You must create all MFN duties (103s and 105s) against ‘Erga Omnes’.
 
 Erga Omnes is a Latin phrase which means ‘towards all’ or ‘towards everyone’. In trade terms, Erga Omnes is the geographical area group which covers the whole world.
 
-Erga Omnes has a geographical area ID of 1011. This country group includes the European Union.
+Erga Omnes has a geographical area ID of 1011. This country group includes the UK.
 
-There is also a country group called ‘All third countries’. This group has the ID 1008. This country group excludes the European Union.
+There is also a country group called ‘All third countries’. This group has the ID 1008. This country group excludes the UK.
