@@ -4,7 +4,7 @@
 
 Most elements use a pair of validity dates. The element is live between the validity start date and validity end date.
 
-If the validity end date is blank the element is live indefinitely. 
+If the validity end date is blank the element is live forever. 
  
 Validity dates can be changed after a tariff element is created. End dates can be added if they were not specified before and existing dates can be updated.
  
