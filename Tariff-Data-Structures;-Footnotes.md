@@ -4,29 +4,13 @@
 
 ## How footnotes are structured
  
-Each footnote has a unique ID. The ID consists of a type and a specific footnote ID.
+Each footnote has a unique ID. The ID consists of a type and a specific footnote code.
  
 Footnote types are either 2 letters (that were set by the EU) or 2 numbers set by the UK.
  
-Specific footnote IDs may be either 3 or 5 digits long. 
+Specific footnote codes may be either 3 or 5 digits long. 
  
-For example, footnote CD491 consists of type - CD, and specific footnote ID - 491. 
-
-
-### XML Structure
-
-```
-<xs:simpleType name="FootnoteId">
-  <xs:restriction base="xs:string">
-    <xs:pattern value="[0-9]{5}|[0-9]{3}"/>
-  </xs:restriction>
-</xs:simpleType>
-<xs:simpleType name="FootnoteTypeId">
-  <xs:restriction base="xs:string">
-    <xs:pattern value="[A-Z]{2}|[A-Z]{3}"/>
-  </xs:restriction>
-</xs:simpleType>
-```
+For example, footnote CD491 consists of type - CD, and specific footnote code - 491. 
 
 ## Existing footnote types
 
@@ -69,16 +53,10 @@ For example, footnote CD491 consists of type - CD, and specific footnote ID - 49
 |     7    |     Other   measures    |     Measures    |  |
 |     9    |     Dynamic   footnote    |     N/A    | In theory a dynamic footnote type could be applied to any of the different data objects. Historically the EU has only ever created one type with this application code (TP – Dynamic footnote), the last time it was used was in 2015.  |
 
-## Linking tables for footnotes
+## What footnotes link to in the Tariff
 
-The following is a list of all of the tables that are used to link footnotes to other entities in the Tariff database:
+Footnotes link to many other things in the Tariff as follows:
 
-* footnote_association_additional_codes_oplog
-* footnote_association_erns_oplog
-* footnote_association_goods_nomenclatures_oplog
-* footnote_association_measures_oplog
-* footnote_association_meursing_headings_oplog
- 
 ![image](https://user-images.githubusercontent.com/61055197/93206655-a91ec880-f751-11ea-9693-5c2a66642bc2.png)
 
 
