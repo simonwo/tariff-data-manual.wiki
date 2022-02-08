@@ -28,9 +28,8 @@ Anti-dumping duty is an import duty charged on top of normal Customs Duty.
 
 It may be charged if both the following apply:
 
-an overseas business is found guilty of ‘dumping’
-
-‘dumping’ is found to have caused injury to UK industry
+* an overseas business is found guilty of ‘dumping’
+* ‘dumping’ is found to have caused injury to UK industry
 
 ### Anti-subsidy duty
 
