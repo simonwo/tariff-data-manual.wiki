@@ -1,50 +1,52 @@
 # Trade remedies
 
-A trade remedy is a trade policy tool. It allows the UK to take action against unfair trade practices by overseas countries or businesses. 
+## What a trade remedy is
+
+A trade remedy is a trade policy tool. It allows the UK to take action against unfair trade practises by overseas countries or businesses.
  
-The [Trade Remedies Authority (TRA)](https://www.gov.uk/government/organisations/trade-remedies-authority/about) investigates whether new trade remedies are needed. It is an arm's length body of the Department for International Trade.
- 
+The [Trade Remedies Authority (TRA)](https://www.gov.uk/government/organisations/trade-remedies-authority/about) investigates whether new trade remedies are needed. It is an arm’s length body of the Department for International Trade.
+
 The TRA is also reviewing existing EU trade remedy measures which affect UK industries. The reviews are testing if the measures are right for the UK.
  
 ## How trade remedies work
- 
+
 Trade remedies usually take the form of an extra duty placed on imports of specific products.
- 
+
 There are 3 types of trade remedy. These are:
- 
-* anti-dumping duties
-* anti-subsidy duties (also known as countervailing duties)
+
+* anti-dumping duty
+* anti-subsidy duty (also known as countervailing duty)
 * safeguard measures
- 
-### Anti-dumping duties
- 
-'Dumping' is when imported goods are sold in the UK at an unfairly low price.
- 
-If a company exports a product at a price that is less than its normal price in the country it's exporting from, it is said to be 'dumping' the product.
- 
+
+### Anti-dumping duty
+
+‘Dumping’ is when imported goods are sold in the UK at an unfairly low price.
+
+If a company exports a product at a price that is less than its normal price in the country it’s exporting from, it is ‘dumping’ the product.
+
 Anti-dumping duty is an import duty charged on top of normal Customs Duty.
- 
+
 It may be charged if both the following apply:
- 
-* an overseas business is found guilty of 'dumping'
-* 'dumping' is found to have caused injury to UK industry
- 
- 
-### Anti-subsidy duties
- 
+
+an overseas business is found guilty of ‘dumping’
+
+‘dumping’ is found to have caused injury to UK industry
+
+### Anti-subsidy duty
+
 Anti-subsidy duty addresses imported goods which are being subsidised by foreign governments.
- 
-Anti-subsidy duties may be charged if an overseas business gains an unfair advantage through illegal state subsidies which allows the business to market its goods at a distorted low price.
- 
+
+It may be charged if state subsidies allow an overseas business to get an unfair advantage by marketing its good at a distorted low price. 
+
 ### Safeguards: emergency protection from imports
- 
+
 The UK can restrict imports of a product temporarily if UK industry is injured (or threatened with injury) by a surge in imports.
- 
+
 Safeguard measures are different from retaliatory measures. Read [about retaliatory measures](https://uktrade.github.io/tariff-data-manual/documentation/tariff-policy/retaliatory-measures.html#retaliatory-measures).
  
 Read about [the UK trade remedies investigations process](https://www.gov.uk/government/publications/the-uk-trade-remedies-investigations-process) on GOV.UK.
 
-## Measure types
+## Trade remedy measure types
 
 ### Declaration of subheading submitted to authorised use provisions (464)
 
