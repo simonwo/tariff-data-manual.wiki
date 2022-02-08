@@ -1,50 +1,48 @@
 # Certificates
 
-> Certificates are associated to measures through measure conditions. This term refers to the certificates, licences, and non-paper conditions that are stored in certificate tables and are required to bring goods through customs.
+##  What certificates are
 
-## What certificates are
+The import of some goods is conditional. It is only allowed if certain conditions are met. 
 
-The certificates tables store all the certificates, licences and other conditions that are referenced through measure conditions to make the import or export of a good conditional on the provision of a document, declaration or exemption.  The ‘certificate’ is usually a physical or digital document (for example a licence or official certificate), but it can also be a non-document condition. A good example of a ‘non-document’ condition is:
+Some conditions need specific information to be provided. This may include a physical or digital copy of:
 
-`Y037 - Goods exempted from the prohibition – biathlon equipment` 
+* an official certificate
+* a licence
+* a declaration
+* an exemption
 
-Here the condition references a property of the good being imported, and not an accompanying document. These rare cases are typically linked to measures using the `measure_condition_code` “Y”.   Refer to [measure conditions](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-structures/measure-conditions.html#measure-conditions) for more detail.
+Some conditions may ask for a 'non-paper condition'. This means a condition must be met, but the condition is not related to an accompanying document. 
+
+'Non-paper conditions' are rare. They are usually linked to measures using the measure condition code 'Y'. 
+
+The following example shows the import control conditions for the commodity code 0101210000.
+
+<img width="926" alt="Import conditions - CITES - commodity code 0101210000" src="https://user-images.githubusercontent.com/82160410/153037775-7ebf2508-ce2f-4046-8795-a176f0a81657.png">
 
 
-![image](https://user-images.githubusercontent.com/61055197/93202924-71ad1d80-f74b-11ea-903d-0a4fc11b0b49.png)
+Read more about [measure conditions](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-structures/measure-conditions.html#measure-conditions).
 
 
-###  What certificates are not
+## How certificates are structured 
 
-A certificate is not a representation of the actual document itself.  The database stores only a certificate code (4-digits) and a description of that code.  
+Like footnotes and additional codes, certificates consist of the following:
+a type code 
+a specific certificate code 
+When joined together these form the unique code of the certificate. 
 
-## Structure of certificates and certificate types
+For example, the footnote C656 is made up of type code C and a specific certificate code 656.
 
-### XML Structure
+### Type codes
 
-```
-<xs:simpleType name="CertificateCode">
-    <xs:restriction base="xs:string">
-            <xs:length value="3"/>
-            <xs:pattern value="[A-Z0-9][A-Z0-9][A-Z0-9]"/>
-    </xs:restriction>
-</xs:simpleType>
-<xs:simpleType name="CertificateTypeCode">
-    <xs:restriction base="xs:string">
-            <xs:length value="1"/>
-            <xs:pattern value="[A-Z0-9]"/>
-    </xs:restriction>
-</xs:simpleType>
-```
+Type codes are always one uppercase letter or number in length. 
 
-Similar to footnotes and additional codes, certificates consist of a type code and then a specific code when joined together form the unique code of the certificate.  For example, the footnote `C656` is constructed of a type code `C` and a specific certificate code `656` – the entire certificate is known as `C656`.
- 
-Certificate type codes are always 1 digit or character in length from any uppercase alphanumeric character. 
- 
-Historically, the alphabetical certificate type codes have been used for EU-wide certificates: the numeric certificate type codes are used for national measures.
- 
-Certificate codes typically use numeric IDs from `001` to `999` and can be reused across multiple certificate type codes. While the schema allows for alphabetical certificate codes, these are rarely used - there are 11 instances of certificate codes using alpha instead of numeric digits.  Certificate codes must be three digits in length.
+Historically, the alphabetical certificate type codes were used for EU-wide certificates. The numeric certificate type codes were used for national measures.
 
+### Specific certificate codes
+
+Certificate codes must be 3 digits in length.
+
+Certificate codes use numeric IDs from 001 to 999. These can be re-used with many type codes. 
 
 ## Certificate type codes
 
@@ -67,8 +65,8 @@ Certificate codes typically use numeric IDs from `001` to `999` and can be reuse
 |     Y    |     Particular   provisions    |     
 |     Z    |     More   certificates    |     
 
-Two of the most frequently used code types are `C` (other certificates) and `Y` (particular provisions) – these are catch-all types for the large proportion of condition needs.
+Two of the most used code types are C (other certificates) and Y (particular provisions).
 
 ## Business rules
 
-Business rules for certificates can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/certificates.html).
+Read the business rules for certificates in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/certificates.html).
