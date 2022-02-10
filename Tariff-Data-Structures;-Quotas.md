@@ -1,200 +1,131 @@
 # Quotas
 
-Quotas help regulate the volume of trade between countries.
+> Tariff quotas help regulate the volume of trade between countries. They allow a certain amount of specific goods to be imported at a lower rate of duty. 
+
+## How tariff quotas operate
  
-A quota limits the number or value of certain goods that a country can import during a specific period.
+Most tariff quotas operate on a first come, first serve basis. This involves making a limited amount available to traders. Whoever claims against that amount first pays the reduced rate. Once that amount is used up, traders must pay the full (or less preferential) duty rate.
  
-In theory, this protects domestic production by discouraging imports.
-
-
-## How quotas work 
-
-A quota allows a certain volume of goods to be imported into a country at a reduced duty rate.
-
-Once that volume has been imported, then the quota is considered to be exhausted and is no longer available to draw down against.
-
-At that point, all importers will be forced to import the goods at the full (or less preferential duty rate).
-
-### Case study: importing lamb to the UK
+Other tariff quotas are licence based. Access to them depends on getting an import licence before importing the goods.
  
-In the UK, sheep farmers sell their goods to the UK market for lamb and lamb products. But there's not enough lamb in the UK to meet demand. So there's a need to import lamb from other countries, such as New Zealand.
+When a quota is almost used up it becomes 'critical'. If a quota's status is critical, security must be provided as there is no guarantee a claim will be allowed.
  
-The commodity code 0204100010 is for ‘carcases and half carcasses of domestic lamb, fresh or chilled’. 
+Read more [about tariff quotas](https://www.gov.uk/guidance/claiming-tariff-quotas-to-reduce-import-duties) on GOV.UK.
 
-<img width="1123" alt="Commodity hierarchy for carcases and half carcasses of domestic lamb, fresh or chilled" src="https://user-images.githubusercontent.com/82160410/143475994-1a7edfa5-e008-4d9a-aa26-a17ac6714d8a.png">
+## Types of quota
+ 
+Quotas may be preferential or non-preferential.
+ 
+Preferential quotas are usually made available through [free trade agreements](https://uktrade.github.io/tariff-data-manual/documentation/tariff-policy/free-trade-agreements.html#free-trade-agreements-2). The 2 parties agree on the quotas as part of the negotiations between them. The agreement provides both parties with mutual benefits.
+ 
+In the Tariff, preferential quotas are always assigned to a specific country or to a small group of countries.
+ 
+Non-preferential quotas are aimed at maintaining the balance of trade flows on critical goods. They do this by opening up a specific volume of market access to all overseas nations. 
+ 
+In the Tariff, non-preferential quotas are usually assigned to Erga Omnes or 'all countries (1011)'. 
+ 
+There are very few non-preferential quotas that are available to only one country. 
+ 
+### WTO quotas
+ 
+The UK declares a tariff 'schedule of concessions' to the WTO.  
+ 
+This lists the concessions the UK will give to overseas nations to allow them greater access to UK markets than they would get by adopting the most favoured nation rate alone.
+ 
+In the Tariff, WTO quotas are usually assigned to Erga Omnes or 'all countries (1011)'. 
+ 
+### Autonomous quotas 
+ 
+Autonomous tariff quotas (ATQs) allow limited quantities of a product to be imported at a reduced rate for a specified period.
+ 
+ATQs are shown in the Tariff as 'non-preferential quotas'. 
+ 
+Read [about autonomous quotas (ATQs)](https://www.gov.uk/guidance/duty-suspensions-and-tariff-quotas) on GOV.UK.
+ 
+### Origin quotas
+ 
+About 25% of quotas are origin quotas.
+ 
+Origin quotas allow specific quantities of some goods to get preferential tariff treatment. 
+ 
+The goods must meet certain conditions. For example, a trader must prove the origin of the goods. Read [about rules of origin](https://www.gov.uk/guidance/check-your-goods-meet-the-rules-of-origin) on GOV.UK.
+ 
+### Safeguard quotas
+ 
+Safeguard quotas aim to prevent dumping of products by placing a cap on the volume that can be imported.
+ 
+Read [about safeguard quotas](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-idioms/steel-safeguard.html#steel-safeguard).
 
-Third country duty (available to all countries) is 12% + £143.00 GBP per 100kg. 
+### An example: importing lamb
+
+The following example shows a quota associated with the import of lamb on commodity code 0204100010. 
+
+Third country duty (available to all countries) was 12% + £143.00 GBP per 100kg.
 
 <img width="1142" alt="Third country duty for carcases and half carcasses of domestic lamb, fresh or chilled" src="https://user-images.githubusercontent.com/82160410/143476323-b280eaba-1f41-448b-9f91-6abe86f35a23.png">
 
-There is a non-preferential tariff quota applied to the same commodity code. This allows a certain volume of goods into the UK at 0.00%. 
- 
-This is to encourage enough volume to meet demand.
+There was a non-preferential tariff quota (order number 052016) applied to the commodity code. This allowed a certain volume of goods into the UK at 0.00%. The quota ran from 1 January 2021 to 31 December 2021.
 
 <img width="1128" alt="Non preferential tariff quota for carcases and half carcasses of domestic lamb, fresh or chilled" src="https://user-images.githubusercontent.com/82160410/143476669-65098741-cb0b-4a32-83eb-5de631ed1641.png">
 
+
+The following image shows the opening balance was 22000.0kg and the current balance was 1727.2kg.
+
 <img width="924" alt="Screen Shot 2021-11-25 at 4 39 11 PM" src="https://user-images.githubusercontent.com/82160410/143480188-bd0714bf-08d4-4ed4-80ae-da6481d80b8b.png">
 
-The quota order number is 052016. 
- 
-The opening balance was 220000.0 Kilogram (kg). The current balance is 1727.2 Kilogram (kg). 
- 
-The quota runs from 1 January 2021 to 31 December 2021.
- 
-If any trader wants to take advantage of the preferential duties associated with a quota, they must quote that 6-digit quota order number on their import declaration.
+## Defining and grouping quotas
 
-## Defining quotas
-
-There are multiple ways of defining and grouping quotas, all of which will be relevant to the delivery of the next iteration of the Tariff Application:
-
-* Administration mechanism:
- * First come first served 
- * Licensed
-* Legislative mechanism:
- * WTO quota
- * ATQ
- * preferential quota as part of an FTA 
- * safeguard quota
-* Origin quota:	
- * Yes
- * No
-
-If you were to draw a Venn-style diagram of how these slices fit together, it would look a bit like this:
+The following diagram shows the relationships between the different types of quotas.
 
 ![image](https://user-images.githubusercontent.com/61055197/93910896-a3992380-fcf9-11ea-936c-f6e5c1ea09dc.png)
 
-**Preferential vs Non-Preferential quotas**
+## How quotas are managed
+ 
+First come, first serve and licensed quotas are managed differently. 
 
-Preferential quotas
+First come, first serve quotas pass through the HMRC systems CHIEF and CDS.
 
-* The term preferential means that a single country or bloc is afforded treatment that provides better market access / lower duties than other countries.
-* In practical terms, preferential tariff duties and quotas are almost always made available via (Free) Trade Agreements. The quota is agreed as part of the bilateral negotiation between the two parties that provides each with mutual benefits.
-* Preferential quotas are always applied at a specific country or small group of countries.
+Licensed quotas do not pass through HMRC systems. They are handled by [the Rural Payments Agency](https://www.gov.uk/government/organisations/rural-payments-agency).
+ 
+## How long quotas last for 
+ 
+There are no limits on how long quotas can last for. 
+ 
+In the Tariff, you will find the following types of quota: 
 
-Non-Preferential quotas
+* annual full year quota from 1 January to 31 December and repeating every year
+* annual full year quota from another start date, such as 1 July to 30 June, and repeating every year
+* part year quota from any date to any other date, such as 14 February to 31 May, and repeating between the same dates every year
+* quarterly quota starting on 1 January and repeating in that pattern every year
+* quarterly quota starting from another date, lasting 12 months and repeating in that pattern every year
+* part year quota split into monthly sections and repeating every year
 
-* Non-preferential quotas are aimed at maintaining the balance of trade flows on critical goods by opening up a specific volume of market access to all overseas nations – in most cases, the non-preferential quotas are assigned to ERGA OMNES1 (the country group that includes all countries).
-* There are very few officially non-preferential quotas that have been opened up to specific countries only, where there is a need to maintain global trade flows with a less blunt instrument than a global non-preferential quota applied to the entire world, especially where there are trade titans in a particular commodity
-* Lamb is again a great example of this – there is a non-preferential quota for Erga Omnes (small volume) and much larger non-prefs for specific countries like Chile, Australia and New Zealand – each of which is a dominant player in the lamb trade.
+## How tariff quotas are introduced
+ 
+Usually tariff quotas are brought in over time by a process called 'staging'.
+ 
+Read more [about staging](https://uktrade.github.io/tariff-data-manual/documentation/tariff-policy/free-trade-agreements.html#introducing-the-benefits-of-a-trade-agreement-over-time-staging).
+ 
+## Introductory periods
+ 
+Sometimes quotas are set up with an introductory period. For example, the UK may sign a new trade agreement with another country which contains a quota period. 
+ 
+If the start of the quota period and the implementation of the trade agreement are not the same, an introductory period would be needed.
+ 
+During the introductory period, only a proportion of the total quota balance is available to traders.
 
-**Ways of administering quotas**
+## How the data is structured
 
-There are two methods of administering a quota:
-
-First Come First Served quotas
-
-* These are by far the most common of the two types of quota.
-* As the name suggests, a FCFS quota involves making a pot available to traders: whoever claims against that pot first gets to take advantage of the reduced rate.
-* If you’re not quick enough, you miss the opportunity and pay the non-preferential rate.
-
-Licensed quotas
-
-* The purpose of a licensed quota is the same as a FCFS quota: to protect the fine balance of trade flows, however the mechanism for applying for usage is very different.
-* For each quota, periods of the year are opened up for importers to apply for licenses from the Rural Payments Agency (RPA) - a division of Defra.
-* During this period, the RPA accepts these license requests and issues licenses according to the specific rules of the quota
-
-**Origin quotas**
-
-Some quotas identify as Origin Quotas (about 25%)
-Origin quotas allow for specific quantities of some products to receive preferential tariff treatment if the products meet certain conditions, for example a proof of origin can be provided to prove that the goods do in fact come from the specific country.
-Origin quotas are always preferential in nature.
-For a good example of an origin quota, please see the cat & dog food quota in place with Canada, where a proof of origin certificate is explicitly required.
-
-![image](https://user-images.githubusercontent.com/61055197/93911539-6da86f00-fcfa-11ea-90c2-e659b80f333c.png)
-
-The reason why this is important is that a quota’s origin status is displayed on the reference documents that accompany a trade agreements (as a schedule to the primary SI).
-
-**WTO quotas**
-
-* The UK declares a tariff “schedule of concessions” to the WTO which is made up of multiple elements – what interests us most here is:
-* the tariff schedule
-* the schedules for tariff quotas on agricultural and non-agricultural products
-* The quota schedules list the concessions that we will make to overseas nations to provide greater market access to our market than would have been afforded by adopting the MFN rate alone.
-* In most cases, WTO quotas are assigned to the whole world (ERGA OMNES), but in certain cases (e.g. with lamb), the quota concessions are made available to individual countries which major in a certain trade (e.g. New Zealand for lamb).
-* Almost all WTO quotas are agricultural goods (this also applies to the other kinds of quota).
-
-![image](https://user-images.githubusercontent.com/61055197/93915223-9848f680-fcff-11ea-8462-86bd6133032d.png)
-
-**Autonomous quotas (ATQs)**
-
-* Autonomous quotas are represented in the tariff as simple “Non-preferential quotas”. These are particularly applicable within the fishing industry. There is contention within the fishing industry between the catching sector and the food and processing sector.
-* For highly consumed goods, such as cod, pollock and prawns, the UK / EU catching industry cannot catch sufficient product to satisfy the needs of the home and international market. Therefore the processing industry needs access to low or zero duty for such products, while the catching industry needs protection by retaining at least some maximum import threshold above which normal tariff duties apply.
-* The autonomous tariff rate quota (ATQ) facilitates this compromise – a quantity of goods can be imported into the EU at zero or low rate, until exhausted, at which point the duty reverts to the third country rate
-* ATQs are set on a three year cycle: the ATQ duty rate cannot be changed in the course of that 3 year cycle, however the starting balance for each year can be assessed at the start of each year.
-* For fisheries ATQs, there is an additional point of interest, that, if 80% or more of the quota has been exhausted by the end of September in any given year, then the balance of the quota is increased by 20%
-* Autonomous Quotas so called, as the EU unilaterally decides to open a quota – there is no requirement for recourse to WTO approval to open an ATQ.
-
-**What products are covered by quotas?**
-
-![image](https://user-images.githubusercontent.com/61055197/93915448-f544ac80-fcff-11ea-852e-8f3e3ee74b01.png)
-
-**Quotas in reference documents**
-
-![image](https://user-images.githubusercontent.com/61055197/93915925-a5b2b080-fd00-11ea-880c-87679308f90f.png)
-
-* Above is a sample of the quota section of a reference document – it lists the quotas that are applicable to a given country or trading bloc (here is a mocked-up reference document for the ESA1 trading bloc).
-
-### First Come, First Served Quotas
-
-* First Come, First Served quotas are far more prevalent than licensed quotas on the Tariff database.
-* As the name suggests this favours those traders that apply for the quota first
-* Then, once the initial volume assigned to the quota has been fully depleted, the quota is deemed to be exhausted and is no longer available to draw down against. Once depleted, the trader’s import then falls back on the next best import duty, which may be a tariff preference, but it more likely just the MFN duty.
-
-* There is an important difference in the way in which FCFS are managed compared to licensed quotas:
-    * FCFS quotas pass through the HMRC systems that are of greatest interest to the DIT Tariff Application (CHIEF and CDS)
-    * Licensed quotas do not touch HMRC systems: instead they are handled essentially off-system via the RPA.
-
-#### Data structures
-
-The data objects that are utilised for FCFS are vastly more numerous than those used for licensed quotas.
+There are more data objects for first come, first serve quotas than for licensed quotas.
 
 Licensed quotas essentially use just measures not any of the other quota related tables. That is because all the other tables are set up uniquely to manage the set up and decrementing of quota balances.
 
 ![image](https://user-images.githubusercontent.com/61055197/94019977-4610df80-fdaa-11ea-982f-dcd1bb0cb840.png)
 
-#### The timespans of a FCFS quota
 
-* There are no limits on the periods that quotas can span, but there are commonalities, which these pages aim to share.
-* There are no quotas that are essentially one-offs – a quota is a permanent instrument to balance trade, not a one-time hit.
-* The following types of quota periodicity can be found in the tariff:
-  * Annual full year quota running from Jan 1st to December 31st and repeating every year
-  * Annual full year quota running from another start date (e.g. July 1st to June 30th) and repeating every year
-  * Part year quota running from any date to any other date (e.g. Feb 14th to May 31st) and repeating between the same dates every year
-  * Quarterly quota running from Jan 1st to December 31st and repeating on that pattern every year
-  * Quarterly quota running from another start date but lasting a full 12 months and repeating on that pattern every year
-  * Part year quota split into monthly sections and repeating every year
-* These periods are enshrined in the legislation that engenders them – there is no deviation on the start and end dates of the periods (though watch out for leap years)
+### The quota order number table
 
-### Quota staging
-
-* The ultimate goal of a trade agreement is often to get to a place where there is a 0% import duty on goods being imported
-* But, if that goal were to be reached immediately, the toxic shock to domestic producers would be potentially crippling, as  internal markets are swept away in one fell swoop by cheap and abundant imports.
-* Therefore the idea of staging has been adopted to allow domestic businesses to adjust to the new reality over time.
-* Staging periods equate to the period over which a trade agreement reaches it ultimate goal:
-  * for tariff preferences, this is usually finite. For example, an agreement may include the goal to reduce an import duty from 10% (the pre-agreement MFN) to 0% over 4 years, reducing by 2.5% per year. After 4 years, the duty remains at 0% for as long as the agreement remains in place
-  * for staging in quotas, there is no finite end goal, just an increase in the volume of goods made available to the quota. For example at the start of a trade agreement, a quota may permit the import of 100,000 KGM of goods at a reduced rate. The agreement states that an additional 10,000 KGM are permitted per year. I have not seen a ceiling placed on this (e.g. an extra 10,000 KGM a year until it reached 200,000 KGM), but that does not mean it does not happen. The relaxation always takes place against the quota volume, not against the in-quota duties.
-* Staging often appears in quotas created as part of a Trade Agreement, but never in WTO quotas or ATQs
-
-### Safeguard quotas
-
-* Safeguards had been extremely rare in the tariff until 2018 and the use of quotas to support them had never been seen.
-* The safeguard works like this:
-  * a punitive duty of 25% import duty (type 696 – Additional duties (safeguard)) is applied to multiple steel products grouped in 28 categories. The duty is applied to c. 100 countries
-  * then individual quotas are overlaid to remove the duties for certain countries up to a given volume – different quotas are set up for each of the 28 groups (with many country exclusions), some of the quotas being annual and some of the quotas being quarterly
-* This function is documented in detail elsewhere – warning: it is hugely complex and warrants very detailed attention.
-* Knowing about the concepts behind quotas before digging into the safeguards will prepare you for the complexity.
-
-## Introductory periods
-
-* There are very many cases where an annual cadence is set up for a quota with an introductory period at the start that allows the quota to, for example, coincide with the Day One live implementation of a trade agreement, but to still allow the cadence to follow a regular period.
-
-## Data structures
-
-**Quota data structures and fields**
-
-![image](https://user-images.githubusercontent.com/61055197/94041703-83816700-fdc2-11ea-9aab-54dc59286eec.png)
-
-**Key data fields - Quota order number table**
+The quota order number table’s quota order number ID is linked to the measures table via the measures table’s order number field (one of many examples where common field names do not match in TARIC).
 
 |    <br>Field                     |    <br>Notes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -203,29 +134,10 @@ Licensed quotas essentially use just measures not any of the other quota related
 |    <br>Validity   start date     |    <br>The   date on which a quota is first set up for use. A quota will then have   multiple periods either in-year or across multiple years, potentially with   introductory custom periods before the regular cadence commences                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |    <br>Validity   end date       |    <br>The   date on which the quota order number record terminates – this should, in   nearly every circumstance, be left blank – see pages on origins and origin   exclusions below for the exceptions                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
-* The quota order number table’s quota order number ID is linked to the measures table via the measures table’s ordernumber field (one of many examples where common field names do not match in Taric).
-* There are links also to the definition and origin tables (see below)
 
-**The quota definition table**
+### The quota definition table
 
-* The quota definition table is the table which defines the cadence of the quota and the volume of the goods that can be imported at reduced rates during each period.
-* The definition table does not contain any information about:
-  * the commodity codes that are impacted
-  * the geographical areas from which goods can be imported
-  * the in quota duties that apply
-* There are a lot of tables that impact quotas, but the four below do the bulk of the work – the division of labour is noted
-
-![image](https://user-images.githubusercontent.com/61055197/94042165-20440480-fdc3-11ea-9fa4-1ca0392c15b9.png)
-
-**The quota definition in pictures**
-
-* This graphic shows the relationship between quota order numbers and quota definitions (quotas are invented)
-* Imagine a world where a new regime starts, brand new on Jan 1st – it is a new policy with nothing preceding it.
-* We want all quotas to start asap (unless set to specific seasonal periods)
-
-![image](https://user-images.githubusercontent.com/61055197/94042307-4c5f8580-fdc3-11ea-8c27-fe9550714d24.png)
-
-**Key data fields - Quota definition table**
+The quota definition table is the table which defines the cadence of the quota and the volume of the goods that can be imported at reduced rates during each period.
 
 |    <br>Field                     |    <br>Notes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 |----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -244,41 +156,47 @@ Licensed quotas essentially use just measures not any of the other quota related
 |    <br>monetary_unit_code    |    <br>•In the tariff, there are a few   quotas that are measured according to the total value   of the goods coming into the bloc rather than weight / volume etc.<br>  •The   first of these are silk or fine materials: presumably they are so gossamer   thin that weight is irrelevant and only monetary value is of interest<br>   •It   is an oddity of Taric that, even though there are values in the measurement   unit table that look like they could be used for this purpose, they are not   used in this way (EURO - Euro – for statistic purposes is a valid measurement   unit)<br>   |
 |    <br>description           |    <br>•This field has little overt value   and no way of exposing it to the trading public, however it is of value to   populate the field to provide an ‘at a glance’ view of the nature of the   definition.<br>   <br>•It is a weakness of the Taric   data structure that there is no way of defining a ‘description’ of the quota   as a whole.<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 
-### Criticality
+The definition table does not contain any information about:
 
-* As described above, the critical state determines if a trader needs to pay securities when utilising the quota.
-* The purpose of the requirement to collect securities is to
-  * a) attempt to provide some sort of level playing field for traders as a quota reaches exhaustion
-  * b) try to reduce returns towards the end of a definition’s active life span – managing returns is a hassle and if a trader has paid a security, the are less likely to be blasé with unused quota volume.
+* the commodity codes that are impacted
+* the geographical areas from which goods can be imported
+* the in quota duties that apply
+
+There are a lot of tables that impact quotas, but the 4 in the figure below do the bulk of the work – the division of labour is noted.
+
+![image](https://user-images.githubusercontent.com/61055197/94042165-20440480-fdc3-11ea-9fa4-1ca0392c15b9.png)
+
+This graphic shows the relationship between quota order numbers and quota definitions (quotas are invented).
+
+Imagine that a brand new regime starts on 1 January. It is a new policy with nothing preceding it.
+
+We want all quotas to start as soon as possible (unless set to specific seasonal periods).
+
+![image](https://user-images.githubusercontent.com/61055197/94042307-4c5f8580-fdc3-11ea-8c27-fe9550714d24.png)
+
+
+## Assigning quotas to geographical areas
+
+A quota can be assigned either to an individual country or to a group of countries. 
+
+It is also common to exclude countries from a country group.
+
+Read more [about geographical areas](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-structures/geographical-areas.html#geographical-areas).
 
 ### Managing geography
 
+A first come, first serve quota only works when the full set of quota tables and measure tables are all set up and synchronised. It is important to understand a few points around the geography of these 2 entities in order to create the right data. 
+ 
+Geography has to be set correctly against both the measure and the quota order number. 
+
+While the measures table has a 1-2-1 relationship with geographical areas, the quota order number table can relate to multiple origins via the many-to-many linking table ‘quota order number origins’.
+
 ![image](https://user-images.githubusercontent.com/61055197/94044265-d3156200-fdc5-11ea-9918-cf3f3e81f83f.png)
 
-A FCFS quota only works when the full set of quota tables and measure tables are all set up and synchronised. It’s important to understand a few points around the geography of these two entities in order to create the right data.
-* geography has to be set correctly against both the measure and the quota order number
-* while the measures table has a 1-2-1 relationship with geographical areas, the quota order number table can relate to multiple origins via the many-to-many linking table “quota order number origins”.
+### Quota order number origins and exclusions table
 
-### Geographical areas – concepts
+Any entries made in these two quota origin-related tables must also be matched by entries in the measures and measure_excluded_geographical_areas tables.
 
-* A quota can be assigned either to an individual country or to a group of countries
-* As described, it may also be assigned to multiple (single) countries as well; theoretically, there is no reason why the quota cannot be assigned to multiple country groups simultaneously, though this has never happened.
-
-* For each assignment of geographical area to quota order number, the following is required:
-  * a record in the measures table, linking geographical_area_id and ordernumber.
-  * a record in the quota_order_number_origins table, linking geographical_area_id and quota_order_number_id.
-
-#### Excluding countries from quotas
-
-* When a quota is assigned to a country group, it is possible and very common to exclude countries from that group, such that the quota does not apply to that country. Examples of this are:
-  * quotas that apply on food and drink that apply to Central America, but from which Panama is excluded
-  * almost all of the steel safeguard quotas feature multiple exclusions.
-* Obviously, the excluded country may be a member of the country group that’s assigned to the quota.
-* For each exclusion of a country from a quota associated to a country group, the following is required:
-  * a record in the quota order number origin exclusions table, linking the origin and the excluded geographical area.
-  * a record in the measure_excluded_geographical_areas table, linking the origin and the excluded geographical area.
-
-#### Key data fields - Quota order number origins & exclusions table**
 
 |    <br>Field                            |    <br>Notes                                                                                                                                                            |
 |-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -295,48 +213,24 @@ A FCFS quota only works when the full set of quota tables and measure tables are
 |    <br>quota_order_number_origin_sid     |    <br>•Foreign key to the SID of the   origin from which the country is to be excluded    |
 |    <br>excluded_geographical_area_sid    |    <br>•Foreign key to the SID of the   excluded geographical area                         |
 
-Any entries made in these two quota origin-related tables must also be matched by entries in the measures and measure_excluded_geographical_areas tables.
 
-#### Strategies for managing origins and exclusions
+### Strategies for managing origins and exclusions
 
-* Quota order number origins have start dates and end dates
-* Quota order number origins do not have start dates and end dates
-* If you want to alter the quota order number origin exclusions for a quota, and you don’t want it to happen immediately, you cannot just add the exclusion to the origin: it will take effect immediately, which is almost certainly not the requirement.
+Quota order number origins have start dates and end dates.
 
-* There are two options:
-  * either end the origin and start another origin
-  * or end the quota order number and start another quota order number with a new origin
+Quota order number origins do not have start dates and end dates.
 
-## Quota exception periods and events
+If you want to alter the quota order number origin exclusions for a quota, and you do not want it to happen immediately, you cannot just add the exclusion to the origin: it will take effect immediately, which is almost certainly not the requirement. In this case, there are 2 options:
+
+* either end the origin and start another origin
+* or end the quota order number and start another quota order number with a new origin
+
+### Quota exception periods and events
+
+Eight additional tables are linked to the definition tables (see the figure below). The two period tables (highlighted in red in the figure) are useful – these are discussed in the relevant documents (blocking and suspending quotas).
 
 ![image](https://user-images.githubusercontent.com/61055197/94045308-3358d380-fdc7-11ea-9430-87a185c8d29f.png)
 
-* Linked to the definition tables are 8 additional tables:
-* 2 of these, the period tables are useful – these are discussed in the relevant documents (blocking and suspending quotas)
-* There is an additional entity in the XSD, the quota.closed.and.transferred.event which is historical
-
-## Licensed quotas
-
-### Quota data structures and fields
-
-None of the quota tables outside of the blue box below are relevant to licensed quotas
-
-![image](https://user-images.githubusercontent.com/61055197/94045622-9a768800-fdc7-11ea-8f89-1ed976e90b86.png)
-
-* The ways to apply for the use of a licensed quota are laid out in the regulations that support them and they may differ according to the product that is concerned.
-* Licensed quotas have never been used for anything other than agricultural products
-
-### Licensed quota process – by example (garlic)
-
-* Possible garlic traders are grouped into two groups:
-  * new importers – 30% of quota licenses are available for new importers
-  * traditional importers – 70% of quota licenses are available for traditional importers (those who can prove they have imported garlic frequently over the last x years)
-* All declarants must register with the RPA (Rural Payments Agency)
-* Applications must be submitted using an import licence application form (AGRIM), downloadable from gov.uk
-* Quota applications may be made at certain specific periods in the year (for garlic, applications must be received during the first seven calendar days of April, July, October and January), and must be accompanied by securities and proof of trade
-* Licenses are issued within a given date window, and may be used then in a short fixed period only from the point of issue
-* All that is in the tariff data is the relationship between the commodity, the measure type, the time period, the in-quota duty rate and the origin – there is no concept of number of licenses / import volumes in the tariff data.
-
 ## Business rules
 
-Business rules for quotas can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/quotas.html).
+Read the business rules for quotas in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/quotas.html).
