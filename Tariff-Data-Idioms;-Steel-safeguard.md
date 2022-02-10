@@ -11,9 +11,10 @@ The override behaviour is not possible using the regular tariff rules and prefer
 
 Significant changes were made to the regime in Q1 2021 and a number of categories are no longer subject to safeguard. The old information which applied pre-Q1 2021 is shown on the [old version of this page](https://github.com/uktrade/tariff-data-manual/wiki/Tariff-Data-Idioms;-Steel-safeguard/c6ae2552fba7522c3e2f41ff4b15c53fe8600e7e).
 
-## Categories
+## Safeguard categories
 
-Products to which safeguards are applied are split into several categories.
+Products to which safeguards are applied are split into several categories. This is shown in the following table.
+
 
 | Number | Products                                                   |
 |--------|------------------------------------------------------------|
@@ -33,11 +34,13 @@ One quota then applies for each category for each quarter such that all the prod
 For each product in a category therefore receives one measure for the safeguard and then another measure for that category's quota.
 
 
-## Geography
+## Where safeguards apply
 
-Not all countries are subject to measures – certain developing countries are exempt. The group ["Countries subject to safeguard measures (5050)"](https://www.trade-tariff.service.gov.uk/geographical_areas/5050) therefore does not include them.
 
-There is also a list of countries that are exempt only for certain categories:
+Not all countries are subject to measures – certain developing countries are exempt. These countries are not in geographical area 5050 - [Countries subject to safeguard measures (5050)](https://www.trade-tariff.service.gov.uk/geographical_areas/5050).
+
+There is also a list of countries that are exempt only for certain categories. In the following table, where the county has an “X” it is subject to safeguards in that category. Where the country has a blank it is exempt from safeguards in that category.
+
 
 | Category | Brazil | China | India | Indonesia | Malaysia | Saudi Arabia | Thailand | Turkey | Ukraine | UAE | Vietnam |
 |---------:|:------:|:-----:|:-----:|:---------:|:--------:|:------------:|:--------:|:------:|:-------:|:---:|:-------:|
@@ -52,35 +55,33 @@ There is also a list of countries that are exempt only for certain categories:
 |    25B   |        |       |       |           |          |              |          |    X   |         |     |         |
 |    26    |        |   X   |   X   |           |          |              |          |    X   |         |  X  |         |
 
-Where the country has an "X" then it **is subject** to safeguards in that category. Where the country has a blank then it **is exempt** from safeguards in that category.
+Some of the big exporters in each category get quotas of their own so they are exempt from the ‘all countries’ quota. As well as there being a quota for 'all countries' there can also be separate quotas for individual geographies.
 
-Some of the big exporters in each category get quotas of their own. As well as there being a quota for "all countries" there can also be separate quotas for individual geographies. These big exporters are therefore exempt from the all countries quota.
+## How often safeguard quotas are defined
 
-## Quarterly behaviour
-
-Safeguard quotas are defined on a quarterly basis, with "quarter 1" being from July–August and the next quarters continuing from there.
+Safeguard quotas are defined on a quarterly basis. Quarter 1 is from July to August and the next quarters continue from there.
 
 The same quota order numbers are used across each quarter but the volume is refreshed.
 
-### Post-exhaustion
+## What happens if a specific quota volume runs out 
 
-When the quota for a specific country is exhausted in Q4, the country is added to the "all countries" quota for Q4 and can draw down from the "all countries" volume. There is no maximum volume they can draw out of the remaining balance. 
+When the quota for a specific country has run out in Quarter 4:
 
-There is no mechanism in the tariff to express the fact that a country should be added to a quota in response to another quota exhausting – and this is hence handled on a case-by-case basis manually.
+* the country is added to the 'all countries' quota for Quarter 4
+* traders can claim against the 'all countries' volume
 
-### Volume carry-over
+There is no maximum volume they can draw out of the remaining balance.
 
-Any remaining volume left in quota pots in Q3 is automatically added on to quota volumes in Q4 (this is handled by downstream border systems and so doesn't require changes to tariff data).
+There is no mechanism in the Tariff to show that a country should be added to a quota in response to another quota running out. This is done manually on a case by case basis.
+
+### How leftover quota volume is carried over
+
+Any volume left in quota pots in Quarter 3 is automatically added on to quota volumes in Quarter 4. This is handled by border systems and   no change in tariff data is needed.
 
 
-## Data anatomy
-This diagram shows a slightly simplified example of a commodity that is subject to steel safeguards. The key features of this example hypothetical category are:
+## How the data is structured
 
-* India is exempt from the category – and is therefore excluded from both the safeguard measure and quota.
-* Turkey is a big exporter – it receives its own quota and is exempt from the "all countries" quota.
-* There is only one commodity – bigger categories will have more than one and all will link to the same quotas.
-
-The quota definitions are not shown but would as discussed span a single quarter of the year. The measures are valid for as long as the same quota order number is in use. The safeguard measure does not have an end date.
+This following diagram shows an example of a commodity that is subject to steel safeguards. 
 
 ```dot
 graph "Steel safeguard anatomy" {
@@ -108,3 +109,9 @@ graph "Steel safeguard anatomy" {
     {rank=max; Commodity;}
 }
 ```
+
+The important features are:
+
+* India is exempt from the category - so it is excluded from both the safeguard measure and the quota
+* Turkey is a big exporter – it receives its own quota and is exempt from the 'all countries' quota
+* there is only one commodity – bigger categories will have more than one and all will link to the same quotas
