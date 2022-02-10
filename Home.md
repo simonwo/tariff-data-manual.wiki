@@ -1,4 +1,4 @@
-The **Tariff Data Manual** is the technical documentation and reference manual for the United Kingdom's Import and Export Tariff data.
+The Tariff Data Manual is the technical documentation and reference manual for the United Kingdom's Import and Export Tariff data.
 
 This manual contains documentation on both low-level data structures and the high-level combinations of them used to represent tariff policy.
 
