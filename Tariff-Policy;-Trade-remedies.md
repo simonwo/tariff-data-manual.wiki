@@ -2,7 +2,7 @@
 
 ## What a trade remedy is
 
-A trade remedy is a trade policy tool. It allows the UK to take action against unfair trade practises by overseas countries or businesses.
+A trade remedy is a trade policy tool. It allows the UK to take action against unfair trade practices by overseas countries or businesses.
  
 The [Trade Remedies Authority (TRA)](https://www.gov.uk/government/organisations/trade-remedies-authority/about) investigates whether new trade remedies are needed. It is an arm’s length body of the Department for International Trade.
 
