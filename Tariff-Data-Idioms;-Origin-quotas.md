@@ -1,20 +1,24 @@
-Origin quotas are preferential quotas that relax the rules of origin for a commodity up to a specified import volume. A certificate condition is often attached to the quota for this purpose, and the rate is the same as the non-quota preference. They are sometimes called _derogations_.
+## What origin quotas are
 
-## Example of an origin quota
+Origin quotas are sometimes called derogations. 
 
-In the [EU-South Korea trade agreement](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2011:127:1344:1414:EN:PDF), there is a rule of origin:
+They allow specific quantities of some goods to get preferential tariff treatment. 
+
+The goods must meet certain conditions. For example, a trader must prove the origin of the goods. Read [about rules of origin](https://www.gov.uk/guidance/check-your-goods-meet-the-rules-of-origin) on GOV.UK.
+
+The following table shows an example of a rule of origin in the [EU-South Korea trade agreement](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2011:127:1344:1414:EN:PDF).
 
 | HS heading | Description of product | Working or processing, carried out on non-originating materials, which confers originating status |
 |:-:|:-:|:-:|
 | 2402 | Cigars, cheroots, cigarillos and ciga­rettes, of tobacco or of tobacco substitutes | Manufacture in which at least 70% by weight of the unmanufactured tobacco or tobacco refuse of heading 2401 used is originating |
 
-And there is also an origin quota:
+The following table shows there is also an origin quota in the EU-South Korea trade agreement.
 
 | HS heading | Description of product | Working or processing, carried out on non-originating materials, which confers originating status | Annual quota for exports from Korea into the EU |
 |:-:|:-:|:-:|:-:|
 | 2402 20 | Cigarettes containing tobacco | Manufacture from materials of any heading, except that of the product | Annual quota of 250 Metric tons |
 
-## Anatomy of an origin quota
+## How origin quotas are structured
 
 ```dot
 graph g {
@@ -42,13 +46,15 @@ Commodity2 [label="Commodity"]
 }
 ```
 
-An origin quota is composed of a quota associated with a number of commodities via measures. The quota is just a normal first-come first-served quota and as usual requires a quota order number beginning 05.
+An origin quota consists of a quota associated with some commodities via measures. The quota is a first come, first serve quota. As usual, it requires a quota order number beginning 05.
 
-What is different about an origin quota is that the measures associated with the quota each have a measure condition that require the use of a certificate. The certificate should be of type U (Proof of origin) and should contain text that specifies that part of the trade agreement legal text that mentions the origin quota.
+The measures associated with the quota each have a measure condition that requires the use of a certificate. 
 
-The condition code for the measure condition is type Q (import due to a special license). The measure conditions are set up as:
+The certificate should be of type U (proof of origin). It must describe the specific part of the trade agreement that mentions the origin quota.
 
-**Q: Presentation of an endorsed certificate/licence**
+The condition code for the measure condition is type Q (import due to a special licence). The following table shows how measure conditions are set up.
+
+Q: Presentation of an endorsed certificate/licence
 
 | Document code | Requirement | Action                   |
 |:-:|:-:|:-:|
@@ -66,11 +72,16 @@ In the [trade agreement with the EU](https://assets.publishing.service.gov.uk/go
 |         | Of tuna, skipjack or other fish of the    genus    Euthynnus    (excl. whole or in pieces) | CC | 4,000 tonnes | 4,000 tonnes |
 |         | Of other fish | - | - | - |
 
-Heading 1604.14 (a.k.a commodity code `1604 14 00 00`) specifies an annual volume of 3,000 tonnes. Heading 1604.20 does not have a quota specified against the code itself, and most importantly nothing is specified against its subdivision "of other fish". The quota therefore only applies to the one child "… of the Euthynnus genus". This corresponds to commodity code `1604 20 70 00` in the current nomenclature.
+1604.14 (or commodity code 1604 14 00 00) specifies an annual volume of 3,000 tonnes. 
+ 
+1604.20 does not have a quota specified against the code itself, and nothing is specified against its subdivision “of other fish”. So, the quota only applies to the one child 'of the Euthynnus genus'. This corresponds to commodity code 1604 20 70 00 in the current nomenclature.
 
-As the two quotas are independent (trades from one does not remove volume from the other) and because they have different volumes, two different quota order numbers are needed. As the origin quotas are defined in the same table they can use a certificate with the same description.
+Two different quota order numbers are needed because: 
 
-This results in the following tariff data objects:
+* the 2 quotas are independent - trades from one do not remove volume from the other
+* the 2 quotas have different volumes
+
+As the origin quotas are defined in the same table they can use a certificate with the same description. This results in the following tariff data objects:
 
 ```dot
 graph "EU Tuna Origin quota anatomy" {
