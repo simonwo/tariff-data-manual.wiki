@@ -44,11 +44,9 @@ Read [about autonomous quotas (ATQs)](https://www.gov.uk/guidance/duty-suspensio
  
 ### Origin quotas
  
-About 25% of quotas are origin quotas.
+Origin quotas allow specific quantities of some goods to get preferential tariff treatment. The goods must meet certain conditions. 
  
-Origin quotas allow specific quantities of some goods to get preferential tariff treatment. 
- 
-The goods must meet certain conditions. For example, a trader must prove the origin of the goods. Read [about rules of origin](https://www.gov.uk/guidance/check-your-goods-meet-the-rules-of-origin) on GOV.UK.
+Read more [about origin quotas](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-idioms/origin-quotas.html#origin-quotas).
  
 ### Safeguard quotas
  
