@@ -13,7 +13,7 @@ Read guidance on [how the government monitors imports into the UK](https://www.g
 
 Controlled goods are regulated through a system of export licensing.
 
-The Export Control Joint Unit (ECJU) is responsible for the exporting control and licensing of these items.
+The Export Control Joint Unit (ECJU) is responsible for the export control and licensing of these items.
 
 Read [guidance on the export of controlled goods](https://www.gov.uk/guidance/exporting-controlled-goods-after-eu-exit) on GOV.UK
 
