@@ -6,7 +6,7 @@ Unilateral preferences are tariff concessions given by developed countries to de
  
 The UK does this under the UK Generalised Scheme of Preferences (GSP).
  
-Eligible countries can pay less or no duties on some goods they import under the UK GSP.
+Eligible countries can pay less or no duties on some goods they export to the UK under the UK GSP.
  
 Read more [about GSP](https://www.gov.uk/government/publications/trading-with-developing-nations) on GOV.UK. 
 
