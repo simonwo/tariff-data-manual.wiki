@@ -19,7 +19,7 @@ The measure type series stores extra information about the measure type and its 
 The measure type series allows more than one way of overlaying measure types and duties via combination and exclusion. 
 
 
-## Measure types series - measure type combination field
+## Measure type combinations
 
 The measure type combination field determines how many measure types of a given type series can be applied on a trader’s declaration at any time to the same context.
 
