@@ -1,133 +1,84 @@
 # Measure types
 
-> Measure types indicate the reasons or contexts for rates and conditions, and they also indicate rules that the measure types’ measures must comply with, for example, quota measure types require that their measures have a quota order number defined. 
+## What measure types are
 
-## Introduction to measure types
-### Structure of measure types
+Measure types tell border systems how to execute an action, such as charge a duty. 
 
-* Each measure belongs to exactly one measure type. The measure types describe to the border systems how to execute some kind of action on the trade in question (e.g. charge a duty / require a document).
-* While the data associated with a measure type is a pretty good explainer of what the measure is intended to do, there is a significant amount of work to be done by HMRC to make the measure behave as intended.
+The data associated with a measure type explains what the measure is intended to do. 
 
-<%= warning_text('It is not enough to create a new measure type and expect it to just work.') %>
+On top of that, HMRC carries out a significant amount of work to make measures behave as intended.
 
-* This is even more important when one considers the continuing role that CHIEF will play during the dual running of the two border systems - CHIEF is unable to extend its measure type capability without programming: at least CDS can be configured to extend its measure type list.
-* Any changes to measures, additions of new measures will need to be agreed by HMRC in advance – their function cannot fully be described in Taric: see anomaly of measure type 696 (used in steel safeguards) below.
-
-```xml
- <xs:element name="measure.type" substitutionGroup="abstract.record">
-    <xs:complexType>
-      <xs:sequence>
-        <xs:element name="measure.type.id" type="MeasureTypeId"/>
-        <xs:element name="validity.start.date" type="Date"/>
-        <xs:element name="validity.end.date" type="Date" minOccurs="0"/>
-        <xs:element name="trade.movement.code" type="TradeMovementCode"/>
-        <xs:element name="priority.code" type="PriorityCode"/>
-        <xs:element name="measure.component.applicable.code" type="MeasurementUnitApplicabilityCode"/>
-        <xs:element name="origin.dest.code" type="OriginCode"/>
-        <xs:element name="order.number.capture.code" type="OrderNumberCaptureCode"/>
-        <xs:element name="measure.explosion.level" type="MeasureExplosionLevel"/>
-        <xs:element name="measure.type.series.id" type="MeasureTypeSeriesId"/>
-      </xs:sequence>
-    </xs:complexType>
-  </xs:element>
-  <xs:element name="measure.type.description" substitutionGroup="abstract.record">
-    <xs:complexType>
-      <xs:sequence>
-        <xs:element name="measure.type.id" type="MeasureTypeId"/>
-        <xs:element name="language.id" type="LanguageId"/>
-        <xs:element name="description" type="ShortDescription" minOccurs="0"/>
-      </xs:sequence>
-    </xs:complexType>
-  </xs:element>
-```
-
-### Regulation groups, measure types and Box 36 of the SAD form
-
-* In the regulation training manual, we mentioned the need for regulations to be assigned to the right regulation groups, because of the correlation required between the regulation group and what the trader enters in Box 36 on the SAD form.
-* Well the measure type falls into the same bracket – the measure types have to be actively correlated to regulation group IDs by HMRC in CDS.
-* Therefore, HMRC need to be involved in measure type creation.
-
-![image](https://user-images.githubusercontent.com/61055197/93358894-ef4f5700-f839-11ea-9d85-75627fd21dd3.png)
-
+Any changes to measures or additions of new measures must be agreed by HMRC in advance. Measure types must be actively correlated to regulation group IDs by HMRC in CDS.
 
 ## Measure type series
 
-* Each measure is associated with a single measure type.
-* Each measure type is in turn associated with a single measure type series, in which additional properties of the measure type and its behaviour are stored, and the application logic for the measure types is sequenced.
-* The measure type series are put in place to permit multiple means of overlaying measure types (and hence duties) via combination and exclusion.
-* If modifying measure types were considered dangerous, then modifying measure type series is much more dangerous – it is highly recommended that any work that DIT to represent measure types series is to present a read-only view: there should be no capability to manage the measure type series, as the impact is potentially so damaging.
+Each [measure](https://uktrade.github.io/tariff-data-manual/documentation/tariff-data-structures/measures.html#measures) belongs to a single measure type. In turn, each measure type belongs to a single measure type series. 
 
-```xml
-  <xs:element name="measure.type.series" substitutionGroup="abstract.record">
-    <xs:complexType>
-      <xs:sequence>
-        <xs:element name="measure.type.series.id" type="MeasureTypeSeriesId"/>
-        <xs:element name="validity.start.date" type="Date"/>
-        <xs:element name="validity.end.date" type="Date" minOccurs="0"/>
-        <xs:element name="measure.type.combination" type="MeasureTypeCombination"/>
-      </xs:sequence>
-    </xs:complexType>
-  </xs:element>
-  <xs:element name="measure.type.series.description" substitutionGroup="abstract.record">
-    <xs:complexType>
-      <xs:sequence>
-        <xs:element name="measure.type.series.id" type="MeasureTypeSeriesId"/>
-        <xs:element name="language.id" type="LanguageId"/>
-        <xs:element name="description" type="ShortDescription" minOccurs="0"/>
-      </xs:sequence>
-    </xs:complexType>
-  </xs:element>
-```
+The measure type series stores extra information about the measure type and its behaviour. 
+
+The measure type series allows more than one way of overlaying measure types and duties via combination and exclusion. 
+
 
 ## Measure types series - measure type combination field
 
-* The measure type combination field determines how many measure types of a given type series can be applied on a trader’s declaration at any given time to the same context.
-* There are just two valid options:
+The measure type combination field determines how many measure types of a given type series can be applied on a trader’s declaration at any time to the same context.
+
+There are 2 options:
+
 
 |     Option    |     Description    |
 |-|-|
 |     0    |     Only   1 measure at export and 1 at import from the series    |
 |     1    |     All   measure types in the series to be considered    |
 
-_What this does not mean_
+If the measure type combination is set to 0, it means a trader can only take advantage of one measure type from any given series.
 
-* If measure type combination is set to 0, this does not mean that Tariff managers can only set up a single measure type from each measure types series in the same context.
+It does not mean tariff managers can only set up a single measure type from each measure type series in the same context.
 
-_What this does mean_
+For example, the commodities 8802110010, 8802120010, 8802200010, 8802300010 and 8802400010 have 103 (Third country duty) and 105 (Non-preferential duty under end-use) applied to the same context.
 
-* This does mean that a trader can only take advantage of one measure types from any given series (if combination set to 0).
+It is possible for a trade agreement to feature both a tariff preference and a preferential quota on the same context (commodity code). A trader can only select one of these.
 
-For example:
+The measure type series identifies how different measures are applied alongside each other or overlaid. You cannot apply more than one measure from the same series, but more than one measure from different series can be overlaid. 
 
-* These commodities (8802110010, 8802120010, 8802200010, 8802300010, 8802400010) all have both 103 (Third country duty) and 105 (Non-preferential duty under end-use) applied to the same context1.
-* It is quite possible for a trade agreement to feature both a tariff preference and a preferential quota on the same context (commodity code), but the trader can only call on one of these, not both.
-* The measure type series identifies how different measures are applied alongside or overlaid.
-* For example, you cannot apply multiple measures from the same series (the trader must choose), but multiple measures from different series can be overlaid.
-* Hence, anti-dumping duties (series D) are overlaid on top of MFN duties (series C) - the to coexist, are additive and do not require selection by the trader.
+For example, anti-dumping duties (series D) are overlaid on top of MFN duties (series C). The 2 co-exist, are additive and the trader does not need to choose one. 
+
 
 ## Existing measure type series
 
+The following table shows how TARIC-based border systems apply the measures that DIT has supplied.
+
+The alphabetical sequence of measure type series is the sequence in which CDS will look to implement the measures.
+
 ![image](https://user-images.githubusercontent.com/61055197/93360440-91bc0a00-f83b-11ea-8b5b-63b74d190a34.png)
 
-* This table is important in understanding how Taric-based border systems apply the measures that DIT has supplied.
-* Firstly, the sequence matters – the alphabetical sequence of measure types series is the sequence in which CDS will look to implement the measures.
-* Therefore, any complete prohibitions are dealt with first, via measures of type series A (Importation and/or exportation prohibited). If there is a complete prohibition that applies to the specific circumstances of the trade (e.g. the combination of commodity and origin), then that’s that – the trade cannot continue – working out anything else / checking certificates etc is of zero value.
-* If there is no complete prohibition on the trade, then the next step is to work out if the trader has the necessary conditions in place, including certification or licensing, to allow the trade to pass (type series B). Again, if the necessary documentation or other conditions are not met, there calculating the import duty is somewhat academic.
-* These two measure type series apply equally to imports / exports.
+Any complete prohibitions are dealt with first. These are dealt with via measures of type series A (Importation and/or exportation prohibited). If there is a complete prohibition that applies to the specific circumstances of the trade, such as the combination of commodity and origin, the trade cannot continue. 
 
-![image](https://user-images.githubusercontent.com/61055197/93360562-b617e680-f83b-11ea-9bbc-c82c043b8db9.png)
+If there is no complete prohibition on the trade, the second step is to work out if the trader has the necessary conditions in place, such as certification or licensing, to allow the trade to pass (type series B). 
 
-Thirdly, after application of the prohibitions and restrictions, measure type series C is checked (applicable duty)
+These 2 measure type series apply equally to imports and exports.
 
-* Series C contains the MFN duties, tariff preferences, all the quotas and all the suspensions – the trader picks one (actively)
-* Series D contains the anti-dumping and anti-subsidy duties – of these, if there are multiple that apply to a given context (for example both an anti-subsidy and anti-dumping duty on the same code for the same company), then they both apply: the trader does not get to choose the lower.
-* Series E and F contain Meursing duties, then we get to …
-* Series J is the countervailing charge series (officially) – the countervailing charge measure in this group is no longer used (since 2005), leaving just 695 (additional duties) and 696 (additional duties (safeguard)). Safeguards are the exception that prove the rule with regard to applicability duties according to measure type series sequence – this is discussed on the following pages.
-* Series M features measure types associated with agricultural safeguards, not duties (e.g. the SIV, Unit price)
-* Skipping N and O (non-duty-related), the next duty-bearing series are VAT and excise (series P and Q), which are applied over and above import duties.
-* Finally, series S contains the additional duties required by the agricultural safeguards re: chicken and other poultry goods, which are applied over and above any standard duty from series C.
+Thirdly, after application of the prohibitions and restrictions, measure type series C is checked (applicable duty).
 
-## Measure types per measure type series
+Series C contains the MFN duties, tariff preferences, all the quotas and all the suspensions. The trader must select one.  
+
+Series D contains the anti-dumping and anti-subsidy duties. Of these, if more than one applies to a given context, then both apply. For example both an anti-subsidy and anti-dumping duty on the same code for the same company. The trader does not get to choose the lower.
+
+Series E and F contain Meursing duties.
+
+Series J is the countervailing charge series. The countervailing charge measure in this group is no longer used. This leaves 695 (additional duties) and 696 (additional duties (safeguard)). .
+
+Series M features measure types associated with agricultural safeguards, not duties. For example, the standard import value and unit price.
+
+N and O are not duty related. The next duty-bearing series are VAT and excise (series P and Q), which are applied over and above import duties.
+
+Series S contains the additional duties required by agricultural safeguards in relation to chicken and other poultry goods. These are applied over and above any standard duty from series C.
+
+
+### Measure types per measure type series
+
+The following table illustrates the measure types (per measure series) that have not been end-dated. 
+
 
 |     Series    |     Description    |     Measures    |     #    |
 |-|-|-|-|
@@ -145,30 +96,18 @@ Thirdly, after application of the prohibitions and restrictions, measure type se
 |     Q    |     Excises   (HMRC responsibility)    |     306, DAA, DAB, DAC, DAE, DAI,   DBA, DBB, DBC, DBE, DBI, DCA, DCC, DCE, DCH, DDA, DDB, DDC, DDD, DDE, DDF,   DDG, DDJ, DEA, DFA, DFB, DFC, DGC, DHA, DHC, DHE, EAA, EAE, EBA, EBB, EBE,   EBJ, EDA, EDB, EDE, EDJ, EEA, EEF, EFA, EFJ, EGA, EGB, EGJ, EHI, EIA, EIB,   EIC, EID, EIE, EIJ, EXA, EXB, EXC, EXD, FAA, FAE, FAI, FBC, FBG, LAA, LAE,   LBA, LBB, LBE, LBJ, LDA, LEA, LEF, LFA, LGJ    |     ♾    |
 |     S    |     Supplementary   amount    |     651, 652, 653, 654,   655, 656, 657, 658    |     4    |
 
-This table illustrates, per measure series, the measure types that have not been actively end-dated. Bold indicates measures for which there is at last one measure in Jan 2020 (plus the provisional anti-dumping and countervailing duties, which happen to have no measures currently, but remain active). 
 
-## Context - what does this mean?
+### Measure type 696
 
-* First thing to say – this is a useful term invented by the project team: it is not a Taric term, but is a handy short hand for what it actually means
-* Here is a Taric sentence that helps to explain context: this is taken from Taric Business Processing rule ME1:
+Measure type 696 is the measure used to impose safeguards on imports of steel from many countries around the world. 
 
-> The combination of measure type, geographical area, goods nomenclature item id, additional code type, additional code, order number, reduction indicator and start date must be unique.
+Safeguards are made up of 2 elements: 
 
-* No two measures that match on all of these fields can coexist – according to this rule, if just one field differs, then a second measure can be inserted.
-* In fact, the stated rule is not as strict as reality – if there is any crossover of period of application (start & end dates), then the measures will clash.
-* In addition – conflict checking must also apply all the way up and down a commodity code hierarchy – this is explained below in the pages re: ME32
-
-![image](https://user-images.githubusercontent.com/61055197/93361439-c9778180-f83c-11ea-9091-fdbff7079021.png)
-
-## The measure type 696 anomaly
-
-* Measure type 696 is the measure used to impose safeguards on imports of steel from multiple countries around the world, in an attempt to stabilise the flow of steel goods coming into the Union as a result of the USA’s imposition of similar safeguards: the upset to world trade flows caused such a glut of cheep steel to land on EU shores, that the EU had no option other than to follow suit.
-* Safeguards are made up of two elements: a 25% safeguard additional duty, and a non-preferential quota, which essentially waives the safeguard.
+* a 25% safeguard additional duty
+* a non-preferential quota, which waives the safeguard
 
 ![image](https://user-images.githubusercontent.com/61055197/93361731-18bdb200-f83d-11ea-8013-adb5c1cd7a11.png)
 
-* According to the additive rules of thumb re: measure type series, it is unclear by what mechanism the quota (type 122) can cancel out the additional duties (safeguard).
-* The understanding is that this must have been achieved via some custom configuration in the border systems.
 
 ## Measure type fields
 
@@ -186,45 +125,28 @@ This table illustrates, per measure series, the measure types that have not been
 |     measure.type.series.id    |     The ID of the series – single alphabetical character; acts   as foreign key into the measure type series table, where additional   properties that relate to the execution of the measure types is set.    |
 
 ## Logical view of measure types
-### Primary duty-bearing measures – logical layout
+
+### Primary duty-bearing measures
 
 ![image](https://user-images.githubusercontent.com/61055197/93370303-83c0b600-f848-11ea-97b1-5ee634e48173.png)
 
-### Trade remedy-related measures – logical layout
+### Measures relating to trade remedies
 
 ![image](https://user-images.githubusercontent.com/61055197/93370502-d306e680-f848-11ea-950b-9dc79f9ff894.png)
 
-### SAD guidance & credibility checks, monitoring
+### SAD guidance, credibility checks and monitoring
 
 ![image](https://user-images.githubusercontent.com/61055197/93370858-5de7e100-f849-11ea-8cb8-a11d1e854f19.png)
 
-## Agri measures
+### Agricultural measures
 
 ![image](https://user-images.githubusercontent.com/61055197/93370873-62ac9500-f849-11ea-86d0-177fb380055d.png)
 
 ![image](https://user-images.githubusercontent.com/61055197/93370899-693b0c80-f849-11ea-917c-b1fd3d7d6f57.png)
 
-## Why there are so many import control measures … ME32
+## Measure types and additional codes
 
-> "There may be no overlap in time with other measure occurrences with a goods code in the same nomenclature hierarchy which references the same measure type, geo area, order number, additional code and reduction indicator. This rule is not applicable for Meursing additional codes."
-
-## Jams, fruit jellies, marmalades …
-
-![image](https://user-images.githubusercontent.com/61055197/93370932-75bf6500-f849-11ea-8b78-860bc4d152b1.png)
-
-* As a tariff manager, I have been asked to create a new measure for ERGA OMNES of type “Import control” at level 4 “with a sugar content exceeding 30% by weight” – 
-* There is already a measure of type “Import control” at level 8 “Fruit purees obtained by sieving then brought to the boil in a vacuum, the texture and chemical composition of which have not been changed by the heat treatment”
-* ME32 says no
-* I can either rejig the measures in the entire hierarchy to suit to new measure OR …
-* I can invent a new measure type “Import control for sieved fruit puree” … which is what the EU has done, and which we will also need to do in the future.
-
-## Relationship of measure types to additional code types
-
-* Relationship of measure types to additional code types
-* The joining table additional_code_type_measure_types has been created to manage the limitations as to which additional codes can be applied to which measure types.
-* It is not the case that additional codes can be assigned to measures of all types – these relationships have to be curated
-* The Northern Ireland protocol is looking to bring in a revolutionary way of managing commodity codes, which may see UK commodity codes being represented as additional codes – if this is the case, then the case for this tool grows.
-* Lists of all existing relationships of the following page.
+Additional codes cannot be assigned to measures of all types. The following table titled 'additional code type measure types' manages the limitations of which additional codes can be applied to which measure types. 
 
 ```dbml
 Table "Measure Types" {
@@ -258,19 +180,16 @@ Table "Additional Code Types" {
 Ref: "Additional Code Type Measure Types".measure_type_id > "Measure Types".measure_type_id
 Ref: "Additional Code Type Measure Types".additional_code_type_id > "Additional Code Types".additional_code_type_id
 ```
-
-## Additional codes cannot be applied universally …
-
-There is an additional many to many table within the tariff database that determines which additional code types can be used against which measure types. Currently there are 74 permutations of additional codes against measure types: there is little surprising about the alignment – e.g. you can only assign additional codes of type 8, A, B or C to measure types that are associated with Trade Remedies.
+There is an extra table in the Tariff database that determines which additional code types can be used against which measure types. 
 
 ![image](https://user-images.githubusercontent.com/61055197/93374350-7eff0080-f84e-11ea-93cc-10957a58d5bf.png)
 
 
-## Data structures
+## How the data is structured
 
 ![image](https://user-images.githubusercontent.com/61055197/93372048-3e51b800-f84b-11ea-94e1-7beaaf87f04c.png)
 
 
-## Key business rules
+## Business rules
 
-Business rules for measure types can be found in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/measures.html).
+Read the business rules for measure types in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/measures.html).
