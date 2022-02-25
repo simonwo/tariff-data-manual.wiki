@@ -16,7 +16,7 @@ Read more about the [goods that traders can get Authorised Use relief for](https
 
 The EU refers to Authorised Use as 'end use relief'.
 
-## How to find a commodity code which is for Authorised Use
+## Finding an Authorised Use commodity code
 
 A small proportion of the total number of commodity codes are for Authorised Use only. 
 
