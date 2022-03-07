@@ -134,6 +134,40 @@ The following table shows the pairs of action codes that always go together.
 |    14   is paired with 34     |    The   exemption / reduction of the anti-dumping duty is not applicable / Apply   exemption / reduction of the anti-dumping duty    |
 |    16   is paired with 36     |    Export   refund not applicable / Apply export refund                                                                               |
 
+## How conditions are used
+
+Conditions on a measure are generally set up into a few separate configurations, documented by this flow diagram:
+```dot
+digraph "Conditions" {
+  node [shape=rect]
+
+  q_cert_change [label="Does the duty rate change\ndepending on use of a certificate?"]
+  q_one_duty [label="Does every certificate or exemption\napply the same duty?"]
+  a_use_measure_duty [label="Set the single duty on the measure.\nUse action 'Apply mentioned duty' on certificates/exemptions."]
+  a_use_condition_duty [label="Do not set a duty on the measure.\nUse action 'Apply the amount of the action' and\nset duty individually for each certificate or price."]
+  q_negative_case [label="Does a different duty apply\nif no certificate is supplied or for lowest reference price?"]
+  a_set_negative_duty [label="Use action 'Apply the amount of the action' and\nset duty to be applied."]
+  a_measure_not_applicable [label="Use action 'Measure not applicable' for negative case."]
+  a_import_export [label="Do not set any duties.\nUse action 'import/export allowed' for each certificate or exemption.\nUse action 'import/export not allowed' for negative case."]
+  q_reference_price [label="Does the duty change depending on\nthe price of the imported goods?"]
+  q_import_export [label="Is the trade prevented if a\ncertificate or exemption is not supplied?"]
+  a_no_condition_required [label="Conditions aren't required for this measure"]
+
+  q_cert_change -> q_one_duty [label="Yes"]
+  q_cert_change -> q_import_export [label="No"]
+  q_one_duty -> a_use_measure_duty [label="Yes"]
+  q_one_duty -> a_use_condition_duty [label="No"]
+  a_use_measure_duty -> q_negative_case
+  a_use_condition_duty -> q_negative_case
+  q_negative_case -> a_measure_not_applicable [label="No"]
+  q_negative_case -> a_set_negative_duty [label="Yes"]
+  q_import_export -> a_import_export [label="Yes"]
+  q_import_export -> q_reference_price [label="No"]
+  q_reference_price -> a_use_condition_duty [label="Yes"]
+  q_reference_price -> a_no_condition_required [label="No"]
+}
+```
+
 ## Grouping condition codes
  
 Conditions are grouped together according to their condition code. 
