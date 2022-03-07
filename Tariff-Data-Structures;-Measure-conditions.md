@@ -137,6 +137,7 @@ The following table shows the pairs of action codes that always go together.
 ## How conditions are used
 
 Conditions on a measure are generally set up into a few separate configurations, documented by this flow diagram:
+
 ```dot
 digraph "Conditions" {
   node [shape=rect]
