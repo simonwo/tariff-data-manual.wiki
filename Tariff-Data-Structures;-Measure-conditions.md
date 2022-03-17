@@ -14,18 +14,35 @@ The following diagrams illustrate the primary data fields associated with a meas
 
 ```dbml
 Table "Measure Conditions" {
-  measure_condition_sid int [pk]
-  measure_sid int [fk]
-  condition_code varchar(255)
-  component_sequence_number int
-  condition_duty_amount float [null]
-  condition_monetary_unit_code varchar(3) [fk, null]
-  condition_measurement_unit_code varchar(3) [fk, null]
-  condition_meausrement_unit_qualifier_code varchar(1) [fk, null]
-  action_code varchar(255) [fk]
-  certificate_type_code varchar(1) [fk, null]
-  certificate_code varchar(3) [fk, null]
+  measure.condition.sid int [pk]
+  measure.sid int [fk]
+  condition.code varchar(1)
+  component.sequence.number int [note: "The sequence in which the conditions are to be listed – is most important with sequentially listed condition types, such as V (Entry Price System). Note that the sequence starts from 1 for each condition code (so that to get final order, sort both by condition code and component sequence number)"]
+  condition.duty.amount float [null] [note: "Requirement: used to store a trigger price or volume"]
+  condition.monetary.unit.code varchar(3) [fk, null, note: "Requirement: used to store a trigger price or volume"]
+  condition.measurement.unit.code varchar(3) [fk, null, note: "Requirement: used to store a trigger price or volume"]
+  condition.meausrement.unit.qualifier.code varchar(1) [fk, null, note: "Requirement: used to store a trigger price or volume"]
+  action.code varchar(2) [fk]
+  certificate.type.code varchar(1) [fk, null, note: "Requirement: used to store a document to be provided"]
+  certificate.code varchar(3) [fk, null, note: "Requirement: used to store a document to be provided"]
 }
+
+Table "Measures" {
+  measure.sid int [pk]
+}
+
+Ref: "Measure Conditions"."measure.sid" > "Measures"."measure.sid"
+
+Table "Measure Condition Components" {
+  measure.condition.sid int [pk, fk]
+  duty.expression.id int [pk, fk]
+  duty.amount float [null, note: "Action: used to store a duty to be applied"]
+  monetary.unit.code varchar(3) [fk, null, note: "Action: used to store a duty to be applied"]
+  measurement.unit.code varchar(3) [fk, null, note: "Action: used to store a duty to be applied"]
+  meausrement.unit.qualifier.code varchar(1) [fk, null, note: "Action: used to store a duty to be applied"]
+}
+
+Ref: "Measure Condition Components"."measure.condition.sid" > "Measure Conditions"."measure.condition.sid"
 ```
 
 |    Field                                                 |    Data type                       |    Description                                                                                                                                                     |
