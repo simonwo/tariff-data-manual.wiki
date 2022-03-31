@@ -1,6 +1,6 @@
 # Validity dates
 
-> Validity dates show when tariff elements, such as measures, are live.
+Validity dates show when tariff elements, such as measures, are live.
 
 Most elements use a pair of validity dates. The element is live between the validity start date and validity end date.
 
