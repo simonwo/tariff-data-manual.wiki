@@ -50,7 +50,27 @@ The following table shows how TARIC-based border systems apply the measures that
 
 The alphabetical sequence of measure type series is the sequence in which CDS will look to implement the measures.
 
-![image](https://user-images.githubusercontent.com/61055197/93360440-91bc0a00-f83b-11ea-8b5b-63b74d190a34.png)
+| ID | Measure type combination | Description                                                             |
+|----|--------------------------|-------------------------------------------------------------------------|
+| A  | 0                        | Importation and/or exportation prohibited                               |
+| B  | 1                        | Entry into free circulation or exportation subject to conditions        |
+| C  | 0                        | Applicable duty                                                         |
+| D  | 1                        | Anti-dumping or countervailing duties                                   |
+| E  | 0                        | Levies, export refunds and other agricultural amounts                   |
+| F  | 0                        | Additional duty on sugar, flour                                         |
+| G  | 0                        | Monetary compensatory amount                                            |
+| H  | 0                        | Accession compensatory amount                                           |
+| J  | 1                        | Countervailing charge                                                   |
+| K  | 0                        | Reference price                                                         |
+| L  | 0                        | Complementary trade mechanism                                           |
+| M  | 0                        | Unit price, standard import value, representative price (poultry/sugar) |
+| N  | 1                        | Posterior surveillance                                                  |
+| o  | 0                        | Supplementary unit                                                      |
+| P  | 0                        | VAT                                                                     |
+| Q  | 0                        | Excises                                                                 |
+| R  | 0                        | Provisional exclusion                                                   |
+| S  | 0                        | Supplementary amount                                                    |
+| Z  | 0                        | Archived measure type                                                   |
 
 Any complete prohibitions are dealt with first. These are dealt with via measures of type series A (Importation and/or exportation prohibited). If there is a complete prohibition that applies to the specific circumstances of the trade, such as the combination of commodity and origin, the trade cannot continue. 
 
