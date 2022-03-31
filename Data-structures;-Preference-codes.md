@@ -38,7 +38,7 @@ Table "Preference Codes" {
 Table "Preference Code Mappings" {
   sid bigint [pk]
   preference_code_sid char(3)
-  choice_of_types bool [note: "True when any of the attached measure types can be present, False when all of the attached measure types must be present."]
+  choice_of_types bool
 }
 
 Ref: "Preference Code Mappings".preference_code_sid > "Preference Codes".sid
