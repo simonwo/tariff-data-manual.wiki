@@ -12,7 +12,7 @@ Validity start and end dates are inclusive. This means the element is live from 
  
 An element with the same start and end date is live for one day.
  
-## Putting validity end dates on measures
+## Ending validity of measures
  
 There are 4 ways to end-date a measure:
 
@@ -23,10 +23,8 @@ There are 4 ways to end-date a measure:
 
 In the UK Tariff, we do not use regulation end dates. Validity end dates are added to the measure explicitly (as per point 1).
  
-## Validity dates on measure descriptions
+## Validity dates on descriptions
  
-There must always be one live description on a measure description. 
+Footnotes, certificates, additional codes and geographical areas all have descriptions which can change over time. There must always be only one description valid at any time.
  
-Measure descriptions do not have end dates.
- 
-The description is live until the start date of the next description is recorded.
+For this reason, descriptions do not have end dates and only have a start date. The description is live until the start date of the next description, or indefinitely if there are future descriptions.
