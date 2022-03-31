@@ -1,8 +1,6 @@
-# Measure generating regulations
-
 Every measure entered into the tariff database must be associated with a regulation. 
 
-This is so there's a ‘legal base’ for all tariff and regulatory activity. Without this, measures cannot be traced back to why they were created. 
+This is so there's a 'legal base' for all tariff and regulatory activity. Without this, measures cannot be traced back to why they were created. 
 
 The need for a regulation is built into the schema for TARIC files. It is a mandatory field for the measure table.
 
@@ -43,54 +41,52 @@ Each regulation may have any number of measures associated with it. Every measur
 
 A base regulation introduces new tariff and commercial measures. They do not originate from, or depend on, other regulations. Unless they are suspended, base regulations are valid from their entry into force to their end, or they can be open-ended. 
 
-Measures under these regulations have the same validity, unless they are specifically suspended.
+Measures under these regulations have the same validity, unless they are given explicit, earlier end-dates.
+
+### In the UK Tariff
+
+The UK Tariff from 2021 onwards only uses open-ended base regulations, and always specifies end dates on measures explicitly. It does not use other types of regulations (e.g. modification regulations as found in the EU Tariff).
 
 ## Grouping regulations 
 
-Every base regulation on the system refers to a single regulation group.
+Every base regulation refers to a single regulation group. 
 
-Regulation groups categorise regulations according to their purpose. 
-
-Tariff managers must select the correct regulation group. If they select the wrong group, associated measures may not work properly.
+Regulation groups categorise regulations according to their purpose. They also control what preference codes will be able to use the measure. If regulations are put into the wrong group, associated measures may not be usable by traders.
 
 
-|     Group    |     Proposed UK description                                    |
-|--------------|----------------------------------------------------------------|
-|     CIT      |     CITES                                                      |
-|     DNC      |     Third   country duties (MFNs)                              |
-|     DUM      |     Trade remedies (Anti-dumping and   anti-subsidy duties)    |
-|     FTA      |     FTA   (preferences and quotas)                             |
-|     KON      |     Non-preferential   quotas (WTO, ATQ and safeguards)        |
-|     MLA      |     Import   and export restrictions                           |
-|     PRF      |     Preferential   duties outside of FTAs                      |
-|     PRS      |     Import and export prohibitions                             |
-|     SPG      |     Generalised   system of preferences (GSP)                  |
-|     SUS      |     Tariff   suspensions and reliefs                           |
-|     TXC      |     Retaliatory   and safeguard duties                         |
-|     UTS      |     Supplementary   units                                      |
-|     VAU      |     Unit   price (SPV), standard import value (SIV)            |
+| Group | Description                                           |
+| ----- | ----------------------------------------------------- |
+| CIT   | CITES                                                 |
+| DNC   | Third country duties (MFNs)                           |
+| DUM   | Trade remedies (Anti-dumping and anti-subsidy duties) |
+| FTA   | FTA (preferences and quotas)                          |
+| KON   | Non-preferential quotas (WTO, ATQ and safeguards)     |
+| MLA   | Import and export restrictions                        |
+| PRF   | Preferential duties outside of FTAs                   |
+| PRS   | Import and export prohibitions                        |
+| SPG   | Generalised system of preferences (GSP)               |
+| SUS   | Tariff suspensions and reliefs                        |
+| TXC   | Retaliatory and safeguard duties                      |
+| UTS   | Supplementary units                                   |
+| VAU   | Unit price (SPV), standard import value (SIV)         |
+
 
 
 ## Draft regulations
+
+Sometimes it is necessary to send new policy to border systems before the legislation has been accepted by Parliament. In this case, a "draft regulation" is used.
  
-Draft regulations are unique in that they're live but the measures that are associated with them do not take effect. They have no executive power and will not show up as active measures in the border systems or in the UK tariff. 
+Draft regulations are identified by the prefix C in their regulation ID.
  
-Draft regulations are identified by the prefix C.
- 
-Draft regulations are useful for measures where the start date has not yet been decided but it's necessary to start data entry. 
+Draft regulations are useful for measures where the start date has not yet been decided but it's necessary to start data entry, or to get measures onto systems whilst legislation is being laid. Typically, draft regulations are replaced at a later date when the legislation has been laid.
  
 ### Sending draft regulations before they're approved
  
-Sometimes it is necessary to send new policy to border systems before the legislation has been accepted by Parliament. 
- 
-In this case, a draft regulation can be sent with a 'not approved' flag. 
- 
-None of the measures linked to a 'not approved' regulation will be active at the border. 
+A draft regulation can be sent with a 'not approved' flag. Unapproved draft regulations are unique in that the measures that are associated with them do not take effect. They have no executive power and will not show up as active measures in the border systems or in the UK tariff. 
  
 When the legislation is signed off by Parliament the regulation can be given an 'approved' flag. At this point, all the measures become live. 
  
 The following 2 rules apply:
  
-1. Only draft regulations can be 'not approved'. A draft regulation is any regulation with an ID that starts with C. Other types of regulations must always be 'approved'.
- 
+1. Only draft regulations can be 'not approved'. Other types of regulations must always be 'approved'.
 2. The approved flag can only be changed from 'not approved' to 'approved'. Once a regulation has been approved, it cannot be changed back. 
