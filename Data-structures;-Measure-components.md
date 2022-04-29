@@ -44,7 +44,7 @@ Duty expressions cannot be changed, appended or deleted.
 
 You cannot choose which of the grouped duty expressions to select. You must use 01 on all occasions for an ad valorem duty or specific duties unless there is a compound duty. If there's a compound duty, use 01 followed by 04. 
 
-For standard duty expressions (excluding [Meursing](https://uktrade.github.io/tariff-data-manual/documentation/tariff-policy/agricultural-instruments.html#meursing-code) and [supplementary units](https://uktrade.github.io/tariff-data-manual/documentation/tariff-policy/miscellaneous-measures.html#supplementary-units)) there's a specific duty for a set monetary unit. If there is no value, then it is an ad valorem duty. This is why the duty expression description is '% or amount'.
+For standard duty expressions (excluding [Meursing](https://uktrade.github.io/tariff-data-manual/documentation/trade-policies/agricultural-instruments.html#meursing-code) and [supplementary units](https://uktrade.github.io/tariff-data-manual/documentation/trade-policies/supplementary-units.html#supplementary-units)) there's a specific duty for a set monetary unit. If there is no value, then it is an ad valorem duty. This is why the duty expression description is '% or amount'.
 
 For a specified monetary unit, there must be a measurement unit. For a specified measurement unit, you can also apply a qualifier which is used to specify measurement units such as 'kg net weight' or 'kg gross weight'.
 
