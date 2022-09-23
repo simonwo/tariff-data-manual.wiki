@@ -79,7 +79,7 @@ The third pair of numbers in each commodity code (digits 5 and 6) show which HS 
 
 The EU refers to its tariff as the combined nomenclature (CN). 
 
-The fourth pair of numbers in every commodity code (digits 7 and 8) show the CN subheading. The CN subheading is a further development of the Harmonized System. It's used to classify goods when they are declared to customs in the EU.  his 8-digit nomenclature cannot be changed over a period of one year.
+The fourth pair of numbers in every commodity code (digits 7 and 8) show the CN subheading. The CN subheading is a further development of the Harmonized System. It's used to classify goods when they are declared to customs in the EU. This 8-digit nomenclature cannot be changed over a period of one year.
 
 ### The fifth pair of numbers: TARIC codes
 
