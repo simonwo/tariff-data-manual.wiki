@@ -216,7 +216,7 @@ Any entries made in these two quota origin-related tables must also be matched b
 
 Quota order number origins have start dates and end dates.
 
-Quota order number origins do not have start dates and end dates.
+Quota order number origin exclusions do not have start dates and end dates.
 
 If you want to alter the quota order number origin exclusions for a quota, and you do not want it to happen immediately, you cannot just add the exclusion to the origin: it will take effect immediately, which is almost certainly not the requirement. In this case, there are 2 options:
 
