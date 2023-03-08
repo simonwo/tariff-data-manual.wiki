@@ -166,7 +166,7 @@ digraph "Conditions" {
   q_negative_case [label="Does a different duty apply\nif no certificate is supplied or for lowest reference price?"]
   a_set_negative_duty [label="Use action 'Apply the amount of the action' and\nset duty to be applied."]
   a_measure_not_applicable [label="Use action 'Measure not applicable' for negative case."]
-  a_import_export [label="Do not set any duties.\nUse action 'import/export allowed' for each certificate or exemption.\nUse action 'import/export not allowed' for negative case."]
+  a_import_export [label="Do not set any duties on the measure.\nUse action 'import/export allowed' for each certificate or exemption.\nUse action 'import/export not allowed' for negative case."]
   q_reference_price [label="Does the duty change depending on\nthe price of the imported goods?"]
   q_import_export [label="Is the trade prevented if a\ncertificate or exemption is not supplied?"]
   a_no_condition_required [label="Conditions aren't required for this measure"]
