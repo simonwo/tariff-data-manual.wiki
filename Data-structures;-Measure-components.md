@@ -57,6 +57,61 @@ For a specified monetary unit, there must be a measurement unit. For a specified
 |     To   add a Meursing placeholder …    |     12,   14, 21, 25, 27 and 29    |
 |     To   add a supplementary unit    |     99    |
 
+
+## Measurement units and abbreviations
+
+Duty rates can vary based on the weight or other measurement of a commodity. For example, a duty rate of 33 GBP per 100kg.
+
+In the Tariff Management Tool (TaMaTo), you should use the following abbreviations to add measurement units:
+
+| Code | Unit                                               | Abbreviation    |
+|------|----------------------------------------------------|-----------------|
+| GRT  | Gross tonnage                                      |                 |
+| TJO  | Terajoule (gross calorific value)                  | TJ              |
+| NAR  | Number of items                                    | p/st            |
+| MWH  | 1000 kilowatt hours                                | 1,000 kWh       |
+| MIL  | 1000 items                                         | 1,000 p/st      |
+| KAC  | Kilogram net of acesulfame potassium               |                 |
+| KGM  | Kilogram                                           | kg              |
+| MTR  | Metre                                              | m               |
+| TNE  | Tonne                                              | 1,000 kg        |
+| KNI  | Kilogram of nitrogen                               | kg N            |
+| GFI  | Gram of fissile isotopes                           | gi F/S          |
+| KMA  | Kilogram of methylamines                           | kg met.am.      |
+| LPA  | Litre pure (100%) alcohol                          | l alc. 100%     |
+| MTK  | Square metre                                       | m2              |
+| HLT  | Hectolitre                                         | hl              |
+| KUR  | Kilogram of uranium                                | kg U            |
+| MPR  | 1000 pairs (used for statistical surveillance)     |                 |
+| NCL  | Number of cells                                    | ce/el           |
+| KLT  | 1000 litres                                        | 1,000 l         |
+| NPR  | Number of pairs                                    | pa              |
+| KPO  | Kilogram of potassium oxide                        | kg K2O          |
+| WAT  | Number of Watt                                     |                 |
+| KMT  | Kilometre                                          |                 |
+| EUR  | Euro (used for statistical surveillance)           |                 |
+| DAP  | Decatonne, corrected according to polarisation     | 10,000 kg/polar |
+| KCC  | Kilogram of choline chloride                       |                 |
+| KPH  | Kilogram of potassium hydroxide (caustic potash)   | kg KOH          |
+| KSD  | Kilogram of substance 90Â % dry                    | kg 90 % sdt     |
+| HMT  | Hectometre                                         | 100 m           |
+| DHS  | Kilogram of dihydrostreptomycin                    |                 |
+| CEN  | Hundred items                                      | 100 p/st        |
+| KCL  | Tonne of potassium chloride                        |                 |
+| DTN  | Hectokilogram                                      | 100 kg          |
+| GRM  | Gram                                               | g               |
+| CTM  | Carats (one metric carat = 2 x 10$-<sup>4</sup>kg) | c/k             |
+| CCT  | Carrying capacity in metric tonnes                 | ct/l            |
+| KPP  | Kilogram of diphosphorus pentaoxide                | kg P2O5         |
+| MTQ  | Cubic meter                                        | m3              |
+| ASV  | %vol                                               | % vol           |
+| KNS  | Kilogram of hydrogen peroxide                      | kg H2O2         |
+| KSH  | Kilogram of sodium hydroxide (caustic soda)        | kg NaOH         |
+| LTR  | Litre                                              | l               |
+| MGM  | Milligram                                          |                 |
+| MCG  | Microgram                                          |                 |
+| MLT  | Millilitre                                         |                 |
+| MCL  | Microlitre                                         |                 |
  
 ## Measurement unit qualifiers
 
