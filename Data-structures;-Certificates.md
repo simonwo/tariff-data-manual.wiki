@@ -46,24 +46,16 @@ Certificate codes use numeric IDs from 001 to 999. These can be re-used with man
 
 ## Certificate type codes
 
-|     Code    |     Description    |   
-|-|-| 
-|     9    |     National   document    |      
-|     A    |     Certificate of authenticity    |     
-|     C    |     Other   certificates    |    
-|     D    |     Anti-dumping, countervailing   document    |   
-|     E    |     Export   certificate, licence or document from country of origin    |    
-|     H    |     HANDI,   LOOMS certificate    |     
-|     I    |     Surveillance   certificate, licence or document issued by one of the Member States    |    
-|     K    |     Tariff   quota    |    
-|     L    |     Import   certificate, licence or document    |    
-|     N    |     UN/EDIFACT   certificates    |     
-|     P    |     Ingredients    |   
-|     R    |     Export   refunds    |     
-|     U    |     Proofs   of origin    |    
-|     X    |     Export   licence    |     
-|     Y    |     Particular   provisions    |     
-|     Z    |     More   certificates    |     
+```sql
+SELECT certificate_types.sid AS "Code",
+       certificate_types.description AS "Description",
+       COUNT(version_group_id) AS "Usage count"
+FROM certificates
+    INNER JOIN common_tracked_models ON certificates.trackedmodel_ptr_id = common_tracked_models.id
+    INNER JOIN certificate_types ON certificates.certificate_type_id = certificate_types.trackedmodel_ptr_id
+GROUP BY certificate_types.sid, description
+ORDER BY certificate_types.sid
+```  
 
 Two of the most used code types are C (other certificates) and Y (particular provisions).
 
