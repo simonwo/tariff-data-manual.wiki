@@ -59,6 +59,19 @@ ORDER BY certificate_types.sid
 
 Two of the most used code types are C (other certificates) and Y (particular provisions).
 
-## Business rules
+## Validation rules
 
-Read the business rules for certificates in the [system documentation](https://uktrade.github.io/tamato/html/business_rules/certificates.html).
+### Certificates
+| Code | Description |
+|---|---|
+| CE2 | [Uniqueness](Validity-rules;-Uniqueness.md) rule for fields `certificate_type` and `code`. |
+| CE4 | [Validity contained](Validity-rules;-Validity-contained.md) rule requiring certificate validity to contain [measure](Data-structures;-Measure.md) validity via associated [measure conditions](Data-structures;-Measure-conditions.md). |
+| CE5 | [Deletion while in use](Validity-rules;-Deletion-while-in-use.md) rule for references from a [measure condition](Data-structures;-Measure-conditions.md). |
+| CE6 | [Mandatory subrecord](Validity-rules;-Mandatory-subrecord.md) rule for certificate descriptions. |
+| CE7 | [Validity contained](Validity-rules;-Validity-contained.md) rule requiring certificate type validity to contain certificate validity. |
+
+### Certificate types
+| Code | Description |
+|---|---|
+| CET1 | [Uniqueness](Validity-rules;-Uniqueness.md) rule for field `certificate_type`. |
+| CET2 | [Deletion while in use](Validity-rules;-Deletion-while-in-use.md) rule for references from a certificate. |
